@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T07:59:43Z",
+  "updatedAt": "2026-12-11T08:05:58Z",
   "entries": {
     "printables:1000772": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1000772/images/7614521_0e5c11e2-a899-4108-9e44-0d8d40b59855_3acfa9d8-e2b6-4d22-80da-13bbc4952b66/20240908_150637.jpg",
@@ -119,6 +119,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:1062162": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1062162/images/8039157_37281885-7689-4575-90a2-90a8574c74a3_e7e39ae8-2332-4d62-af29-00f7faade671/large_display_image_2_1062162.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#5C5D69",
+          "pct": 30.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#2464A6",
+          "pct": 22.0,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#DFD8D0",
+          "pct": 20.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#AF7B5B",
+          "pct": 14.6,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#739DB4",
+          "pct": 12.7,
+          "name": "Blue Gray"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:107027": {
       "thumbnailUrl": "https://media.printables.com/media/prints/107027/images/1064950_35e59deb-4690-45f4-aff1-e7e67da4a4e3/monster_magnet_irl.jpg",
       "isMulticolor": true,
@@ -141,6 +174,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:1070788": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1070788/images/8101932_1f8aa0d0-7218-49ac-80f4-f0d9cb7eba43_901fb519-72cf-430c-994b-f6c17a4a687f/82ef01a3-9a79-420d-bad2-a1b138d6ab0b.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#2F292B",
+          "pct": 44.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#C5C1C7",
+          "pct": 34.3,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#7B7676",
+          "pct": 15.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#7F301C",
+          "pct": 5.9,
+          "name": "Burgundy"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:1097628": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1097628/images/8297017_7df8613d-c2a7-426f-8247-d74313afd0dd_0a47678b-eef3-4eee-aa8c-32dc80f2bb57/bild_2024-12-04_231939900.png",
@@ -235,6 +296,39 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:1123823": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1123823/images/8482275_55fbcaf7-f0c0-4b04-83d0-1a8cd51cf926_e80c7993-2950-42a9-9cf5-60a52c2c0c3e/img_1488.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#991007",
+          "pct": 32.9,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#2B221B",
+          "pct": 31.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#C3AB84",
+          "pct": 19.8,
+          "name": "Beige"
+        },
+        {
+          "hex": "#907D67",
+          "pct": 9.9,
+          "name": "Beige"
+        },
+        {
+          "hex": "#DACBC5",
+          "pct": 6.0,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:11296": {
       "thumbnailUrl": "https://media.printables.com/media/prints/11296/images/96549_e7a011f6-e9c7-4e1f-a25f-5cf0242466ca/img_33401_11296.jpg",
@@ -555,6 +649,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:1428942": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/32eab979-e61a-4c7b-837a-4df5b604e5df/images/10777428_560a7a4e-3ba3-417d-b5f0-4fccbc941389_4d70025e-dcf7-4fd1-b9b3-417562b628fd/img_3996.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#1F1A18",
+          "pct": 71.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#9F846E",
+          "pct": 20.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#60544C",
+          "pct": 8.4,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:1429950": {
       "thumbnailUrl": "https://media.printables.com/media/prints/6efe6531-b4af-4951-bb94-162a2c50e0f7/images/10784110_aad6a12e-f849-4ae8-a83f-90894ac05d71_caf70f64-dad2-4013-be75-82c674ba3ac5/mini-nightstand-with-lamp-dollhouse-furniture-3d-model2.png",
       "isMulticolor": false,
@@ -675,6 +792,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:1505376": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/f2d81332-df76-4fcc-a94b-142f28bd2017/images/11342132_ea5f8d87-fb3f-4b0b-ac9e-320d0ae999ec_93f96673-3d42-4735-908d-f673f2c54cdc/img_3610.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#255893",
+          "pct": 39.7,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#1C1C1D",
+          "pct": 34.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#B9B9B2",
+          "pct": 15.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#686668",
+          "pct": 10.1,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:15127": {
       "thumbnailUrl": "https://media.printables.com/media/prints/15127/images/142127_6ad0d1e1-0d14-421e-98fc-36d17bb920c5/tdt_mmu1_15127.jpg",
@@ -843,6 +988,39 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:1564202": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/ad6eaad6-1342-459e-9f79-09339a599e80/images/11840210_08430abc-0c32-4a40-894a-525bfd39ab13_ff180db7-4c75-426b-ab7e-86103d3e7014/win_20260125_21_25_13_pro.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#F6F5F5",
+          "pct": 42.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#837B6D",
+          "pct": 19.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#3A4159",
+          "pct": 16.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#C18377",
+          "pct": 11.9,
+          "name": "Beige"
+        },
+        {
+          "hex": "#9298A0",
+          "pct": 9.5,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:1568949": {
       "thumbnailUrl": "https://media.printables.com/media/prints/07b3dbfe-39c5-4b89-82e1-af3950156782/images/11821377_df63bf4f-d3c2-43e6-869c-b14e5ac78676_7ee35915-713d-489c-89fc-3cc600c0c824/2.png",
@@ -1382,6 +1560,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:1830523": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1830523/images/13718373_100cbb24-8ad8-4f9b-b178-6adbe17e9651_e696360f-c4cf-4c48-a352-8c50cd46d228/snapgramio_eazw2lkwr8k4_1830523.webp",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CFA88F",
+          "pct": 57.1,
+          "name": "Beige"
+        },
+        {
+          "hex": "#5B2318",
+          "pct": 21.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#966658",
+          "pct": 21.3,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:1839946": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1839946/images/13791991_7c068196-89d6-4a6e-a75a-1e90bfe8ed7b_68c6c092-25da-463f-aa13-62787b236aa4/image_1839946.png",
       "isMulticolor": true,
@@ -1559,6 +1760,13 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:19997": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/19997/images/195544_ec834dd9-94b3-432f-975d-91c59b0df45a/bildschirmfoto-2020-02-01-um-001908.png",
+      "isMulticolor": false,
+      "colors": [],
+      "skipReason": "single_color",
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:207595": {
       "thumbnailUrl": "https://media.printables.com/media/prints/207595/images/1907677_333d1fd7-1b7c-48e7-99c4-b147b9e1565f/1.png",
       "isMulticolor": true,
@@ -1662,6 +1870,72 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:215422": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/215422/images/1968020_ad7ac74f-0b8a-4c7f-80ff-fdf245c83efd/large_display_dsc01179_215422.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#587A76",
+          "pct": 45.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#2E4343",
+          "pct": 18.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#66301A",
+          "pct": 16.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#99BBB7",
+          "pct": 14.4,
+          "name": "Mint"
+        },
+        {
+          "hex": "#171615",
+          "pct": 5.8,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
+    "printables:226536": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/226536/images/2066717_71fdab09-febf-4f1e-8d39-a207b8775871/img_20220615_160718_1.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#161617",
+          "pct": 40.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#484B50",
+          "pct": 32.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#ADAAA9",
+          "pct": 11.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#1A2952",
+          "pct": 11.2,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#757372",
+          "pct": 4.0,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:336399": {
       "thumbnailUrl": "https://media.printables.com/media/prints/336399/images/2879812_fb2ff164-e966-46a9-852e-3a344e7996c3/20221209_165548.jpg",
@@ -1902,6 +2176,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:447570": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/447570/images/3689632_fa12298b-c92e-4949-9e16-aa0795712fea/featured_preview_ce89a559-bd60-41c1-9eb4-f11f58e051ca.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#93BB62",
+          "pct": 23.7,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#0D8351",
+          "pct": 20.1,
+          "name": "Green"
+        },
+        {
+          "hex": "#EBA610",
+          "pct": 19.9,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#C20C0C",
+          "pct": 14.7,
+          "name": "Red"
+        },
+        {
+          "hex": "#5E782B",
+          "pct": 11.0,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#3F3523",
+          "pct": 10.6,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:447978": {
       "thumbnailUrl": "https://media.printables.com/media/prints/447978/images/3692659_cb58f7cb-d1f4-42e9-8f85-44213b189451/large_display_miniaturas_thingiverse_01_447978.jpg",
       "isMulticolor": true,
@@ -2019,6 +2331,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:504010": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/504010/images/4093681_b6b8790f-c174-4bea-b61e-72dda742166f/img_6568.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B1C4E0",
+          "pct": 48.0,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#45525F",
+          "pct": 41.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#1C242D",
+          "pct": 5.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#788797",
+          "pct": 5.2,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:506013": {
       "thumbnailUrl": "https://media.printables.com/media/prints/506013/images/4107127_f121231e-cc8d-4956-87ba-e3f1111ba03d/35f68535-1d80-47c3-a0a8-bbdeb65dbc89.jpeg",
       "isMulticolor": true,
@@ -2051,6 +2391,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:506026": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/506026/images/4107348_a1e8ae92-1b81-4a38-95c8-6440f52824e8/e5a23dfd-b3dc-47e6-b55b-3aba2ca6d98e.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#C0BAAD",
+          "pct": 84.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#7C7970",
+          "pct": 6.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#3D3C3A",
+          "pct": 5.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#8397A3",
+          "pct": 4.3,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:516863": {
       "thumbnailUrl": "https://media.printables.com/media/prints/516863/images/4185668_ff9a0b28-27ea-4890-a4bf-50ab76aeb8f7/1targes.jpg",
@@ -2217,6 +2585,24 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:568032": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/568032/images/4547515_4c8d9fa7-d0d5-4853-b154-54e5b7d26e32/dragon-lamp-shade-designed-for-multicolor-also-works-with-single-color-thumbnail.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#59332D",
+          "pct": 89.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#8551B8",
+          "pct": 10.2,
+          "name": "Purple"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:602602": {
       "thumbnailUrl": "https://media.printables.com/media/prints/602602/images/4794681_ec386104-8311-4f49-bf5a-cdd36c522b3b_ac1253d5-86cb-4c9f-9404-7fbc0aac909b/img_0857.jpeg",
       "isMulticolor": true,
@@ -2339,6 +2725,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:612929": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/612929/images/4887722_a3d80375-46eb-4366-a2d8-97cdb3d2f6f0_06b2b3db-81a4-44e6-be99-58b53bd455f0/9.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B76815",
+          "pct": 25.2,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#ACA048",
+          "pct": 25.0,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#3BA33A",
+          "pct": 20.0,
+          "name": "Green"
+        },
+        {
+          "hex": "#473119",
+          "pct": 12.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#1D76D1",
+          "pct": 10.5,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#293B72",
+          "pct": 6.6,
+          "name": "Navy Blue"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:612931": {
       "thumbnailUrl": "https://media.printables.com/media/prints/612931/images/6119997_a9f30147-e848-4fef-aba7-8b93fef41403_82262793-5994-435a-a35a-492adbcaa440/img_4352w.jpeg",
       "isMulticolor": true,
@@ -2415,6 +2839,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:614164": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/614164/images/4875176_b46eaf51-c4d6-4bc4-b601-14f51f08707e_aea78d17-5167-4ee0-95fe-813b46a2e7af/img_0944.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#295A92",
+          "pct": 33.7,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#E9DFD6",
+          "pct": 18.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#FADB70",
+          "pct": 15.5,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#202125",
+          "pct": 15.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#594F44",
+          "pct": 9.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#887967",
+          "pct": 7.9,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:622114": {
       "thumbnailUrl": "https://media.printables.com/media/prints/622114/images/4934918_6403aa5e-605e-4d11-9859-479d76c03277_d1759618-73eb-4cc1-aa84-9e806bfd5f75/img_1004.jpeg",
       "isMulticolor": true,
@@ -2442,6 +2904,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:62447": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/62447/images/653133_55f7c662-b066-4d83-910a-0d0277b5c0c1/large_display_ep082cover_62447.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CDD5CC",
+          "pct": 26.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#D51C27",
+          "pct": 26.4,
+          "name": "Red"
+        },
+        {
+          "hex": "#394E4D",
+          "pct": 18.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#578F92",
+          "pct": 16.2,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#61171D",
+          "pct": 6.7,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#E09695",
+          "pct": 5.0,
+          "name": "Pink"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:634975": {
       "thumbnailUrl": "https://media.printables.com/media/prints/634975/images/5024484_4f8d0515-7779-4445-a9fc-8ab8c69eaf25_ef0cc56c-5a9a-4949-8a91-67b6ff2415b2/img_8517.jpeg",
@@ -2602,6 +3102,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:67403": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/67403/images/739500_212114b9-522e-45a7-a3b4-5a584321dce9/img_20210522_171532924_hdr.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#92C242",
+          "pct": 24.3,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#BB4A1D",
+          "pct": 18.9,
+          "name": "Red"
+        },
+        {
+          "hex": "#4F7D1C",
+          "pct": 17.8,
+          "name": "Green"
+        },
+        {
+          "hex": "#888C78",
+          "pct": 16.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#C4C7B9",
+          "pct": 16.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#454A21",
+          "pct": 6.8,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:692638": {
       "thumbnailUrl": "https://media.printables.com/media/prints/692638/images/5444772_d239e319-4293-4fec-8903-144dd24e3f2d_00c98629-1639-4111-9f82-637b1586b8b5/20231222_090345.jpg",
@@ -2838,6 +3376,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:716789": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/716789/images/5618553_199460db-110d-459b-9723-757ba84dad26_159b9146-8d77-4b2f-a9f9-2d4060875d1e/1.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D8D7D5",
+          "pct": 37.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#746A59",
+          "pct": 23.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#AD9574",
+          "pct": 19.2,
+          "name": "Beige"
+        },
+        {
+          "hex": "#11CE69",
+          "pct": 9.7,
+          "name": "Green"
+        },
+        {
+          "hex": "#CC6B0D",
+          "pct": 6.6,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#393837",
+          "pct": 4.1,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:727930": {
       "thumbnailUrl": "https://media.printables.com/media/prints/727930/images/5698976_e84fd706-f8b0-4d6b-a763-d3c938f07a9f_bf32b6a6-8e23-4697-8c0f-219482785ae4/mushwallart.jpg",
@@ -3231,6 +3807,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:897979": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/897979/images/6868752_de7fa50b-c4e8-4841-95e1-9b81c85c1d80_ff4eb4af-9662-4654-98e1-cf9bff6a5d50/lego-evolution-wall-art-coloured.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#4D5A5F",
+          "pct": 27.6,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#837E7E",
+          "pct": 23.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#755B40",
+          "pct": 21.9,
+          "name": "Brown"
+        },
+        {
+          "hex": "#1B4ECB",
+          "pct": 19.7,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#F4E43E",
+          "pct": 7.6,
+          "name": "Bright Yellow"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
+    },
     "printables:909074": {
       "thumbnailUrl": "https://media.printables.com/media/prints/909074/images/6954019_b86167d5-b18c-4d3a-9c8b-787247999b0a_9ab1da8b-db84-4376-b627-24e66104bece/pxl_20240612_021816243.jpg",
       "isMulticolor": true,
@@ -3344,6 +3953,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:9441": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/9441/images/75535_15ed9ed3-40c4-4e56-a2d5-4a61fbfdaf8e/sign_workshop_logo_9441.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#2D25C7",
+          "pct": 26.3,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#CCC3C1",
+          "pct": 25.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#D32218",
+          "pct": 15.3,
+          "name": "Red"
+        },
+        {
+          "hex": "#85676B",
+          "pct": 14.1,
+          "name": "Brown"
+        },
+        {
+          "hex": "#D4D41B",
+          "pct": 13.5,
+          "name": "Bright Yellow"
+        },
+        {
+          "hex": "#8D881B",
+          "pct": 5.3,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-11T08:04:59Z"
     },
     "printables:951214": {
       "thumbnailUrl": "https://media.printables.com/media/prints/951214/images/7329818_6f31ae10-e351-44fb-af37-0a8b4378b26e_9e0fc1bf-4230-4b39-933d-eee6e97a2b09/chess-box-collage.png",
