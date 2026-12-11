@@ -1,0 +1,4500 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T07:57:17Z",
+  "sources": [
+    {
+      "name": "Printables",
+      "active": true,
+      "requiresSecret": false
+    },
+    {
+      "name": "Thingiverse",
+      "active": false,
+      "requiresSecret": true
+    },
+    {
+      "name": "Cults 3D",
+      "active": false,
+      "requiresSecret": true
+    },
+    {
+      "name": "MyMiniFactory",
+      "active": false,
+      "requiresSecret": true
+    }
+  ],
+  "categories": [
+    "Flexi & Articulated",
+    "Functional & Desk",
+    "Gaming & Pop Culture",
+    "HueForge & Art",
+    "Home & Planters",
+    "Tabletop & Minis",
+    "Keychains & Quick",
+    "Multi-Material"
+  ],
+  "categoryCounts": {
+    "Flexi & Articulated": 12,
+    "Functional & Desk": 10,
+    "Gaming & Pop Culture": 7,
+    "HueForge & Art": 14,
+    "Home & Planters": 16,
+    "Tabletop & Minis": 16,
+    "Keychains & Quick": 16,
+    "Multi-Material": 11
+  },
+  "stats": {
+    "totalModels": 102,
+    "polledRaw": 115,
+    "cacheHits": 62,
+    "imagesDownloaded": 45,
+    "skippedSingleColor": 5,
+    "imageErrors": 0,
+    "adapterErrors": 0
+  },
+  "models": [
+    {
+      "id": "printables:658246",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Modern planter",
+      "url": "https://www.printables.com/model/658246-modern-planter",
+      "thumbnailUrl": "https://media.printables.com/media/prints/658246/images/5187202_98ccc009-6c1e-4ce0-8194-36c7ce377cd8_c38b48f6-649c-4ef2-bc09-00a06bc3cea2/20231119_110321-edit.jpg",
+      "creator": "Ondrej Striteský",
+      "creatorUrl": "https://www.printables.com/@OndrejStritesky",
+      "attribution": "Ondrej Striteský on Printables",
+      "likes": 2225,
+      "downloads": 11464,
+      "popularityScore": 813.0,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#334C22",
+          "pct": 57.1,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#7C6A6A",
+          "pct": 14.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#1B110C",
+          "pct": 10.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#C1944F",
+          "pct": 9.0,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#A69B96",
+          "pct": 8.7,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-09-18T09:03:26.158657+00:00"
+    },
+    {
+      "id": "printables:1054710",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Hogwarts (2) - Bookmarks inspired by Harry Potter",
+      "url": "https://www.printables.com/model/1054710-hogwarts-2-bookmarks-inspired-by-harry-potter",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1054710/images/7990617_e049077b-bdec-4e9c-aa30-5b334f0f3957_932ed66a-82b8-4280-ae36-bc5011b2121a/2024-10-13_b508102bb68e4.webp",
+      "creator": "C3D",
+      "creatorUrl": "https://www.printables.com/@Shamanec_493218",
+      "attribution": "C3D on Printables",
+      "likes": 1730,
+      "downloads": 4450,
+      "popularityScore": 771.7,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#2C2321",
+          "pct": 51.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#6A4735",
+          "pct": 38.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#A28870",
+          "pct": 10.1,
+          "name": "Beige"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-10-29T11:18:29.497931+00:00"
+    },
+    {
+      "id": "printables:650249",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Grinch Tree",
+      "url": "https://www.printables.com/model/650249-grinch-tree",
+      "thumbnailUrl": "https://media.printables.com/media/prints/650249/images/5129328_cad16a07-7c8a-4c6f-9364-7d4ac2c0a6c1_05852e5d-cc6c-4ae9-b401-0014fb0c5483/gtree_overviewimage.jpg",
+      "creator": "Don Matis",
+      "creatorUrl": "https://www.printables.com/@DonMatis",
+      "attribution": "Don Matis on Printables",
+      "likes": 1429,
+      "downloads": 5993,
+      "popularityScore": 770.2,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#37722C",
+          "pct": 54.4,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#1A251A",
+          "pct": 30.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#8EA892",
+          "pct": 9.9,
+          "name": "Mint"
+        },
+        {
+          "hex": "#8AC429",
+          "pct": 5.5,
+          "name": "Olive Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-10-26T08:53:16.998590+00:00"
+    },
+    {
+      "id": "printables:794442",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Lion Head-Hueforge",
+      "url": "https://www.printables.com/model/794442-lion-head-hueforge",
+      "thumbnailUrl": "https://media.printables.com/media/prints/794442/images/6155047_ae25526f-4db4-4301-b09b-c7e9921573c6_e84e136f-6a3f-4307-b678-dc1cb5a1401d/baghva.jpg",
+      "creator": "PRIYANK JHA",
+      "creatorUrl": "https://www.printables.com/@PRIYANKJHA_604859",
+      "attribution": "PRIYANK JHA on Printables",
+      "likes": 1053,
+      "downloads": 6126,
+      "popularityScore": 757.6,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#D0C5B3",
+          "pct": 41.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#9F8C75",
+          "pct": 35.3,
+          "name": "Beige"
+        },
+        {
+          "hex": "#69533F",
+          "pct": 23.1,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-03-11T05:58:56.245649+00:00"
+    },
+    {
+      "id": "printables:492624",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Man in a Spacesuit Graphic Art",
+      "url": "https://www.printables.com/model/492624-man-in-a-spacesuit-graphic-art",
+      "thumbnailUrl": "https://media.printables.com/media/prints/492624/images/4015838_c512b348-0d1c-4b16-af8b-479da35ea21d/img_4916.jpeg",
+      "creator": "Steve from HueForge",
+      "creatorUrl": "https://www.printables.com/@StephenLaveda_686551",
+      "attribution": "Steve from HueForge on Printables",
+      "likes": 819,
+      "downloads": 7331,
+      "popularityScore": 756.3,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#322F2B",
+          "pct": 47.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#C3B7A1",
+          "pct": 27.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#828483",
+          "pct": 13.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#776A55",
+          "pct": 11.5,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-11-12T19:22:32.721483+00:00"
+    },
+    {
+      "id": "printables:1498423",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Hueforge Christmas Ornaments",
+      "url": "https://www.printables.com/model/1498423-hueforge-christmas-ornaments",
+      "thumbnailUrl": "https://media.printables.com/media/prints/9aec6d06-b9f1-4c0b-8c41-849da676c028/images/11289276_5617e501-f1f3-439b-b3e5-49a3de5eedb8_4a0b8441-9bdd-44aa-9dc6-097ddc8590f3/o1-2.jpg",
+      "creator": "Kitus3D",
+      "creatorUrl": "https://www.printables.com/@Marcos_1562493",
+      "attribution": "Kitus3D on Printables",
+      "likes": 1198,
+      "downloads": 3725,
+      "popularityScore": 747.0,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#BBBEB9",
+          "pct": 56.1,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#78746C",
+          "pct": 17.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#37506B",
+          "pct": 10.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#1D1F20",
+          "pct": 8.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#6B869B",
+          "pct": 8.4,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-11-03T04:59:04.799811+00:00"
+    },
+    {
+      "id": "printables:63654",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "Deadpool Multicolour Remix for MMU and Palette",
+      "url": "https://www.printables.com/model/63654-deadpool-multicolour-remix-for-mmu-and-palette",
+      "thumbnailUrl": "https://media.printables.com/media/prints/63654/images/663363_12d48377-e202-438f-89c5-616b63bf52ce/large_display_deadpoolmc_c3_u4_dsc01258_63654.jpg",
+      "creator": "iczfirz",
+      "creatorUrl": "https://www.printables.com/@iczfirz",
+      "attribution": "iczfirz on Printables",
+      "likes": 1043,
+      "downloads": 3419,
+      "popularityScore": 737.4,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#BE2F24",
+          "pct": 32.2,
+          "name": "Red"
+        },
+        {
+          "hex": "#562A29",
+          "pct": 20.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#475153",
+          "pct": 19.6,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#989D9C",
+          "pct": 11.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#71533F",
+          "pct": 9.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#9D8A67",
+          "pct": 6.5,
+          "name": "Beige"
+        }
+      ],
+      "materials": [
+        "PLA",
+        "TPU"
+      ],
+      "publishedAt": "2021-04-14T01:33:11.803146+00:00"
+    },
+    {
+      "id": "printables:516863",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Detailed TD calibration step test for HueForge",
+      "url": "https://www.printables.com/model/516863-detailed-td-calibration-step-test-for-hueforge",
+      "thumbnailUrl": "https://media.printables.com/media/prints/516863/images/4185668_ff9a0b28-27ea-4890-a4bf-50ab76aeb8f7/1targes.jpg",
+      "creator": "Xavier Faraudo",
+      "creatorUrl": "https://www.printables.com/@XavierFaraudo",
+      "attribution": "Xavier Faraudo on Printables",
+      "likes": 745,
+      "downloads": 5168,
+      "popularityScore": 737.0,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#BFC3B8",
+          "pct": 27.3,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#2D2C29",
+          "pct": 25.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#657544",
+          "pct": 17.4,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#4185B6",
+          "pct": 10.7,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#5D4555",
+          "pct": 10.3,
+          "name": "Plum"
+        },
+        {
+          "hex": "#93326E",
+          "pct": 8.4,
+          "name": "Plum"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-07-30T17:34:21.241567+00:00"
+    },
+    {
+      "id": "printables:1045504",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Skeleton Bookmarks",
+      "url": "https://www.printables.com/model/1045504-skeleton-bookmarks",
+      "thumbnailUrl": "https://media.printables.com/media/prints/65416379-2230-4709-8684-80c74a9f3bca/images/13015996_5b6f6360-2b2d-4ae6-8811-143b9d1d6f56_d92382b2-d41c-44d2-ad6f-214b70e2d802/skeleton-bookmarks-4-3-01.jpg",
+      "creator": "Bamingo Design",
+      "creatorUrl": "https://www.printables.com/@BamingoDesign",
+      "attribution": "Bamingo Design on Printables",
+      "likes": 1027,
+      "downloads": 2651,
+      "popularityScore": 729.9,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#9FA1A5",
+          "pct": 32.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#5E646D",
+          "pct": 28.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#2E2F35",
+          "pct": 27.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#DDDEDE",
+          "pct": 12.0,
+          "name": "Pearl White"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-11-27T12:06:32.206181+00:00"
+    },
+    {
+      "id": "printables:1568949",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Flexi Articulated Axolotl (Multicolor)",
+      "url": "https://www.printables.com/model/1568949-flexi-articulated-axolotl-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/07b3dbfe-39c5-4b89-82e1-af3950156782/images/11821377_df63bf4f-d3c2-43e6-869c-b14e5ac78676_7ee35915-713d-489c-89fc-3cc600c0c824/2.png",
+      "creator": "WiggleWorks",
+      "creatorUrl": "https://www.printables.com/@WiggleWorks_4212202",
+      "attribution": "WiggleWorks on Printables",
+      "likes": 553,
+      "downloads": 4594,
+      "popularityScore": 721.2,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#D68C93",
+          "pct": 55.1,
+          "name": "Pink"
+        },
+        {
+          "hex": "#2589EE",
+          "pct": 24.6,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#474148",
+          "pct": 15.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#94858A",
+          "pct": 5.2,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-03-10T23:00:40.026979+00:00"
+    },
+    {
+      "id": "printables:951214",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Multicolor Chess Board and Box",
+      "url": "https://www.printables.com/model/951214-multicolor-chess-board-and-box",
+      "thumbnailUrl": "https://media.printables.com/media/prints/951214/images/7329818_6f31ae10-e351-44fb-af37-0a8b4378b26e_9e0fc1bf-4230-4b39-933d-eee6e97a2b09/chess-box-collage.png",
+      "creator": "Oak",
+      "creatorUrl": "https://www.printables.com/@Oak_89017",
+      "attribution": "Oak on Printables",
+      "likes": 740,
+      "downloads": 2311,
+      "popularityScore": 708.4,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#666361",
+          "pct": 40.7,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#ABA9A7",
+          "pct": 35.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#323132",
+          "pct": 24.3,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-09-16T18:07:21.205421+00:00"
+    },
+    {
+      "id": "printables:520308",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "Original Prusa Enclosure (OPE) Precision Fit Multicolor Mesh Side Boxes (for MK3/S/+, MK3.5/S, MK3.9/S & MK4/S - MMU Not Required)",
+      "url": "https://www.printables.com/model/520308-original-prusa-enclosure-ope-precision-fit-multico",
+      "thumbnailUrl": "https://media.printables.com/media/prints/520308/images/4505502_ffaf1930-512c-47cc-98f0-db88c5ebfb09/img_3536.jpeg",
+      "creator": "VisualReversal",
+      "creatorUrl": "https://www.printables.com/@VisualReversal",
+      "attribution": "VisualReversal on Printables",
+      "likes": 785,
+      "downloads": 1955,
+      "popularityScore": 707.4,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#9B9383",
+          "pct": 33.2,
+          "name": "Beige"
+        },
+        {
+          "hex": "#D25828",
+          "pct": 23.7,
+          "name": "Red"
+        },
+        {
+          "hex": "#6B655B",
+          "pct": 17.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#1A191B",
+          "pct": 17.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#5C352B",
+          "pct": 8.8,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA",
+        "TPU"
+      ],
+      "publishedAt": "2025-01-06T16:38:35.483699+00:00"
+    },
+    {
+      "id": "printables:712555",
+      "source": "Printables",
+      "category": "Gaming & Pop Culture",
+      "title": "Blastoise - Pokemon - Multicolor",
+      "url": "https://www.printables.com/model/712555-blastoise-pokemon-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/712555/images/5585023_923e1a18-8224-4fc5-a50d-0fe36b042c25_c1db05b3-3a0a-43d5-a8aa-51177966e625/b1.jpg",
+      "creator": "Deltree3D",
+      "creatorUrl": "https://www.printables.com/@Deltree3D",
+      "attribution": "Deltree3D on Printables",
+      "likes": 321,
+      "downloads": 4561,
+      "popularityScore": 705.2,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#1C7AAE",
+          "pct": 48.3,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#B3B4B4",
+          "pct": 16.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#BDBD61",
+          "pct": 16.3,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#725F2D",
+          "pct": 10.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#525351",
+          "pct": 8.1,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-01-08T02:05:59.019168+00:00"
+    },
+    {
+      "id": "printables:564251",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Blades of Chaos Keychains Multicolour -  God of War",
+      "url": "https://www.printables.com/model/564251-blades-of-chaos-keychains-multicolour-god-of-war",
+      "thumbnailUrl": "https://media.printables.com/media/prints/564251/images/4539258_cfed226f-dcd1-4a7c-95ba-e56c53dc4563/pxl_20230828_164531750.jpg",
+      "creator": "3DPrintDogs",
+      "creatorUrl": "https://www.printables.com/@3DPrintDogs",
+      "attribution": "3DPrintDogs on Printables",
+      "likes": 576,
+      "downloads": 2972,
+      "popularityScore": 704.5,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#2B241E",
+          "pct": 31.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#AACAE0",
+          "pct": 24.0,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#938F98",
+          "pct": 14.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#896C3E",
+          "pct": 10.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#C6B98C",
+          "pct": 9.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#A44F57",
+          "pct": 9.7,
+          "name": "Burgundy"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-08-29T11:27:40.360657+00:00"
+    },
+    {
+      "id": "printables:1802074",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Cute Octopus - Keychain - Fridge Magnet - Figurine - Multicolor",
+      "url": "https://www.printables.com/model/1802074-cute-octopus-keychain-fridge-magnet-figurine-multi",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1802074/images/13513367_5ba4fbcf-31fa-403a-bea4-5df45290dfbb_af66d8e2-80af-4f38-8808-909f839f4178/image_1802074.png",
+      "creator": "EndK7",
+      "creatorUrl": "https://www.printables.com/@EndK7",
+      "attribution": "EndK7 on Printables",
+      "likes": 521,
+      "downloads": 2645,
+      "popularityScore": 695.8,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#3B3D3F",
+          "pct": 36.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#A9AAA2",
+          "pct": 18.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#694582",
+          "pct": 17.5,
+          "name": "Purple"
+        },
+        {
+          "hex": "#6F6F6D",
+          "pct": 15.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#F1EAF8",
+          "pct": 6.0,
+          "name": "Lavender"
+        },
+        {
+          "hex": "#C39CE0",
+          "pct": 5.9,
+          "name": "Lavender"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-08-06T21:37:27.109467+00:00"
+    },
+    {
+      "id": "printables:702632",
+      "source": "Printables",
+      "category": "Gaming & Pop Culture",
+      "title": "Flareon - Pokemon - Multicolor",
+      "url": "https://www.printables.com/model/702632-flareon-pokemon-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/702632/images/8392741_10701daf-3154-4453-95a0-1addc3c97e6f_ea6380e0-60e4-4b20-8c89-578abe6578b7/4789adbe-0d41-46c9-b4f7-ec2fb54f95c6.png",
+      "creator": "Deltree3D",
+      "creatorUrl": "https://www.printables.com/@Deltree3D",
+      "attribution": "Deltree3D on Printables",
+      "likes": 344,
+      "downloads": 2436,
+      "popularityScore": 675.9,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#D2BB20",
+          "pct": 49.5,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#DC9D45",
+          "pct": 18.4,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#385118",
+          "pct": 13.0,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#252719",
+          "pct": 11.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#86561F",
+          "pct": 7.8,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-12-16T16:01:17.664369+00:00"
+    },
+    {
+      "id": "printables:998672",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Grumpy Baby Dragon - Multicolor - Articulated - Print in Place",
+      "url": "https://www.printables.com/model/998672-grumpy-baby-dragon-multicolor-articulated-print-in",
+      "thumbnailUrl": "https://media.printables.com/media/prints/998672/images/7599252_8d7fd2c7-428c-4085-a607-6906a839b278_5595c024-f09c-4a81-a9ae-9302c49c5180/large_display_15e5ee4e-6cc6-42f0-8cb2-ab526879cd68_998672.jpg",
+      "creator": "EndK7",
+      "creatorUrl": "https://www.printables.com/@EndK7",
+      "attribution": "EndK7 on Printables",
+      "likes": 244,
+      "downloads": 1772,
+      "popularityScore": 649.4,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#908B88",
+          "pct": 37.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#5B5D59",
+          "pct": 28.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#61B5D4",
+          "pct": 13.4,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#212F31",
+          "pct": 8.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#6DCCBB",
+          "pct": 7.1,
+          "name": "Turquoise"
+        },
+        {
+          "hex": "#376B99",
+          "pct": 5.5,
+          "name": "Azure Blue"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-09-15T07:29:54.217384+00:00"
+    },
+    {
+      "id": "printables:715138",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Star Wars Lamp multicolor - Remote control & App",
+      "url": "https://www.printables.com/model/715138-star-wars-lamp-multicolor-remote-control-app",
+      "thumbnailUrl": "https://media.printables.com/media/prints/715138/images/5607592_02e79e0a-b43f-4fe3-8eb1-4488c681144d_a8a5dca9-9b78-4f82-b8a3-c03486fae016/miniature-thingiverse-1.jpg",
+      "creator": "Jéjé l'ingé",
+      "creatorUrl": "https://www.printables.com/@Jejelinge_724355",
+      "attribution": "Jéjé l'ingé on Printables",
+      "likes": 330,
+      "downloads": 511,
+      "popularityScore": 628.4,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#CF3815",
+          "pct": 45.4,
+          "name": "Red"
+        },
+        {
+          "hex": "#440603",
+          "pct": 23.9,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#1A0C11",
+          "pct": 20.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#876A5C",
+          "pct": 9.7,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-12-04T18:36:20.409249+00:00"
+    },
+    {
+      "id": "printables:1388109",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Dragon Axolotl V2 Keychain - Multicolor - Print in Place",
+      "url": "https://www.printables.com/model/1388109-dragon-axolotl-v2-keychain-multicolor-print-in-pla",
+      "thumbnailUrl": "https://media.printables.com/media/prints/024d8159-19a6-4d1c-80fe-37ae5f742dca/images/10480652_9b39bbb4-ded5-4f1e-bdb4-b42381e76cda_b7732ee3-68e7-4f60-9c2b-ede35d13909b/bild2.png",
+      "creator": "EndK7",
+      "creatorUrl": "https://www.printables.com/@EndK7",
+      "attribution": "EndK7 on Printables",
+      "likes": 173,
+      "downloads": 1015,
+      "popularityScore": 612.8,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#FFFEFE",
+          "pct": 84.9,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#E8590F",
+          "pct": 9.2,
+          "name": "Orange"
+        },
+        {
+          "hex": "#CDBDB4",
+          "pct": 5.9,
+          "name": "Pearl White"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-08-26T07:28:21.191627+00:00"
+    },
+    {
+      "id": "printables:524870",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Multicolor dice kit card",
+      "url": "https://www.printables.com/model/524870-multicolor-dice-kit-card",
+      "thumbnailUrl": "https://media.printables.com/media/prints/524870/images/4243880_3c0e5c95-381c-4fc2-a099-f9c136ee65c3/img_20230711_084619.jpg",
+      "creator": "Petr Šlachta",
+      "creatorUrl": "https://www.printables.com/@PetrSlachta_296224",
+      "attribution": "Petr Šlachta on Printables",
+      "likes": 235,
+      "downloads": 504,
+      "popularityScore": 607.2,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#EF8926",
+          "pct": 66.4,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#252226",
+          "pct": 16.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#63442B",
+          "pct": 9.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#5F6268",
+          "pct": 8.3,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-07-11T20:38:59.151616+00:00"
+    },
+    {
+      "id": "printables:1531513",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Elegant Tuxedo Pen Holder – Desk Organizer - Easy Multicolor Print",
+      "url": "https://www.printables.com/model/1531513-elegant-tuxedo-pen-holder-desk-organizer-easy-mult",
+      "thumbnailUrl": "https://media.printables.com/media/prints/e8601268-b3e8-4a7a-b12b-fffbc8c5b97e/images/11538443_14d974a8-a338-47cc-b8cf-046afcb586cb_8512aa2f-526b-4739-a74d-8d1b60277017/chatgpt-image-dec-28-2025-at-02_03_36-pm.png",
+      "creator": "Botany Chic",
+      "creatorUrl": "https://www.printables.com/@BotanyChic",
+      "attribution": "Botany Chic on Printables",
+      "likes": 182,
+      "downloads": 800,
+      "popularityScore": 606.3,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#1D1C1A",
+          "pct": 60.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#695F57",
+          "pct": 18.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#9F8F7E",
+          "pct": 9.4,
+          "name": "Beige"
+        },
+        {
+          "hex": "#E2D9D2",
+          "pct": 8.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#8D4221",
+          "pct": 3.8,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-01-11T21:54:16.901858+00:00"
+    },
+    {
+      "id": "printables:133566",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Pokeball Coaster Multicolor",
+      "url": "https://www.printables.com/model/133566-pokeball-coaster-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/133566/images/1277580_d146c052-937c-4213-94b8-fb4ebb809fec/img_20220211_223431.jpg",
+      "creator": "Mravenec",
+      "creatorUrl": "https://www.printables.com/@Mravenec",
+      "attribution": "Mravenec on Printables",
+      "likes": 152,
+      "downloads": 805,
+      "popularityScore": 598.5,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#989A9C",
+          "pct": 47.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#912526",
+          "pct": 26.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#2E2827",
+          "pct": 19.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#5C5552",
+          "pct": 6.5,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-02-16T12:06:00.833354+00:00"
+    },
+    {
+      "id": "printables:382780",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Legend of Zelda 3D printed multicolor flexi guardian AMS",
+      "url": "https://www.printables.com/model/382780-legend-of-zelda-3d-printed-multicolor-flexi-guardi",
+      "thumbnailUrl": "https://media.printables.com/media/prints/382780/images/3209974_ffaede41-fade-4b86-ae27-572eec1e4563/zelda_botw_guardian_3d_platepng.png",
+      "creator": "Sky Skypc",
+      "creatorUrl": "https://www.printables.com/@SkySkypc_416958",
+      "attribution": "Sky Skypc on Printables",
+      "likes": 132,
+      "downloads": 901,
+      "popularityScore": 597.3,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#71512B",
+          "pct": 51.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#A4A19E",
+          "pct": 20.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#991816",
+          "pct": 19.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#58514E",
+          "pct": 8.9,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-03-13T10:04:33.375338+00:00"
+    },
+    {
+      "id": "printables:852695",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "The Hourglass of Good Luck, a single-tool multicolor Dice Tower",
+      "url": "https://www.printables.com/model/852695-the-hourglass-of-good-luck-a-single-tool-multicolo",
+      "thumbnailUrl": "https://media.printables.com/media/prints/852695/images/6615694_35b25d69-b73c-483d-a294-9086c3ffd5f7_f25d812f-b295-45e0-8a21-7fcdcdd87bb7/pxl_20240428_201524358.jpg",
+      "creator": "Manuel Beeler",
+      "creatorUrl": "https://www.printables.com/@ManuelBeeler_305636",
+      "attribution": "Manuel Beeler on Printables",
+      "likes": 203,
+      "downloads": 291,
+      "popularityScore": 588.1,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#352F2A",
+          "pct": 61.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#998D7D",
+          "pct": 26.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#D4D5C5",
+          "pct": 12.5,
+          "name": "Pearl White"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-04-28T20:18:08.720986+00:00"
+    },
+    {
+      "id": "printables:696866",
+      "source": "Printables",
+      "category": "Gaming & Pop Culture",
+      "title": "Multicolor Fuecoco 4 colors Pokémon",
+      "url": "https://www.printables.com/model/696866-multicolor-fuecoco-4-colors-pokemon",
+      "thumbnailUrl": "https://media.printables.com/media/prints/696866/images/5474294_4ad65b7d-bfda-4b79-811d-ad4855fbf3aa_041a5dc2-d56d-4a68-a205-6dbc5f68079d/20231228_102743.jpg",
+      "creator": "lucky boi",
+      "creatorUrl": "https://www.printables.com/@luckyboi_380639",
+      "attribution": "lucky boi on Printables",
+      "likes": 79,
+      "downloads": 998,
+      "popularityScore": 586.1,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#9C684C",
+          "pct": 36.9,
+          "name": "Brown"
+        },
+        {
+          "hex": "#A98F8D",
+          "pct": 18.1,
+          "name": "Beige"
+        },
+        {
+          "hex": "#2F1D1A",
+          "pct": 17.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#842519",
+          "pct": 16.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#78788F",
+          "pct": 5.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#CECBDA",
+          "pct": 5.2,
+          "name": "Lavender"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-02-05T02:48:19.441264+00:00"
+    },
+    {
+      "id": "printables:1181938",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "R36S Case with Compartment and Multicolor Option",
+      "url": "https://www.printables.com/model/1181938-r36s-case-with-compartment-and-multicolor-option",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1181938/images/9043368_3d6896af-ca3b-4056-88dd-1ed21eac4c79_267df730-1d89-412f-b2c7-20d738804a8c/r36s-1.jpg",
+      "creator": "Cyberdyne",
+      "creatorUrl": "https://www.printables.com/@Cyberdyne_403773",
+      "attribution": "Cyberdyne on Printables",
+      "likes": 126,
+      "downloads": 658,
+      "popularityScore": 582.9,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#D0A506",
+          "pct": 54.2,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#557590",
+          "pct": 16.4,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#5E2E32",
+          "pct": 14.3,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#82A2B7",
+          "pct": 9.5,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#6D4F20",
+          "pct": 5.7,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-02-08T09:31:47.211581+00:00"
+    },
+    {
+      "id": "printables:447978",
+      "source": "Printables",
+      "category": "Gaming & Pop Culture",
+      "title": "Keychain Multicolor Pokemon",
+      "url": "https://www.printables.com/model/447978-keychain-multicolor-pokemon",
+      "thumbnailUrl": "https://media.printables.com/media/prints/447978/images/3692659_cb58f7cb-d1f4-42e9-8f85-44213b189451/large_display_miniaturas_thingiverse_01_447978.jpg",
+      "creator": "Duke Doks",
+      "creatorUrl": "https://www.printables.com/@DukeDoks",
+      "attribution": "Duke Doks on Printables",
+      "likes": 142,
+      "downloads": 407,
+      "popularityScore": 573.6,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#D5D3D6",
+          "pct": 40.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#AC241F",
+          "pct": 38.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#6A4D3D",
+          "pct": 10.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#382E39",
+          "pct": 10.2,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-08-13T10:28:01.709102+00:00"
+    },
+    {
+      "id": "printables:374971",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Rocket multicolor remix lamp with customizable glass",
+      "url": "https://www.printables.com/model/374971-rocket-multicolor-remix-lamp-with-customizable-gla",
+      "thumbnailUrl": "https://media.printables.com/media/prints/374971/images/3189057_4ca0c748-709b-4c60-863e-959ea9df982a/whatsapp-image-2023-01-24-at-193848.jpeg",
+      "creator": "Omega3dProject",
+      "creatorUrl": "https://www.printables.com/@Omega3dProject",
+      "attribution": "Omega3dProject on Printables",
+      "likes": 142,
+      "downloads": 389,
+      "popularityScore": 572.4,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#C1C2C4",
+          "pct": 59.2,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#C0774A",
+          "pct": 24.8,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#4E3741",
+          "pct": 5.7,
+          "name": "Plum"
+        },
+        {
+          "hex": "#797CA7",
+          "pct": 5.4,
+          "name": "Purple"
+        },
+        {
+          "hex": "#1F40A7",
+          "pct": 4.9,
+          "name": "Navy Blue"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-01-26T09:51:56.258441+00:00"
+    },
+    {
+      "id": "printables:607126",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "lazy panda keychain multicolor",
+      "url": "https://www.printables.com/model/607126-lazy-panda-keychain-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/607126/images/4825975_1d983812-3a08-4ead-9832-93cf8d7a82b3_2857332a-2c19-46f7-9d4e-892a2e291d4d/20230810_114727.jpg",
+      "creator": "Behnam",
+      "creatorUrl": "https://www.printables.com/@Behnam",
+      "attribution": "Behnam on Printables",
+      "likes": 96,
+      "downloads": 637,
+      "popularityScore": 570.6,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#C79D82",
+          "pct": 43.4,
+          "name": "Beige"
+        },
+        {
+          "hex": "#60341F",
+          "pct": 23.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#171B1E",
+          "pct": 16.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#A3B4BA",
+          "pct": 12.8,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#62635D",
+          "pct": 3.8,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-11-25T05:22:41.827924+00:00"
+    },
+    {
+      "id": "printables:1576589",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Articulated Print-in-Place Chameleon – Multicolor Flexi Model",
+      "url": "https://www.printables.com/model/1576589-articulated-print-in-place-chameleon-multicolor-fl",
+      "thumbnailUrl": "https://media.printables.com/media/prints/b2410432-5bab-4912-a627-c94e32940865/images/11874228_92b9e888-ef4b-485b-b4fc-41d531c67fa6_14487e42-7c9d-4d55-922b-e969af3ae936/2.png",
+      "creator": "FlexiMania",
+      "creatorUrl": "https://www.printables.com/@FlexiMania",
+      "attribution": "FlexiMania on Printables",
+      "likes": 95,
+      "downloads": 608,
+      "popularityScore": 568.2,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#C58174",
+          "pct": 36.2,
+          "name": "Beige"
+        },
+        {
+          "hex": "#6CCA3A",
+          "pct": 22.0,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#59383D",
+          "pct": 18.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#A45EE2",
+          "pct": 13.1,
+          "name": "Purple"
+        },
+        {
+          "hex": "#351C4F",
+          "pct": 6.4,
+          "name": "Plum"
+        },
+        {
+          "hex": "#52C5C6",
+          "pct": 4.3,
+          "name": "Turquoise"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-02-08T10:58:05.836670+00:00"
+    },
+    {
+      "id": "printables:954364",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "Multi material TPU pliers",
+      "url": "https://www.printables.com/model/954364-multi-material-tpu-pliers",
+      "thumbnailUrl": "https://media.printables.com/media/prints/954364/images/7278966_923e4912-242b-4640-9803-948ad6f71536_df5874d3-e438-41cc-bc50-11813153df3c/photo_2024-07-25_21-22-13-2.jpg",
+      "creator": "Arekseon",
+      "creatorUrl": "https://www.printables.com/@Arekseon_380668",
+      "attribution": "Arekseon on Printables",
+      "likes": 61,
+      "downloads": 731,
+      "popularityScore": 562.5,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#111414",
+          "pct": 70.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#0D365C",
+          "pct": 19.1,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#495252",
+          "pct": 6.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#77817F",
+          "pct": 4.6,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "TPU",
+        "TPU"
+      ],
+      "publishedAt": "2024-07-26T04:26:57.667606+00:00"
+    },
+    {
+      "id": "printables:11296",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Clash Royale - Legendary King's Chest (Multicolor/Multimaterial)",
+      "url": "https://www.printables.com/model/11296-clash-royale-legendary-kings-chest-multicolormulti",
+      "thumbnailUrl": "https://media.printables.com/media/prints/11296/images/96549_e7a011f6-e9c7-4e1f-a25f-5cf0242466ca/img_33401_11296.jpg",
+      "creator": "Mathieu",
+      "creatorUrl": "https://www.printables.com/@Mathieu",
+      "attribution": "Mathieu on Printables",
+      "likes": 73,
+      "downloads": 605,
+      "popularityScore": 558.5,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#242827",
+          "pct": 78.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#5F93A3",
+          "pct": 12.2,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#828179",
+          "pct": 9.3,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2020-01-04T00:55:20.581065+00:00"
+    },
+    {
+      "id": "printables:1608829",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "Massage Roller Multi Material TPU Strong & Comfortable",
+      "url": "https://www.printables.com/model/1608829-massage-roller-multi-material-tpu-strong-comfortab",
+      "thumbnailUrl": "https://media.printables.com/media/prints/eaf6c71b-67dd-4d1b-827a-b8fb76d10881/images/12103736_a64a6326-0be2-4b6f-b5b8-053d1524e64a_16b7eb0d-97c0-4588-b845-1cf8b0f6a31c/massage-9755.jpg",
+      "creator": "Meister Edel",
+      "creatorUrl": "https://www.printables.com/@MeisterEdel",
+      "attribution": "Meister Edel on Printables",
+      "likes": 133,
+      "downloads": 236,
+      "popularityScore": 557.8,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#2AABE7",
+          "pct": 39.0,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#E2D8C9",
+          "pct": 18.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#156682",
+          "pct": 13.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#8F8C89",
+          "pct": 11.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#444141",
+          "pct": 10.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#102B35",
+          "pct": 8.0,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "TPU",
+        "TPU"
+      ],
+      "publishedAt": "2026-02-20T10:55:16.409898+00:00"
+    },
+    {
+      "id": "printables:702509",
+      "source": "Printables",
+      "category": "Gaming & Pop Culture",
+      "title": "Multicolor Koraidon 4 colors Pokémon",
+      "url": "https://www.printables.com/model/702509-multicolor-koraidon-4-colors-pokemon",
+      "thumbnailUrl": "https://media.printables.com/media/prints/702509/images/5513896_c4cab375-e5fa-4ea8-84c0-fbbc2db798da_0e1b3f2e-8dd7-4bd5-bd7c-ff059756c9c1/20240101_125103.jpg",
+      "creator": "lucky boi",
+      "creatorUrl": "https://www.printables.com/@luckyboi_380639",
+      "attribution": "lucky boi on Printables",
+      "likes": 89,
+      "downloads": 498,
+      "popularityScore": 557.6,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#702D1D",
+          "pct": 36.4,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#A97258",
+          "pct": 19.8,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#454348",
+          "pct": 18.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#96B9D4",
+          "pct": 13.8,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#B3A199",
+          "pct": 11.6,
+          "name": "Beige"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-02-05T02:47:18.910085+00:00"
+    },
+    {
+      "id": "printables:11202",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "Multi-Material hinged Roll-Up Box experiment.. TPU / PLA",
+      "url": "https://www.printables.com/model/11202-multi-material-hinged-roll-up-box-experiment-tpu-p",
+      "thumbnailUrl": "https://media.printables.com/media/prints/11202/images/95547_dabd29d1-c97a-4b3d-b7cb-f2efac6746e6/multimaterial.png",
+      "creator": "Rainer",
+      "creatorUrl": "https://www.printables.com/@Rainer_6508",
+      "attribution": "Rainer on Printables",
+      "likes": 72,
+      "downloads": 577,
+      "popularityScore": 555.8,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#D6B53F",
+          "pct": 73.8,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#803027",
+          "pct": 13.7,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#9C6A3C",
+          "pct": 12.5,
+          "name": "Caramel"
+        }
+      ],
+      "materials": [
+        "PLA",
+        "TPU"
+      ],
+      "publishedAt": "2019-11-24T07:08:35.156004+00:00"
+    },
+    {
+      "id": "printables:2125",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Pac-Man & Ghosts planters (multicolor)",
+      "url": "https://www.printables.com/model/2125-pac-man-ghosts-planters-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/2125/images/13207_8601752a-fcaf-4a17-9ea8-3b8a0963f5ad/pac-man_planters.png",
+      "creator": "acorderob",
+      "creatorUrl": "https://www.printables.com/@acorderob",
+      "attribution": "acorderob on Printables",
+      "likes": 84,
+      "downloads": 460,
+      "popularityScore": 552.1,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#2C305C",
+          "pct": 32.2,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#2E2926",
+          "pct": 22.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#96372F",
+          "pct": 18.4,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#C1923C",
+          "pct": 17.9,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#A99C96",
+          "pct": 9.3,
+          "name": "Beige"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2019-05-02T14:56:46.519727+00:00"
+    },
+    {
+      "id": "printables:692659",
+      "source": "Printables",
+      "category": "Gaming & Pop Culture",
+      "title": "Multicolor Metagross 4 colors Pokémon",
+      "url": "https://www.printables.com/model/692659-multicolor-metagross-4-colors-pokemon",
+      "thumbnailUrl": "https://media.printables.com/media/prints/692659/images/5444854_792a79bf-2267-494d-8ff3-5ff1faf60a74_8b768682-fbc5-4ef5-ba03-20efd12d1c52/20231224_151220.jpg",
+      "creator": "lucky boi",
+      "creatorUrl": "https://www.printables.com/@luckyboi_380639",
+      "attribution": "lucky boi on Printables",
+      "likes": 62,
+      "downloads": 576,
+      "popularityScore": 550.8,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#332623",
+          "pct": 44.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#907C72",
+          "pct": 19.9,
+          "name": "Beige"
+        },
+        {
+          "hex": "#5D535E",
+          "pct": 12.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#D1B89B",
+          "pct": 11.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#848CAC",
+          "pct": 5.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#80471A",
+          "pct": 4.8,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-02-05T02:50:20.766351+00:00"
+    },
+    {
+      "id": "printables:366055",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Spiderman keychain multicolor",
+      "url": "https://www.printables.com/model/366055-spiderman-keychain-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/366055/images/3091482_9d2a8547-5acc-4e8a-beda-f228f9b7d675/img_0297.jpg",
+      "creator": "jumbre23",
+      "creatorUrl": "https://www.printables.com/@jumbre23",
+      "attribution": "jumbre23 on Printables",
+      "likes": 55,
+      "downloads": 613,
+      "popularityScore": 550.4,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#693529",
+          "pct": 86.5,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#D1DADE",
+          "pct": 6.8,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#7F6652",
+          "pct": 6.7,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-01-11T14:58:46.638669+00:00"
+    },
+    {
+      "id": "printables:844509",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "TPU Air Duster 9000 (multi-material optimised)",
+      "url": "https://www.printables.com/model/844509-tpu-air-duster-9000-multi-material-optimised",
+      "thumbnailUrl": "https://media.printables.com/media/prints/844509/images/6500827_3612b901-1a4a-4cea-8f15-24d391e2cc35_88851a99-ee02-4afb-bcd9-0d1db3fb5267/20240415_070545893_ios-1.jpg",
+      "creator": "chylld",
+      "creatorUrl": "https://www.printables.com/@chylld",
+      "attribution": "chylld on Printables",
+      "likes": 75,
+      "downloads": 491,
+      "popularityScore": 550.2,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#EE471E",
+          "pct": 30.1,
+          "name": "Red"
+        },
+        {
+          "hex": "#0E0805",
+          "pct": 28.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#B2A8A0",
+          "pct": 25.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#774C34",
+          "pct": 8.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#EADEC3",
+          "pct": 7.2,
+          "name": "Cream"
+        }
+      ],
+      "materials": [
+        "TPU",
+        "TPU"
+      ],
+      "publishedAt": "2024-04-15T07:35:26.594370+00:00"
+    },
+    {
+      "id": "printables:1105205",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Multicolour Pokemon chess",
+      "url": "https://www.printables.com/model/1105205-multicolour-pokemon-chess",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1105205/images/8351812_1f56a72d-c42b-405c-aa5a-43e27a762913_3b88117b-c950-4427-8bc9-625a35b23ee3/zdjecie-od-kuba-4.jpg",
+      "creator": "@Kuba3dPrints",
+      "creatorUrl": "https://www.printables.com/@Kuba3dPrints_2500061",
+      "attribution": "@Kuba3dPrints on Printables",
+      "likes": 81,
+      "downloads": 407,
+      "popularityScore": 546.0,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#60645E",
+          "pct": 27.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#911615",
+          "pct": 22.5,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#24292B",
+          "pct": 19.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#50A0B8",
+          "pct": 15.1,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#16386A",
+          "pct": 8.8,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#C66C1F",
+          "pct": 6.9,
+          "name": "Caramel"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-01-07T17:57:20.680285+00:00"
+    },
+    {
+      "id": "printables:1551282",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Flexi Articulated Fox (Multicolor)",
+      "url": "https://www.printables.com/model/1551282-flexi-articulated-fox-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/d3561018-989f-4f6d-9cae-8b4cfd49ce21/images/11696168_0a9d9b79-dcc1-4467-9efe-7e4ae169e7b4_9553ea03-036f-405f-bf0a-8a7c27cc3d16/2.png",
+      "creator": "WiggleWorks",
+      "creatorUrl": "https://www.printables.com/@WiggleWorks_4212202",
+      "attribution": "WiggleWorks on Printables",
+      "likes": 53,
+      "downloads": 528,
+      "popularityScore": 541.7,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#CF6941",
+          "pct": 77.0,
+          "name": "Orange"
+        },
+        {
+          "hex": "#2488EE",
+          "pct": 10.3,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#C3AAA3",
+          "pct": 6.8,
+          "name": "Beige"
+        },
+        {
+          "hex": "#594C4C",
+          "pct": 5.9,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-03-10T23:04:16.611134+00:00"
+    },
+    {
+      "id": "printables:692638",
+      "source": "Printables",
+      "category": "Gaming & Pop Culture",
+      "title": "Multicolor cubone 3 colors Pokémon",
+      "url": "https://www.printables.com/model/692638-multicolor-cubone-3-colors-pokemon",
+      "thumbnailUrl": "https://media.printables.com/media/prints/692638/images/5444772_d239e319-4293-4fec-8903-144dd24e3f2d_00c98629-1639-4111-9f82-637b1586b8b5/20231222_090345.jpg",
+      "creator": "lucky boi",
+      "creatorUrl": "https://www.printables.com/@luckyboi_380639",
+      "attribution": "lucky boi on Printables",
+      "likes": 57,
+      "downloads": 482,
+      "popularityScore": 539.5,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#3A4356",
+          "pct": 30.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#F8F8F2",
+          "pct": 28.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#67483C",
+          "pct": 23.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#C0B6A9",
+          "pct": 11.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#94B7D2",
+          "pct": 6.5,
+          "name": "Blue Gray"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-02-05T02:51:36.631930+00:00"
+    },
+    {
+      "id": "printables:6135",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Sugar Skull Vase (Multicolor)",
+      "url": "https://www.printables.com/model/6135-sugar-skull-vase-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/6135/images/40479_5d413078-a6f6-47d8-8350-b8f6f2079bff/marca-de-agua-pagina-copyright.jpg",
+      "creator": "SPD3D",
+      "creatorUrl": "https://www.printables.com/@SPD3D_3789",
+      "attribution": "SPD3D on Printables",
+      "likes": 66,
+      "downloads": 407,
+      "popularityScore": 537.5,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#E7E3D6",
+          "pct": 38.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#AA966D",
+          "pct": 22.2,
+          "name": "Beige"
+        },
+        {
+          "hex": "#639AAB",
+          "pct": 12.3,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#E14679",
+          "pct": 11.9,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#B3BA33",
+          "pct": 7.7,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#584C4B",
+          "pct": 7.3,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2019-10-10T19:54:12.898807+00:00"
+    },
+    {
+      "id": "printables:1711171",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Multifunctional Turtle planter multicolor",
+      "url": "https://www.printables.com/model/1711171-multifunctional-turtle-planter-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/52290d55-a924-49b1-8b00-d1be82391381/images/12842613_40fe3ac1-e982-4619-bad9-f425280ca995_c8d2f6de-fa81-4863-bb6e-e9136cbad831/whatsapp-image-2026-04-24-at-085811.jpeg",
+      "creator": "3D MAGIC",
+      "creatorUrl": "https://www.printables.com/@3dmagicc",
+      "attribution": "3D MAGIC on Printables",
+      "likes": 89,
+      "downloads": 268,
+      "popularityScore": 537.4,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#1F556E",
+          "pct": 49.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#152832",
+          "pct": 46.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#68797C",
+          "pct": 4.0,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-05-05T07:04:49.662220+00:00"
+    },
+    {
+      "id": "printables:959776",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Multicolor Spiral Chess Remix",
+      "url": "https://www.printables.com/model/959776-multicolor-spiral-chess-remix",
+      "thumbnailUrl": "https://media.printables.com/media/prints/959776/images/7329837_45cdc288-1dce-47d5-99d7-b8ad9d6f1e91_816adef1-6c13-493b-b551-1db721ce0ec4/chess2.jpg",
+      "creator": "Oak",
+      "creatorUrl": "https://www.printables.com/@Oak_89017",
+      "attribution": "Oak on Printables",
+      "likes": 64,
+      "downloads": 397,
+      "popularityScore": 535.2,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#2A2A2A",
+          "pct": 55.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#949395",
+          "pct": 25.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#5F5F60",
+          "pct": 19.1,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-08-12T18:13:03.732399+00:00"
+    },
+    {
+      "id": "printables:107027",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Monster Logo Magnet (Multicolor)",
+      "url": "https://www.printables.com/model/107027-monster-logo-magnet-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/107027/images/1064950_35e59deb-4690-45f4-aff1-e7e67da4a4e3/monster_magnet_irl.jpg",
+      "creator": "CS Wilson Prints",
+      "creatorUrl": "https://www.printables.com/@CSWilsonPrints",
+      "attribution": "CS Wilson Prints on Printables",
+      "likes": 54,
+      "downloads": 393,
+      "popularityScore": 528.4,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#3D3C38",
+          "pct": 42.7,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#889088",
+          "pct": 33.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#887258",
+          "pct": 23.6,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2021-12-28T01:53:23.655817+00:00"
+    },
+    {
+      "id": "printables:748784",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "1/14 Scale Traffic Drum - Multicolor - No Supports - Removable Base",
+      "url": "https://www.printables.com/model/748784-114-scale-traffic-drum-multicolor-no-supports-remo",
+      "thumbnailUrl": "https://media.printables.com/media/prints/748784/images/5844697_187d0aae-43bd-4157-a56c-d625a7504b84_4344117f-5c47-4af6-961e-304e884067a4/jmd_2950.jpg",
+      "creator": "DaTryhard22",
+      "creatorUrl": "https://www.printables.com/@jarrettdavisc_947562",
+      "attribution": "DaTryhard22 on Printables",
+      "likes": 77,
+      "downloads": 253,
+      "popularityScore": 528.2,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#F07B37",
+          "pct": 57.6,
+          "name": "Orange"
+        },
+        {
+          "hex": "#B07B6F",
+          "pct": 26.0,
+          "name": "Beige"
+        },
+        {
+          "hex": "#2C201F",
+          "pct": 10.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#DFCBCC",
+          "pct": 5.7,
+          "name": "Pearl White"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-02-03T03:24:44.199813+00:00"
+    },
+    {
+      "id": "printables:207595",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "COLORFUL  DICE- DADO MULTICOLOR",
+      "url": "https://www.printables.com/model/207595-colorful-dice-dado-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/207595/images/1907677_333d1fd7-1b7c-48e7-99c4-b147b9e1565f/1.png",
+      "creator": "giuliancol",
+      "creatorUrl": "https://www.printables.com/@giuliancol",
+      "attribution": "giuliancol on Printables",
+      "likes": 69,
+      "downloads": 295,
+      "popularityScore": 527.5,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#C1923A",
+          "pct": 29.7,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#282A51",
+          "pct": 24.3,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#993F38",
+          "pct": 23.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#3A623A",
+          "pct": 11.2,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#A7A7A6",
+          "pct": 11.0,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2022-05-17T14:16:45.237984+00:00"
+    },
+    {
+      "id": "printables:1552867",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Flexi Articulated Hippo (Multicolor)",
+      "url": "https://www.printables.com/model/1552867-flexi-articulated-hippo-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/c076b4e9-0f35-442b-86f1-f8d47e825993/images/11707002_652746cf-c80e-4554-b338-9640da7d4d5d_b521ea2f-2741-4cd1-9f3a-0705b16cf18b/2.png",
+      "creator": "WiggleWorks",
+      "creatorUrl": "https://www.printables.com/@WiggleWorks_4212202",
+      "attribution": "WiggleWorks on Printables",
+      "likes": 52,
+      "downloads": 383,
+      "popularityScore": 525.9,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#787477",
+          "pct": 75.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#464346",
+          "pct": 14.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#2488EE",
+          "pct": 10.2,
+          "name": "Azure Blue"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-03-10T23:03:04.428383+00:00"
+    },
+    {
+      "id": "printables:442240",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Mario LED lamp - Multicolor / Single extruder",
+      "url": "https://www.printables.com/model/442240-mario-led-lamp-multicolor-single-extruder",
+      "thumbnailUrl": "https://media.printables.com/media/prints/442240/images/3653002_34ea584e-5f44-47e2-8a14-755ad7a280c7/affiche.png",
+      "creator": "Gecko3D",
+      "creatorUrl": "https://www.printables.com/@Badbeast",
+      "attribution": "Gecko3D on Printables",
+      "likes": 76,
+      "downloads": 238,
+      "popularityScore": 525.8,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#E8DDDE",
+          "pct": 30.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#DB808F",
+          "pct": 28.8,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#3F2D2D",
+          "pct": 16.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#A83E36",
+          "pct": 10.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#89817D",
+          "pct": 7.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#D9C6A4",
+          "pct": 6.0,
+          "name": "Cream"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-04-04T06:19:11.878855+00:00"
+    },
+    {
+      "id": "printables:362378",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Multicolor TS100, TS101, TS80, TS80P, & Pinecil Cutout Case",
+      "url": "https://www.printables.com/model/362378-multicolor-ts100-ts101-ts80-ts80p-pinecil-cutout-c",
+      "thumbnailUrl": "https://media.printables.com/media/prints/362378/images/3081589_be7fcbfc-44ab-415e-95d4-dec2ba89103c/snapchat-664248543.jpg",
+      "creator": "Tpp4",
+      "creatorUrl": "https://www.printables.com/@Tpp4",
+      "attribution": "Tpp4 on Printables",
+      "likes": 60,
+      "downloads": 317,
+      "popularityScore": 523.8,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#D97654",
+          "pct": 32.3,
+          "name": "Orange"
+        },
+        {
+          "hex": "#78719B",
+          "pct": 26.0,
+          "name": "Purple"
+        },
+        {
+          "hex": "#7C4633",
+          "pct": 15.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#82A394",
+          "pct": 14.4,
+          "name": "Mint"
+        },
+        {
+          "hex": "#B77380",
+          "pct": 11.6,
+          "name": "Magenta"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-01-09T21:33:38.098616+00:00"
+    },
+    {
+      "id": "printables:15127",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Tardis Dice Tower (multicolor)",
+      "url": "https://www.printables.com/model/15127-tardis-dice-tower-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/15127/images/142127_6ad0d1e1-0d14-421e-98fc-36d17bb920c5/tdt_mmu1_15127.jpg",
+      "creator": "TickTock",
+      "creatorUrl": "https://www.printables.com/@TickTock",
+      "attribution": "TickTock on Printables",
+      "likes": 67,
+      "downloads": 250,
+      "popularityScore": 520.8,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#1B39AB",
+          "pct": 89.6,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#7C85B6",
+          "pct": 5.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#3D211C",
+          "pct": 5.1,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2019-12-20T14:01:16.412783+00:00"
+    },
+    {
+      "id": "printables:1000772",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Minecraft Pencil Case Shutter Box- Multicolor AMS/MMU",
+      "url": "https://www.printables.com/model/1000772-minecraft-pencil-case-shutter-box-multicolor-amsmm",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1000772/images/7614521_0e5c11e2-a899-4108-9e44-0d8d40b59855_3acfa9d8-e2b6-4d22-80da-13bbc4952b66/20240908_150637.jpg",
+      "creator": "Mat3d",
+      "creatorUrl": "https://www.printables.com/@Mat3d_1888473",
+      "attribution": "Mat3d on Printables",
+      "likes": 54,
+      "downloads": 296,
+      "popularityScore": 516.7,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#2C585A",
+          "pct": 56.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#171B1F",
+          "pct": 18.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#764953",
+          "pct": 8.9,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#C2B6B7",
+          "pct": 8.1,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#658A8B",
+          "pct": 7.7,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-09-08T17:19:33.458344+00:00"
+    },
+    {
+      "id": "printables:727930",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Multicolor Mushroom Wall Art",
+      "url": "https://www.printables.com/model/727930-multicolor-mushroom-wall-art",
+      "thumbnailUrl": "https://media.printables.com/media/prints/727930/images/5698976_e84fd706-f8b0-4d6b-a763-d3c938f07a9f_bf32b6a6-8e23-4697-8c0f-219482785ae4/mushwallart.jpg",
+      "creator": "st3amboat",
+      "creatorUrl": "https://www.printables.com/@st3amboat",
+      "attribution": "st3amboat on Printables",
+      "likes": 74,
+      "downloads": 160,
+      "popularityScore": 514.6,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#2C2C29",
+          "pct": 46.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#E0D8C5",
+          "pct": 33.1,
+          "name": "Cream"
+        },
+        {
+          "hex": "#737B79",
+          "pct": 20.5,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-01-19T03:28:00.617776+00:00"
+    },
+    {
+      "id": "printables:833361",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Easy Filament Change Multicolor Citrus Slice Wall Plaque Hanging - Orange Slice Circle, Lemon, Lime, Grapefruit Coaster",
+      "url": "https://www.printables.com/model/833361-easy-filament-change-multicolor-citrus-slice-wall",
+      "thumbnailUrl": "https://media.printables.com/media/prints/833361/images/6431163_dd79dcca-8c00-40bb-afd1-81653d24b446_4d8bb773-060b-4fce-b164-729048ef3759/pxl_20240406_0345328512.jpg",
+      "creator": "TwirlygrlandMom",
+      "creatorUrl": "https://www.printables.com/@TwirlygrlandMom",
+      "attribution": "TwirlygrlandMom on Printables",
+      "likes": 64,
+      "downloads": 209,
+      "popularityScore": 513.2,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#AC5058",
+          "pct": 50.0,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#97A5B2",
+          "pct": 24.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#C58947",
+          "pct": 10.7,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#93747B",
+          "pct": 9.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#252433",
+          "pct": 5.2,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-04-15T06:20:39.526839+00:00"
+    },
+    {
+      "id": "printables:1555267",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Flexi Articulated Bee (Multicolor)",
+      "url": "https://www.printables.com/model/1555267-flexi-articulated-bee-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/929eebc0-7699-42ab-9fb1-5cb52c2e849c/images/11723785_58395ce3-f8a0-4fa6-b184-e8874033484f_36d0e438-52c5-48fd-ba81-81d6093ba75d/2.png",
+      "creator": "WiggleWorks",
+      "creatorUrl": "https://www.printables.com/@WiggleWorks_4212202",
+      "attribution": "WiggleWorks on Printables",
+      "likes": 44,
+      "downloads": 328,
+      "popularityScore": 513.0,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#413E41",
+          "pct": 43.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#C9A121",
+          "pct": 35.7,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#2388EE",
+          "pct": 9.8,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#787576",
+          "pct": 7.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#705328",
+          "pct": 4.0,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-03-10T23:03:51.620110+00:00"
+    },
+    {
+      "id": "printables:531668",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "BMW Logo / Coaster - Multicolor - MMU",
+      "url": "https://www.printables.com/model/531668-bmw-logo-coaster-multicolor-mmu",
+      "thumbnailUrl": "https://media.printables.com/media/prints/531668/images/4293094_505ed5df-8871-45af-8498-1ea478d85c9e/pxl_20230720_123127151.jpg",
+      "creator": "TheNore",
+      "creatorUrl": "https://www.printables.com/@TheNore",
+      "attribution": "TheNore on Printables",
+      "likes": 36,
+      "downloads": 365,
+      "popularityScore": 511.5,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#3E4641",
+          "pct": 49.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#CADAD0",
+          "pct": 29.5,
+          "name": "Mint"
+        },
+        {
+          "hex": "#089CE1",
+          "pct": 15.3,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#6D7A75",
+          "pct": 5.7,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-06-12T12:31:11.172627+00:00"
+    },
+    {
+      "id": "printables:506013",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Flexi Zebra multicolor",
+      "url": "https://www.printables.com/model/506013-flexi-zebra-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/506013/images/4107127_f121231e-cc8d-4956-87ba-e3f1111ba03d/35f68535-1d80-47c3-a0a8-bbdeb65dbc89.jpeg",
+      "creator": "RestoreDoctor",
+      "creatorUrl": "https://www.printables.com/@RestoreDoctor",
+      "attribution": "RestoreDoctor on Printables",
+      "likes": 46,
+      "downloads": 290,
+      "popularityScore": 509.4,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#939393",
+          "pct": 45.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#6C6C6A",
+          "pct": 20.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#343431",
+          "pct": 20.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#919E65",
+          "pct": 8.5,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#535F2B",
+          "pct": 5.7,
+          "name": "Forest Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-07-31T11:47:07.907358+00:00"
+    },
+    {
+      "id": "printables:1097628",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Multicolor Color Test Cube Dice",
+      "url": "https://www.printables.com/model/1097628-multicolor-color-test-cube-dice",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1097628/images/8297017_7df8613d-c2a7-426f-8247-d74313afd0dd_0a47678b-eef3-4eee-aa8c-32dc80f2bb57/bild_2024-12-04_231939900.png",
+      "creator": "Meister Edel",
+      "creatorUrl": "https://www.printables.com/@MeisterEdel",
+      "attribution": "Meister Edel on Printables",
+      "likes": 23,
+      "downloads": 410,
+      "popularityScore": 506.8,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#505050",
+          "pct": 60.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#929292",
+          "pct": 16.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#863144",
+          "pct": 9.1,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#7C4004",
+          "pct": 7.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#CC562A",
+          "pct": 6.2,
+          "name": "Red"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-03-04T08:58:26.774271+00:00"
+    },
+    {
+      "id": "printables:1608843",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "TPU Hinge Multi Material Strong & Scaleable",
+      "url": "https://www.printables.com/model/1608843-tpu-hinge-multi-material-strong-scaleable",
+      "thumbnailUrl": "https://media.printables.com/media/prints/35f52702-e7cb-43f9-ae19-3cebd9b2da08/images/12103815_db2f1544-f57c-4a31-acba-3396f361e7e5_7891d2f5-d583-40d6-8cb7-6048aad74915/hinge-9738.jpg",
+      "creator": "Meister Edel",
+      "creatorUrl": "https://www.printables.com/@MeisterEdel",
+      "attribution": "Meister Edel on Printables",
+      "likes": 63,
+      "downloads": 93,
+      "popularityScore": 494.7,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#F6EAD8",
+          "pct": 65.1,
+          "name": "Cream"
+        },
+        {
+          "hex": "#20B5F0",
+          "pct": 15.9,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#B5CDDD",
+          "pct": 14.5,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#757068",
+          "pct": 4.6,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "TPU",
+        "TPU"
+      ],
+      "publishedAt": "2026-02-20T10:54:22.905578+00:00"
+    },
+    {
+      "id": "printables:1485524",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Owlbear D&D miniature - with multicolor file",
+      "url": "https://www.printables.com/model/1485524-owlbear-dd-miniature-with-multicolor-file",
+      "thumbnailUrl": "https://media.printables.com/media/prints/bf52af0e-9dae-4894-9f00-0b08d768880e/images/11194779_9c7f0c5e-6d33-44fd-bd2a-1d684497f9fe_6531b613-f1cb-4a23-b134-b998741fab6c/33a85ce1-91fc-4825-beca-7a5fc50c32ca.jpg",
+      "creator": "Ibex",
+      "creatorUrl": "https://www.printables.com/@Ibex",
+      "attribution": "Ibex on Printables",
+      "likes": 40,
+      "downloads": 170,
+      "popularityScore": 483.6,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#675A56",
+          "pct": 48.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#9B8A80",
+          "pct": 39.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#1E1A19",
+          "pct": 12.0,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-01-16T21:09:05.582446+00:00"
+    },
+    {
+      "id": "printables:612931",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Coaster Multicolor Pelagic Maze Remix",
+      "url": "https://www.printables.com/model/612931-coaster-multicolor-pelagic-maze-remix",
+      "thumbnailUrl": "https://media.printables.com/media/prints/612931/images/6119997_a9f30147-e848-4fef-aba7-8b93fef41403_82262793-5994-435a-a35a-492adbcaa440/img_4352w.jpeg",
+      "creator": "Extrutim",
+      "creatorUrl": "https://www.printables.com/@Extrutim",
+      "attribution": "Extrutim on Printables",
+      "likes": 51,
+      "downloads": 99,
+      "popularityScore": 482.6,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#C7D1DB",
+          "pct": 44.5,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#888F93",
+          "pct": 22.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#3E4F4C",
+          "pct": 15.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#349EA7",
+          "pct": 6.9,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#171F1C",
+          "pct": 5.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#135A2F",
+          "pct": 5.1,
+          "name": "Forest Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-03-02T18:01:13.626992+00:00"
+    },
+    {
+      "id": "printables:634975",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Kanagawa Wavepattern coaster Multicolor prusa xl 5 heads/2 heads",
+      "url": "https://www.printables.com/model/634975-kanagawa-wavepattern-coaster-multicolor-prusa-xl-5",
+      "thumbnailUrl": "https://media.printables.com/media/prints/634975/images/5024484_4f8d0515-7779-4445-a9fc-8ab8c69eaf25_ef0cc56c-5a9a-4949-8a91-67b6ff2415b2/img_8517.jpeg",
+      "creator": "Harashi",
+      "creatorUrl": "https://www.printables.com/@Harashi",
+      "attribution": "Harashi on Printables",
+      "likes": 46,
+      "downloads": 118,
+      "popularityScore": 480.4,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#373738",
+          "pct": 56.7,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#7E7476",
+          "pct": 16.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#ABBBBE",
+          "pct": 14.4,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#AB9B71",
+          "pct": 9.0,
+          "name": "Beige"
+        },
+        {
+          "hex": "#2E386C",
+          "pct": 3.6,
+          "name": "Navy Blue"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-11-03T10:09:07+00:00"
+    },
+    {
+      "id": "printables:909074",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Multicolor Mimic Chest",
+      "url": "https://www.printables.com/model/909074-multicolor-mimic-chest",
+      "thumbnailUrl": "https://media.printables.com/media/prints/909074/images/6954019_b86167d5-b18c-4d3a-9c8b-787247999b0a_9ab1da8b-db84-4376-b627-24e66104bece/pxl_20240612_021816243.jpg",
+      "creator": "Oak",
+      "creatorUrl": "https://www.printables.com/@Oak_89017",
+      "attribution": "Oak on Printables",
+      "likes": 36,
+      "downloads": 173,
+      "popularityScore": 479.3,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#C33F65",
+          "pct": 30.0,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#7F776D",
+          "pct": 21.7,
+          "name": "Grey"
+        },
+        {
+          "hex": "#211A1A",
+          "pct": 15.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#BEB3A3",
+          "pct": 12.1,
+          "name": "Beige"
+        },
+        {
+          "hex": "#BE5B18",
+          "pct": 12.0,
+          "name": "Orange"
+        },
+        {
+          "hex": "#6F1D1D",
+          "pct": 8.8,
+          "name": "Burgundy"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-04-01T05:12:48.224780+00:00"
+    },
+    {
+      "id": "printables:603552",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Multicolor Fallout Vault Boy Magnet",
+      "url": "https://www.printables.com/model/603552-multicolor-fallout-vault-boy-magnet",
+      "thumbnailUrl": "https://media.printables.com/media/prints/603552/images/4801463_ad545800-6ab4-47e0-83f3-c0a4702c191b_7426ed74-bf6a-4d3a-b2ba-c143b1f56bcb/img_0869.jpeg",
+      "creator": "wotfan69",
+      "creatorUrl": "https://www.printables.com/@wotfan69_316780",
+      "attribution": "wotfan69 on Printables",
+      "likes": 44,
+      "downloads": 119,
+      "popularityScore": 478.1,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#2F3D65",
+          "pct": 52.1,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#DBAD75",
+          "pct": 26.1,
+          "name": "Beige"
+        },
+        {
+          "hex": "#4E4037",
+          "pct": 11.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#836754",
+          "pct": 10.1,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-10-05T01:53:30.827052+00:00"
+    },
+    {
+      "id": "printables:765810",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Gilette Mach 3 Travel Case multicolor with magnets",
+      "url": "https://www.printables.com/model/765810-gilette-mach-3-travel-case-multicolor-with-magnets",
+      "thumbnailUrl": "https://media.printables.com/media/prints/765810/images/8015613_6c1fb3aa-01e6-477f-a2a3-2d3651ef3164_57f3f944-afcb-4aa6-80ab-80411b8f0378/pxl_20241101_105734041.jpg",
+      "creator": "Mikołaj",
+      "creatorUrl": "https://www.printables.com/@Mikoaj",
+      "attribution": "Mikołaj on Printables",
+      "likes": 31,
+      "downloads": 193,
+      "popularityScore": 477.3,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#5070B4",
+          "pct": 75.0,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#74614C",
+          "pct": 15.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#23293A",
+          "pct": 9.4,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-02-03T10:45:49.780881+00:00"
+    },
+    {
+      "id": "printables:971664",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Moonlight Bonsai - Multicolor Wall Art (Glow in the Dark)",
+      "url": "https://www.printables.com/model/971664-moonlight-bonsai-multicolor-wall-art-glow-in-the-d",
+      "thumbnailUrl": "https://media.printables.com/media/prints/971664/images/7413331_238a1bdb-8978-40d1-9a31-641b3632ee2c_446f6e75-6109-4695-84e7-20beffffc6ca/slicer1.png",
+      "creator": "Vortex",
+      "creatorUrl": "https://www.printables.com/@Vortex_2258391",
+      "attribution": "Vortex on Printables",
+      "likes": 36,
+      "downloads": 161,
+      "popularityScore": 476.8,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#48AC05",
+          "pct": 68.0,
+          "name": "Green"
+        },
+        {
+          "hex": "#0A7187",
+          "pct": 24.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#3C562C",
+          "pct": 7.8,
+          "name": "Forest Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-08-12T23:40:31.270102+00:00"
+    },
+    {
+      "id": "printables:757962",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Axis and Allies compact case (multicolor)",
+      "url": "https://www.printables.com/model/757962-axis-and-allies-compact-case-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/757962/images/5912284_60416fee-4021-49c2-943d-21a8d0156aad_207472ed-b3e0-4082-994a-5870e3d88cbb/axisallies_tray_usa2.png",
+      "creator": "mach3d",
+      "creatorUrl": "https://www.printables.com/@mach3d_741750",
+      "attribution": "mach3d on Printables",
+      "likes": 22,
+      "downloads": 240,
+      "popularityScore": 475.8,
+      "colorCount": 2,
+      "colors": [
+        {
+          "hex": "#4EAF22",
+          "pct": 82.8,
+          "name": "Green"
+        },
+        {
+          "hex": "#1D650C",
+          "pct": 17.2,
+          "name": "Forest Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-02-09T17:56:00.674762+00:00"
+    },
+    {
+      "id": "printables:336399",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Multicolor Flipper Logo Case - xile6",
+      "url": "https://www.printables.com/model/336399-multicolor-flipper-logo-case-xile6",
+      "thumbnailUrl": "https://media.printables.com/media/prints/336399/images/2879812_fb2ff164-e966-46a9-852e-3a344e7996c3/20221209_165548.jpg",
+      "creator": "Xile6",
+      "creatorUrl": "https://www.printables.com/@Xile6",
+      "attribution": "Xile6 on Printables",
+      "likes": 24,
+      "downloads": 219,
+      "popularityScore": 473.8,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#121413",
+          "pct": 56.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#B9B7B8",
+          "pct": 22.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#B09164",
+          "pct": 13.3,
+          "name": "Beige"
+        },
+        {
+          "hex": "#79746E",
+          "pct": 8.0,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2022-12-10T00:57:43.719138+00:00"
+    },
+    {
+      "id": "printables:912506",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Dice Tower - Multicolored and patterned",
+      "url": "https://www.printables.com/model/912506-dice-tower-multicolored-and-patterned",
+      "thumbnailUrl": "https://media.printables.com/media/prints/912506/images/6970481_8e70796f-bda4-49fb-a967-cfd2a70fd9fd_2d1131cf-3439-44f6-a1a9-375443d51b06/img_20240614_1217481.jpg",
+      "creator": "Metinoheat",
+      "creatorUrl": "https://www.printables.com/@Metinoheat_709065",
+      "attribution": "Metinoheat on Printables",
+      "likes": 33,
+      "downloads": 145,
+      "popularityScore": 469.3,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#1A1616",
+          "pct": 28.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#988370",
+          "pct": 27.0,
+          "name": "Beige"
+        },
+        {
+          "hex": "#B2B7B2",
+          "pct": 16.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#58493F",
+          "pct": 14.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#3E4858",
+          "pct": 8.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#88A783",
+          "pct": 5.4,
+          "name": "Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-06-14T16:54:26.189663+00:00"
+    },
+    {
+      "id": "printables:486793",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Mickey And Minnie Hexagonal Lamps (Multicolor Print)",
+      "url": "https://www.printables.com/model/486793-mickey-and-minnie-hexagonal-lamps-multicolor-print",
+      "thumbnailUrl": "https://media.printables.com/media/prints/486793/images/3974230_c7d803e4-71de-478b-bfbe-84ae52d60d79/img_20230521_141956.jpg",
+      "creator": "ProjectsWithAlex",
+      "creatorUrl": "https://www.printables.com/@ProjectsWithA_311532",
+      "attribution": "ProjectsWithAlex on Printables",
+      "likes": 23,
+      "downloads": 205,
+      "popularityScore": 469.3,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#0E0B0A",
+          "pct": 29.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#B49676",
+          "pct": 27.2,
+          "name": "Beige"
+        },
+        {
+          "hex": "#E4C16A",
+          "pct": 23.2,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#3B4459",
+          "pct": 10.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#81502A",
+          "pct": 9.5,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-05-22T07:02:26.265012+00:00"
+    },
+    {
+      "id": "printables:609046",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Multicolor Daffy Duck Magnet",
+      "url": "https://www.printables.com/model/609046-multicolor-daffy-duck-magnet",
+      "thumbnailUrl": "https://media.printables.com/media/prints/609046/images/4839260_98883317-c57a-4e2d-ad09-be9d092c6f39_23504515-c60d-4cdb-8f03-92c86203aa93/img_0903.jpeg",
+      "creator": "wotfan69",
+      "creatorUrl": "https://www.printables.com/@wotfan69_316780",
+      "attribution": "wotfan69 on Printables",
+      "likes": 30,
+      "downloads": 159,
+      "popularityScore": 468.3,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#322C29",
+          "pct": 60.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#EC9E4F",
+          "pct": 27.7,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#766D66",
+          "pct": 8.6,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#795031",
+          "pct": 3.6,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-10-09T20:45:46.450100+00:00"
+    },
+    {
+      "id": "printables:801623",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Multicolored Dice (no MMU)",
+      "url": "https://www.printables.com/model/801623-multicolored-dice-no-mmu",
+      "thumbnailUrl": "https://media.printables.com/media/prints/801623/images/6206184_61e89b11-5667-4d82-9395-860967c1657f_3e1c3727-bc5e-47af-96f5-d0da7a29e36d/rendering.png",
+      "creator": "vmLOGIC",
+      "creatorUrl": "https://www.printables.com/@vmLOGIC",
+      "attribution": "vmLOGIC on Printables",
+      "likes": 26,
+      "downloads": 175,
+      "popularityScore": 466.4,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#662924",
+          "pct": 75.1,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#676261",
+          "pct": 17.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#210F0D",
+          "pct": 7.7,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-05-02T05:44:18.054052+00:00"
+    },
+    {
+      "id": "printables:622114",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Multicolor Wile E. Coyote with Sign Magnet",
+      "url": "https://www.printables.com/model/622114-multicolor-wile-e-coyote-with-sign-magnet",
+      "thumbnailUrl": "https://media.printables.com/media/prints/622114/images/4934918_6403aa5e-605e-4d11-9859-479d76c03277_d1759618-73eb-4cc1-aa84-9e806bfd5f75/img_1004.jpeg",
+      "creator": "wotfan69",
+      "creatorUrl": "https://www.printables.com/@wotfan69_316780",
+      "attribution": "wotfan69 on Printables",
+      "likes": 29,
+      "downloads": 137,
+      "popularityScore": 461.4,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#5C4236",
+          "pct": 34.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#926955",
+          "pct": 31.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#D6B296",
+          "pct": 23.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#FAF3E6",
+          "pct": 10.0,
+          "name": "Cream"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-10-21T22:52:16.194939+00:00"
+    },
+    {
+      "id": "printables:644088",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Christmas Coasters AMS Multicolour",
+      "url": "https://www.printables.com/model/644088-christmas-coasters-ams-multicolour",
+      "thumbnailUrl": "https://media.printables.com/media/prints/644088/images/5085246_1c13899c-4b8b-4e2b-8621-b81fefa69f68_5930ab14-7faf-4c59-bd9b-3f996cc4f78c/img_2044.jpeg",
+      "creator": "PrinttX",
+      "creatorUrl": "https://www.printables.com/@PrinttX",
+      "attribution": "PrinttX on Printables",
+      "likes": 19,
+      "downloads": 190,
+      "popularityScore": 459.6,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#D4D4D4",
+          "pct": 52.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#8B8E91",
+          "pct": 27.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#333338",
+          "pct": 11.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#D86260",
+          "pct": 8.7,
+          "name": "Magenta"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-11-11T15:36:19.769327+00:00"
+    },
+    {
+      "id": "printables:1377005",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Orc horde dnd miniature pack | Multicolor option",
+      "url": "https://www.printables.com/model/1377005-orc-horde-dnd-miniature-pack-multicolor-option",
+      "thumbnailUrl": "https://media.printables.com/media/prints/2d81f6be-eade-4d69-a570-f02d807a9f32/images/10394952_eabb2ebd-fad1-46cb-bc41-c5fe9d81733a_a46d251e-0893-4003-9ff6-402f2a6c4730/2024-10-13_7b35d70799e6a1.webp",
+      "creator": "DarkwingDuck",
+      "creatorUrl": "https://www.printables.com/@DarkwingDuck_1500428",
+      "attribution": "DarkwingDuck on Printables",
+      "likes": 26,
+      "downloads": 141,
+      "popularityScore": 457.7,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#1F222D",
+          "pct": 33.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#4F4947",
+          "pct": 20.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#827D71",
+          "pct": 17.7,
+          "name": "Grey"
+        },
+        {
+          "hex": "#B5AF9E",
+          "pct": 13.8,
+          "name": "Beige"
+        },
+        {
+          "hex": "#5A6B8B",
+          "pct": 13.8,
+          "name": "Purple"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-08-06T17:26:16.501819+00:00"
+    },
+    {
+      "id": "printables:1429976",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Miniature Bathtub with Towel (Multicolor)",
+      "url": "https://www.printables.com/model/1429976-miniature-bathtub-with-towel-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/4df0bc98-db62-4e9a-b8f4-18366fd51b1c/images/10784262_a69c44d7-bd0d-4a91-9c3a-5bdfea002658_d41aa62b-4ff5-46f2-bf8c-49f85c969249/miniature-bathtub-with-towel.png",
+      "creator": "Monsieur-Pierre",
+      "creatorUrl": "https://www.printables.com/@MonsieurPier_3577934",
+      "attribution": "Monsieur-Pierre on Printables",
+      "likes": 23,
+      "downloads": 135,
+      "popularityScore": 451.0,
+      "colorCount": 2,
+      "colors": [
+        {
+          "hex": "#BE6AB0",
+          "pct": 52.7,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#B9434B",
+          "pct": 47.3,
+          "name": "Burgundy"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-09-30T16:00:33.016950+00:00"
+    },
+    {
+      "id": "printables:602602",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Multicolor Chicago Bulls Logo Magnet",
+      "url": "https://www.printables.com/model/602602-multicolor-chicago-bulls-logo-magnet",
+      "thumbnailUrl": "https://media.printables.com/media/prints/602602/images/4794681_ec386104-8311-4f49-bf5a-cdd36c522b3b_ac1253d5-86cb-4c9f-9404-7fbc0aac909b/img_0857.jpeg",
+      "creator": "wotfan69",
+      "creatorUrl": "https://www.printables.com/@wotfan69_316780",
+      "attribution": "wotfan69 on Printables",
+      "likes": 22,
+      "downloads": 138,
+      "popularityScore": 450.1,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#E5404F",
+          "pct": 49.7,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#76302F",
+          "pct": 15.4,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#F2E3D6",
+          "pct": 14.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#44312B",
+          "pct": 12.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#7F6B60",
+          "pct": 7.9,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-10-04T18:21:22.944983+00:00"
+    },
+    {
+      "id": "printables:377816",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Joe Burrow wall art - Multicolor (color change)",
+      "url": "https://www.printables.com/model/377816-joe-burrow-wall-art-multicolor-color-change",
+      "thumbnailUrl": "https://media.printables.com/media/prints/377816/images/3174295_4bf44796-b631-4635-adcb-a224f40572c7/acaf01ba-23e1-4fbf-9ecb-7a74842c432b.jpg",
+      "creator": "CincyGeek",
+      "creatorUrl": "https://www.printables.com/@CincyGeek_42603",
+      "attribution": "CincyGeek on Printables",
+      "likes": 13,
+      "downloads": 190,
+      "popularityScore": 449.5,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#E97D37",
+          "pct": 59.4,
+          "name": "Orange"
+        },
+        {
+          "hex": "#2C272E",
+          "pct": 18.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#732E16",
+          "pct": 17.9,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#949CB4",
+          "pct": 4.2,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-01-23T01:16:49.332292+00:00"
+    },
+    {
+      "id": "printables:498712",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Multicolor Beach Scene wall art",
+      "url": "https://www.printables.com/model/498712-multicolor-beach-scene-wall-art",
+      "thumbnailUrl": "https://media.printables.com/media/prints/498712/images/4057273_c6597af1-b299-474f-9f02-65c866c39497/20230604_204854.jpg",
+      "creator": "mozWORLD",
+      "creatorUrl": "https://www.printables.com/@mozWORLD",
+      "attribution": "mozWORLD on Printables",
+      "likes": 28,
+      "downloads": 97,
+      "popularityScore": 448.6,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#99864E",
+          "pct": 55.0,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#287190",
+          "pct": 19.0,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#8F939E",
+          "pct": 18.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#272A2C",
+          "pct": 7.7,
+          "name": "Black"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2023-06-07T17:08:38.503391+00:00"
+    },
+    {
+      "id": "printables:883233",
+      "source": "Printables",
+      "category": "Tabletop & Minis",
+      "title": "Dice Tower Castle Stairs - Multicolor",
+      "url": "https://www.printables.com/model/883233-dice-tower-castle-stairs-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/883233/images/6820742_b64eaff6-31de-4e96-8b23-fd14e91f2997_4a499b91-88c8-4477-81db-01b36b228db8/20240524_172330.jpg",
+      "creator": "Shabubu",
+      "creatorUrl": "https://www.printables.com/@Shabubu",
+      "attribution": "Shabubu on Printables",
+      "likes": 18,
+      "downloads": 139,
+      "popularityScore": 443.0,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#1B1915",
+          "pct": 68.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#4F433C",
+          "pct": 11.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#35594E",
+          "pct": 9.4,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#968072",
+          "pct": 5.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#7B473A",
+          "pct": 5.1,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-05-25T00:33:53.938316+00:00"
+    },
+    {
+      "id": "printables:1145016",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Mario pipe planter - Multicolor no AMS, self watering (wick required)",
+      "url": "https://www.printables.com/model/1145016-mario-pipe-planter-multicolor-no-ams-self-watering",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1145016/images/8641548_6e24b40c-f0c8-4a9f-b8af-1e1f4f7e2ac9_8e7a06a2-6333-40a1-90b0-d27786c6cad4/472564905_2026901367778180_3560995849264901079_n.jpg",
+      "creator": "anonymoususer",
+      "creatorUrl": "https://www.printables.com/@anonymoususe_1229876",
+      "attribution": "anonymoususer on Printables",
+      "likes": 28,
+      "downloads": 70,
+      "popularityScore": 440.0,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#CFCDC4",
+          "pct": 28.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#661D1C",
+          "pct": 18.2,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#797365",
+          "pct": 16.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#2B4421",
+          "pct": 16.2,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#161413",
+          "pct": 14.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#48844E",
+          "pct": 5.7,
+          "name": "Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-04-07T21:37:55.982447+00:00"
+    },
+    {
+      "id": "printables:857659",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Tortured Poets Department Taylor Swift Vinyl Record / CD Lyric - Wall art, decoration with optional hidden magnet version - Swiftie Fan Art with filament change for multicolor",
+      "url": "https://www.printables.com/model/857659-tortured-poets-department-taylor-swift-vinyl-recor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/857659/images/6591710_3bb648d1-73df-4fcc-8201-7b39cd115d91_ad8ab2a0-fb94-46a5-8107-f572f4f4edd2/pxl_20240426_0056303272.jpg",
+      "creator": "TwirlygrlandMom",
+      "creatorUrl": "https://www.printables.com/@TwirlygrlandMom",
+      "attribution": "TwirlygrlandMom on Printables",
+      "likes": 23,
+      "downloads": 73,
+      "popularityScore": 430.4,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#C8B5A8",
+          "pct": 46.1,
+          "name": "Beige"
+        },
+        {
+          "hex": "#6B5D59",
+          "pct": 17.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#20191A",
+          "pct": 11.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#BB6F47",
+          "pct": 10.6,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#6A3320",
+          "pct": 10.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#E12556",
+          "pct": 3.6,
+          "name": "Magenta"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-06-24T14:27:40.306426+00:00"
+    },
+    {
+      "id": "printables:928469",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Juicy Hamburger Puzzle Coaster Set - Easy print, with filament change for multicolor - Dopamine decor, diner, retro, novelty coaster set",
+      "url": "https://www.printables.com/model/928469-juicy-hamburger-puzzle-coaster-set-easy-print-with",
+      "thumbnailUrl": "https://media.printables.com/media/prints/928469/images/7079937_e1fb42b8-bf72-408c-bbea-af6e510b2265_ae04187f-9fa6-455a-bb7a-9cf44c133686/pxl_20240630_1531066252.jpg",
+      "creator": "TwirlygrlandMom",
+      "creatorUrl": "https://www.printables.com/@TwirlygrlandMom",
+      "attribution": "TwirlygrlandMom on Printables",
+      "likes": 25,
+      "downloads": 56,
+      "popularityScore": 428.5,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#C57845",
+          "pct": 26.9,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#4E544E",
+          "pct": 17.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#BA5B5B",
+          "pct": 16.7,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#27241E",
+          "pct": 15.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#AA9793",
+          "pct": 15.3,
+          "name": "Beige"
+        },
+        {
+          "hex": "#CEB36A",
+          "pct": 8.1,
+          "name": "Yellow"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-07-04T19:19:05.029472+00:00"
+    },
+    {
+      "id": "printables:1926090",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Articulated Christmas Dragon - Multicolor - No supports",
+      "url": "https://www.printables.com/model/1926090-articulated-christmas-dragon-multicolor-no-support",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1926090/images/14587576_8321fe8f-be70-4ace-867a-6074538dc061_7809c02d-1de6-4654-ba91-78356310dfd4/image_1926090.png",
+      "creator": "EndK7",
+      "creatorUrl": "https://www.printables.com/@EndK7",
+      "attribution": "EndK7 on Printables",
+      "likes": 20,
+      "downloads": 83,
+      "popularityScore": 427.3,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#363834",
+          "pct": 39.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#566D5F",
+          "pct": 22.9,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#D44436",
+          "pct": 21.0,
+          "name": "Red"
+        },
+        {
+          "hex": "#64271B",
+          "pct": 7.3,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#E6C6C0",
+          "pct": 4.7,
+          "name": "Pink"
+        },
+        {
+          "hex": "#DCBA24",
+          "pct": 4.6,
+          "name": "Yellow"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-11-22T20:57:27.691621+00:00"
+    },
+    {
+      "id": "printables:1608859",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "TPU Spatula Scraper Multi Material Flexible",
+      "url": "https://www.printables.com/model/1608859-tpu-spatula-scraper-multi-material-flexible",
+      "thumbnailUrl": "https://media.printables.com/media/prints/e96559cf-d2d2-4716-bad8-94111b5a2f7d/images/12104005_9b185c35-2222-403d-a1ae-8eec1db3178f_fb2913af-7498-4be4-a3b3-bf3d51ccc032/tpu-6.jpg",
+      "creator": "Meister Edel",
+      "creatorUrl": "https://www.printables.com/@MeisterEdel",
+      "attribution": "Meister Edel on Printables",
+      "likes": 22,
+      "downloads": 60,
+      "popularityScore": 422.8,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#BE826E",
+          "pct": 46.8,
+          "name": "Beige"
+        },
+        {
+          "hex": "#0891D4",
+          "pct": 22.6,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#E9DACB",
+          "pct": 18.9,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#73352A",
+          "pct": 6.4,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#4A4C50",
+          "pct": 5.3,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "TPU",
+        "TPU"
+      ],
+      "publishedAt": "2026-02-20T14:51:59.101578+00:00"
+    },
+    {
+      "id": "printables:731709",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "Multicolor Rotating desk organizer",
+      "url": "https://www.printables.com/model/731709-multicolor-rotating-desk-organizer",
+      "thumbnailUrl": "https://media.printables.com/media/prints/731709/images/5723489_8f2181f5-8fab-4bb4-93ce-181411b2f5bb_70e9dd28-86d4-4209-8e8a-6813bb709f35/img_7873.jpg",
+      "creator": "Vittobeard",
+      "creatorUrl": "https://www.printables.com/@Vittobeard",
+      "attribution": "Vittobeard on Printables",
+      "likes": 15,
+      "downloads": 43,
+      "popularityScore": 393.5,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#9F3E22",
+          "pct": 49.1,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#1E1F20",
+          "pct": 21.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#1C784F",
+          "pct": 8.7,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#C5A049",
+          "pct": 8.4,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#8A7B72",
+          "pct": 6.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#2CC78E",
+          "pct": 5.2,
+          "name": "Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-01-21T10:15:09.819428+00:00"
+    },
+    {
+      "id": "printables:208270",
+      "source": "Printables",
+      "category": "Home & Planters",
+      "title": "Battery powered LED base for Multicolored Lamp",
+      "url": "https://www.printables.com/model/208270-battery-powered-led-base-for-multicolored-lamp",
+      "thumbnailUrl": "https://media.printables.com/media/prints/208270/images/1912870_7f928174-0f9d-4d61-9620-d82a4c5661ac/large_display_three_of_the_colors_208270.jpg",
+      "creator": "Shmoee",
+      "creatorUrl": "https://www.printables.com/@Shmoee",
+      "attribution": "Shmoee on Printables",
+      "likes": 13,
+      "downloads": 48,
+      "popularityScore": 389.2,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#0E0A16",
+          "pct": 38.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#02074F",
+          "pct": 30.3,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#051AF1",
+          "pct": 11.1,
+          "name": "Purple"
+        },
+        {
+          "hex": "#70BED7",
+          "pct": 8.1,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#118BFA",
+          "pct": 5.9,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#06984A",
+          "pct": 5.8,
+          "name": "Green"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2022-05-18T06:35:00.590427+00:00"
+    },
+    {
+      "id": "printables:1765792",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Articulated Flexi Dragon (Multicolor)#5",
+      "url": "https://www.printables.com/model/1765792-articulated-flexi-dragon-multicolor5",
+      "thumbnailUrl": "https://media.printables.com/media/prints/d165e334-aa05-4e15-924f-4891a85fab62/images/13227697_4508d853-3cd9-44fe-93ba-052e247c24e8_1e8b6cc2-e864-4d93-8654-dd0c492fd601/img_20260627_085205.jpg",
+      "creator": "MP3D-ART",
+      "creatorUrl": "https://www.printables.com/@Marekp_1316151",
+      "attribution": "MP3D-ART on Printables",
+      "likes": 10,
+      "downloads": 58,
+      "popularityScore": 384.0,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#191B1F",
+          "pct": 47.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#27597A",
+          "pct": 30.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#65A6C3",
+          "pct": 10.3,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#747877",
+          "pct": 6.7,
+          "name": "Grey"
+        },
+        {
+          "hex": "#A2A6A3",
+          "pct": 4.8,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-06-27T08:07:50.119258+00:00"
+    },
+    {
+      "id": "printables:838985",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Funky Fresh hidden magnet dishwasher dirty clean indicator fridge magnet, uses filament change for easy multicolor on any printer, midcentury groovy 70s.",
+      "url": "https://www.printables.com/model/838985-funky-fresh-hidden-magnet-dishwasher-dirty-clean-i",
+      "thumbnailUrl": "https://media.printables.com/media/prints/838985/images/6464566_cae0780d-1cc4-47f4-9fc8-0c01449b8510_3b8988d8-ea9f-474d-b5f4-1f7ac59ab93a/pxl_20240410_1621119662.jpg",
+      "creator": "TwirlygrlandMom",
+      "creatorUrl": "https://www.printables.com/@TwirlygrlandMom",
+      "attribution": "TwirlygrlandMom on Printables",
+      "likes": 11,
+      "downloads": 34,
+      "popularityScore": 370.8,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#833B38",
+          "pct": 42.3,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#98824B",
+          "pct": 18.0,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#3A3B34",
+          "pct": 17.6,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#3D211E",
+          "pct": 11.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#999194",
+          "pct": 10.2,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-06-24T14:29:10.150937+00:00"
+    },
+    {
+      "id": "printables:1255942",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "He Has Risen - Wall art - Multicolor",
+      "url": "https://www.printables.com/model/1255942-he-has-risen-wall-art-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1318f4f8-05d6-4515-a9f6-808a23baf7ab/images/9428710_cf103e8d-bdb1-4528-b908-c6fa19e408c4_5d17fea1-e22d-4d24-a9b5-3879cf3996d5/img_3798.jpg",
+      "creator": "FTSOG",
+      "creatorUrl": "https://www.printables.com/@FTSOG_714253",
+      "attribution": "FTSOG on Printables",
+      "likes": 10,
+      "downloads": 14,
+      "popularityScore": 346.9,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#D3D1C9",
+          "pct": 39.3,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#4164A2",
+          "pct": 34.3,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#353438",
+          "pct": 14.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#898883",
+          "pct": 12.0,
+          "name": "Grey"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2025-04-06T03:02:17.088665+00:00"
+    },
+    {
+      "id": "printables:1721088",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "Multi-Material Wind Chime (TPU + PLA) – Print-in-Place Design",
+      "url": "https://www.printables.com/model/1721088-multi-material-wind-chime-tpu-pla-print-in-place-d",
+      "thumbnailUrl": "https://media.printables.com/media/prints/00b636f1-f8bf-4094-8e5d-f1ed68337387/images/12910897_998ac900-2fc7-4d25-9114-12b8e0b615e2_82cff7b6-dfbd-4bcd-8920-73dac2a40175/cover01.png",
+      "creator": "Maurício Pessoa",
+      "creatorUrl": "https://www.printables.com/@Mauker",
+      "attribution": "Maurício Pessoa on Printables",
+      "likes": 7,
+      "downloads": 16,
+      "popularityScore": 327.6,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#2E743E",
+          "pct": 43.6,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 19.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#B4AFA8",
+          "pct": 18.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#6C6D6C",
+          "pct": 13.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#8DB194",
+          "pct": 4.7,
+          "name": "Mint"
+        }
+      ],
+      "materials": [
+        "PLA",
+        "TPU"
+      ],
+      "publishedAt": "2026-05-14T18:15:03.812601+00:00"
+    },
+    {
+      "id": "printables:1048207",
+      "source": "Printables",
+      "category": "HueForge & Art",
+      "title": "Elephant - Wall Art - Multicolor",
+      "url": "https://www.printables.com/model/1048207-elephant-wall-art-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1048207/images/7944915_d740d099-6116-4882-a4a4-30fc7f0c15e0_7a629ee8-935b-45e0-9464-8fc1da554024/img_5507.jpeg",
+      "creator": "ideat0m",
+      "creatorUrl": "https://www.printables.com/@ideat0m",
+      "attribution": "ideat0m on Printables",
+      "likes": 6,
+      "downloads": 21,
+      "popularityScore": 326.2,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#D3CDC2",
+          "pct": 65.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#171415",
+          "pct": 12.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#897E77",
+          "pct": 11.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#42443A",
+          "pct": 6.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#676C86",
+          "pct": 3.8,
+          "name": "Purple"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-10-22T22:10:59.563070+00:00"
+    },
+    {
+      "id": "printables:1580479",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "Naruto Kunai Fridge Magnet multicolor Remix",
+      "url": "https://www.printables.com/model/1580479-naruto-kunai-fridge-magnet-multicolor-remix",
+      "thumbnailUrl": "https://media.printables.com/media/prints/aae63b90-d562-4d06-9705-2d64e34bda06/images/11900998_f39fa81f-8d06-41f9-9835-fb5df46c7c27_1340d750-b31c-4269-bb23-795de04c8d62/kunai1.jpeg",
+      "creator": "lolo0025",
+      "creatorUrl": "https://www.printables.com/@lolo0025_835935",
+      "attribution": "lolo0025 on Printables",
+      "likes": 6,
+      "downloads": 21,
+      "popularityScore": 326.2,
+      "colorCount": 5,
+      "colors": [
+        {
+          "hex": "#CBC4BC",
+          "pct": 39.3,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#296077",
+          "pct": 20.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#889FAB",
+          "pct": 17.3,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#171E22",
+          "pct": 11.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#544038",
+          "pct": 11.4,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-02-01T15:39:11.751838+00:00"
+    },
+    {
+      "id": "printables:1839946",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Articulated Fury Dragon - print in place - no supports - multicolor",
+      "url": "https://www.printables.com/model/1839946-articulated-fury-dragon-print-in-place-no-supports",
+      "thumbnailUrl": "https://media.printables.com/media/prints/1839946/images/13791991_7c068196-89d6-4a6e-a75a-1e90bfe8ed7b_68c6c092-25da-463f-aa13-62787b236aa4/image_1839946.png",
+      "creator": "EndK7",
+      "creatorUrl": "https://www.printables.com/@EndK7",
+      "attribution": "EndK7 on Printables",
+      "likes": 3,
+      "downloads": 28,
+      "popularityScore": 309.3,
+      "colorCount": 6,
+      "colors": [
+        {
+          "hex": "#31393A",
+          "pct": 43.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#637279",
+          "pct": 24.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#DD8637",
+          "pct": 9.5,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#CDAE45",
+          "pct": 8.3,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#955027",
+          "pct": 7.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#695C2E",
+          "pct": 6.9,
+          "name": "Brown"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-09-12T04:50:29.940663+00:00"
+    },
+    {
+      "id": "printables:834427",
+      "source": "Printables",
+      "category": "Functional & Desk",
+      "title": "desk organizer box multicolor",
+      "url": "https://www.printables.com/model/834427-desk-organizer-box-multicolor",
+      "thumbnailUrl": "https://media.printables.com/media/prints/834427/images/6430504_7bc16495-7b52-48a4-9138-def747a315f9_efc534b4-1187-47d1-a3d9-45d60c216b6f/5.webp",
+      "creator": "Mazze",
+      "creatorUrl": "https://www.printables.com/@Mazze_156677",
+      "attribution": "Mazze on Printables",
+      "likes": 4,
+      "downloads": 14,
+      "popularityScore": 294.3,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#815D26",
+          "pct": 68.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#1D1B16",
+          "pct": 18.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#C3BBA9",
+          "pct": 14.0,
+          "name": "Pearl White"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2024-04-06T16:01:39.056807+00:00"
+    },
+    {
+      "id": "printables:1893569",
+      "source": "Printables",
+      "category": "Flexi & Articulated",
+      "title": "Cogdragon - Articulated Print-in-Place Flexi Gear Dragon, Clockwork Mechanical Dragon (Steampunk or Ice multicolour)",
+      "url": "https://www.printables.com/model/1893569-cogdragon-articulated-print-in-place-flexi-gear-dr",
+      "thumbnailUrl": "https://media.printables.com/media/prints/0f1d2a65-3f19-4eb6-b50d-249f3a8d7c81/images/14263874_6918725c-d894-4142-a545-dcc92d3858d7_1f436520-b57e-46f2-9fc4-8c6555c07cf0/01_cover.jpg",
+      "creator": "Giz",
+      "creatorUrl": "https://www.printables.com/@gizmy_5506517",
+      "attribution": "Giz on Printables",
+      "likes": 1,
+      "downloads": 11,
+      "popularityScore": 232.2,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#DCDCDC",
+          "pct": 73.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#8C837A",
+          "pct": 12.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#181718",
+          "pct": 7.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#4F4B48",
+          "pct": 6.5,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-12-06T10:10:02.367526+00:00"
+    },
+    {
+      "id": "printables:358762",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "CAD Design und 3D Druck Multi Material PLA  PETG  TPE  PP",
+      "url": "https://www.printables.com/model/358762-cad-design-und-3d-druck-multi-material-pla-petg-tp",
+      "thumbnailUrl": "https://media.printables.com/media/prints/358762/images/3037709_9081e03c-d2c3-4847-b85e-9cabdc49b8c2/threema-20230104-161512910.jpg",
+      "creator": "No Limt",
+      "creatorUrl": "https://www.printables.com/@NoLimt",
+      "attribution": "No Limt on Printables",
+      "likes": 1,
+      "downloads": 11,
+      "popularityScore": 232.2,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#1982F8",
+          "pct": 61.6,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#162CB1",
+          "pct": 27.5,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#DE5F86",
+          "pct": 7.1,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#93458E",
+          "pct": 3.8,
+          "name": "Purple"
+        }
+      ],
+      "materials": [
+        "PLA",
+        "PETG"
+      ],
+      "publishedAt": "2023-01-04T17:07:26.034560+00:00"
+    },
+    {
+      "id": "printables:1776935",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "MagFlag: Norwegian Flag Fridge Magnet Multicolor with SVG",
+      "url": "https://www.printables.com/model/1776935-magflag-norwegian-flag-fridge-magnet-multicolor-wi",
+      "thumbnailUrl": "https://media.printables.com/media/prints/d513465c-4808-4369-a3ce-8e237b54f230/images/13317994_30e8126e-e1aa-4cb9-9ce2-e4df9bfef55e_3bdb7f4f-9bcd-481b-82b1-c0879eef614b/img_5321.jpg",
+      "creator": "Repkord",
+      "creatorUrl": "https://www.printables.com/@Repkord",
+      "attribution": "Repkord on Printables",
+      "likes": 1,
+      "downloads": 9,
+      "popularityScore": 222.8,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#D73623",
+          "pct": 62.5,
+          "name": "Red"
+        },
+        {
+          "hex": "#111D34",
+          "pct": 17.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#E8E8EA",
+          "pct": 15.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#DE908B",
+          "pct": 5.2,
+          "name": "Pink"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-07-09T20:52:29.845205+00:00"
+    },
+    {
+      "id": "printables:1776921",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "MagFlag: Spanish Flag Fridge Magnet Multicolor with SVG",
+      "url": "https://www.printables.com/model/1776921-magflag-spanish-flag-fridge-magnet-multicolor-with",
+      "thumbnailUrl": "https://media.printables.com/media/prints/5fea17ef-23f1-409b-b9a7-cf9beb61e1c5/images/13317949_80e54b73-6b78-483a-bb1b-5aa839b443a2_a704111b-96e6-40bc-852c-1e63cf6c231f/img_5324.jpg",
+      "creator": "Repkord",
+      "creatorUrl": "https://www.printables.com/@Repkord",
+      "attribution": "Repkord on Printables",
+      "likes": 1,
+      "downloads": 7,
+      "popularityScore": 212.0,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#BD3224",
+          "pct": 47.5,
+          "name": "Red"
+        },
+        {
+          "hex": "#F3BF28",
+          "pct": 43.8,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#E2E2E0",
+          "pct": 8.7,
+          "name": "Pearl White"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-07-09T20:05:28.553209+00:00"
+    },
+    {
+      "id": "printables:1776941",
+      "source": "Printables",
+      "category": "Keychains & Quick",
+      "title": "MagFlag: English Flag Fridge Magnet Multicolor with SVG",
+      "url": "https://www.printables.com/model/1776941-magflag-english-flag-fridge-magnet-multicolor-with",
+      "thumbnailUrl": "https://media.printables.com/media/prints/faaeb617-de29-42af-acdb-846ea350169b/images/13318057_128aba62-656c-493b-ac5e-3f21c29fd960_95980836-3b7a-47a5-9896-d59c16d45406/img_5322.jpg",
+      "creator": "Repkord",
+      "creatorUrl": "https://www.printables.com/@Repkord",
+      "attribution": "Repkord on Printables",
+      "likes": 0,
+      "downloads": 8,
+      "popularityScore": 176.5,
+      "colorCount": 3,
+      "colors": [
+        {
+          "hex": "#EAEBE1",
+          "pct": 66.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#D13422",
+          "pct": 28.0,
+          "name": "Red"
+        },
+        {
+          "hex": "#DAB4AC",
+          "pct": 5.5,
+          "name": "Beige"
+        }
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "publishedAt": "2026-07-09T20:20:47.128620+00:00"
+    },
+    {
+      "id": "printables:1925835",
+      "source": "Printables",
+      "category": "Multi-Material",
+      "title": "PLA/TPU Print-in-Place Zipper (Prusa XL multi-material)",
+      "url": "https://www.printables.com/model/1925835-platpu-print-in-place-zipper-prusa-xl-multi-materi",
+      "thumbnailUrl": "https://media.printables.com/media/prints/a298d026-2a45-4cff-9fa6-1fba84d25813/images/14585443_557ae5d7-f386-4345-95ba-6890eb065dad_39b57f13-2bde-49e6-b413-7e2111f40938/zipper.gif",
+      "creator": "lmzor",
+      "creatorUrl": "https://www.printables.com/@etoele_1569017",
+      "attribution": "lmzor on Printables",
+      "likes": 0,
+      "downloads": 5,
+      "popularityScore": 144.0,
+      "colorCount": 4,
+      "colors": [
+        {
+          "hex": "#C9C3D4",
+          "pct": 45.8,
+          "name": "Lavender"
+        },
+        {
+          "hex": "#A8958E",
+          "pct": 37.9,
+          "name": "Beige"
+        },
+        {
+          "hex": "#383F57",
+          "pct": 9.2,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#6B5F66",
+          "pct": 7.2,
+          "name": "Charcoal"
+        }
+      ],
+      "materials": [
+        "PLA",
+        "TPU"
+      ],
+      "publishedAt": "2026-11-22T17:38:44.177388+00:00"
+    }
+  ]
+}

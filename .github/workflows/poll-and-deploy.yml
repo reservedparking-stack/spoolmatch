@@ -1,0 +1,85 @@
+name: Poll Catalog & Deploy GitHub Pages
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: spoolmatch-pages
+  cancel-in-progress: false
+
+jobs:
+  test-poll-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install Pillow (only dependency)
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run daily multicolor model poller
+        env:
+          THINGIVERSE_TOKEN: ${{ secrets.THINGIVERSE_TOKEN }}
+          CULTS3D_USER: ${{ secrets.CULTS3D_USER }}
+          CULTS3D_API_KEY: ${{ secrets.CULTS3D_API_KEY }}
+          MMF_API_KEY: ${{ secrets.MMF_API_KEY }}
+        run: |
+          python -m poller.poll \
+            --delay 1.5 \
+            --limit-per-query 8 \
+            --max-per-category 20 \
+            --max-new-images 60
+
+      - name: Commit updated catalog if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data/catalog.json poller/cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(catalog): update daily multicolor catalog [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "Catalog unchanged; skipping commit."
+          fi
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload web/ Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+  deploy:
+    needs: test-poll-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

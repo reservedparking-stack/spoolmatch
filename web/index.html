@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpoolMatch — Print What's Already Loaded (Snapmaker U1 &amp; Multicolor 3D Catalog)</title>
+  <meta name="description" content="Match your loaded Snapmaker U1 SnapSwap toolheads (T1-T4), AMS, MMU3, ACE Pro, or CFS spools against daily polled multicolor 3D models ranked by fewest spool swaps and CIEDE2000 perceptual color accuracy.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316171A'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23F4F3EE' stroke-width='2.6'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%23E05315' stroke-width='2.6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9" stroke="#F4F3EE" stroke-width="2.2"/>
+            <circle cx="12" cy="12" r="3.4" stroke="#E05315" stroke-width="2.2"/>
+            <path d="M12 3v4M12 17v4M3 12h4M17 12h4" stroke="#F4F3EE" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">SpoolMatch</h1>
+          <p class="brand-sub">Daily multicolor 3D catalog · fewest spool swaps first</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="open-scanner-btn" class="btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          Scan Spools Photo
+        </button>
+        <button type="button" id="open-3mf-btn" class="btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          Check .3mf File
+        </button>
+        <button type="button" id="open-queue-btn" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          Print Queue
+          <span id="queue-count-badge" class="btn-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- Loaded Printer Rack -->
+    <section class="rack-panel" aria-label="Loaded Filament Rack">
+      <div class="rack-topbar">
+        <div class="rack-title-group">
+          <div class="printer-select-wrap">
+            <label for="printer-profile-select" class="printer-select-label">Printer</label>
+            <select id="printer-profile-select" class="select-control">
+              <option value="snapmaker-u1">Snapmaker U1 (4× SnapSwap T1–T4)</option>
+              <option value="bambu-ams">Bambu Lab AMS (4–16 Slots)</option>
+              <option value="prusa-mmu3">Prusa MMU3 (5 Slots)</option>
+              <option value="anycubic-ace">Anycubic ACE Pro (4–8 Slots)</option>
+              <option value="creality-cfs">Creality CFS (4–16 Slots)</option>
+            </select>
+          </div>
+          <span id="printer-spec-pill" class="printer-spec-pill">4 Fixed Toolheads · 2L + 2R · Zero Purge</span>
+        </div>
+
+        <div class="rack-quick-actions">
+          <button type="button" id="preset-u1-starter" class="btn btn-sm btn-soft" title="Load the 4 official 500g SnapSpeed PLA spools included in the Snapmaker U1 box">U1 Starter Box</button>
+          <button type="button" id="preset-u1-multimat" class="btn btn-sm btn-soft" title="Load PLA + PETG HF + TPU 95A HF across the 4 independent SnapSwap toolheads">Multi-Material</button>
+          <button type="button" id="preset-vibrant" class="btn btn-sm btn-soft">Vibrant Flexi</button>
+          <button type="button" id="add-slot-btn" class="btn btn-sm" hidden>+ Add Slot</button>
+          <button type="button" id="remove-slot-btn" class="btn btn-sm" hidden>− Slot</button>
+          <button type="button" id="copy-orca-map-btn" class="btn btn-sm btn-accent">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copy-map-label">Copy Snapmaker Orca T1–T4 Map</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="rack-body">
+        <div id="rack-slots-container"></div>
+
+        <!-- Swatch Selector Drawer for currently selected slot -->
+        <div class="swatch-drawer" aria-label="Filament Swatch Picker">
+          <div class="swatch-drawer-bar">
+            <div class="swatch-editing-label">
+              Assigning <strong id="editing-slot-label">T1 (Left 1)</strong> · click any official Snapmaker swatch or custom hex
+            </div>
+            <div class="material-tabs" role="tablist" aria-label="Filament Material">
+              <button type="button" class="material-tab is-active" data-mat-tab="snapspeed" role="tab" aria-selected="true">SnapSpeed PLA RFID (20)</button>
+              <button type="button" class="material-tab" data-mat-tab="tpu95a" role="tab" aria-selected="false">TPU 95A HF (9)</button>
+              <button type="button" class="material-tab" data-mat-tab="petghf" role="tab" aria-selected="false">PETG HF (12)</button>
+              <button type="button" class="material-tab" data-mat-tab="custom" role="tab" aria-selected="false">Custom Hex</button>
+            </div>
+          </div>
+
+          <div id="swatch-grid" class="swatch-grid"></div>
+
+          <div id="custom-swatch-panel" class="custom-color-row" hidden>
+            <label for="custom-color-picker" class="sr-only">Pick color</label>
+            <input type="color" id="custom-color-picker" value="#E72F1D">
+            <input type="text" id="custom-hex-input" class="text-input" value="#E72F1D" maxlength="7" size="9" aria-label="Hex color code">
+            <input type="text" id="custom-name-input" class="text-input" placeholder="Spool label (optional)" size="18" aria-label="Spool label">
+            <select id="custom-mat-select" class="select-control" aria-label="Material type">
+              <option value="PLA">PLA</option>
+              <option value="PETG">PETG</option>
+              <option value="TPU 95A">TPU 95A</option>
+              <option value="PVA">PVA Support</option>
+              <option value="ABS/ASA">ABS / ASA</option>
+            </select>
+            <button type="button" id="apply-custom-swatch-btn" class="btn btn-sm btn-primary">Apply to Slot</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart 1-Swap Tip -->
+    <section id="smart-swap-banner" class="tip-banner" aria-live="polite" hidden></section>
+
+    <!-- Category Navigation & Swap/Tolerance Filters (No manual search-launcher bar) -->
+    <section class="browse-bar" aria-label="Browse Multicolor Categories">
+      <nav id="category-tabs" class="category-tabs" aria-label="Model Categories"></nav>
+
+      <div class="filter-toolbar">
+        <div class="filter-group" role="group" aria-label="Spool swap filter">
+          <button type="button" class="pill-btn is-active" data-swap-filter="all">All Models</button>
+          <button type="button" class="pill-btn" data-swap-filter="0">0 Swaps · Print Now</button>
+          <button type="button" class="pill-btn" data-swap-filter="1">≤ 1 Swap</button>
+          <button type="button" class="pill-btn" data-swap-filter="2">≤ 2 Swaps</button>
+        </div>
+
+        <div class="filter-group">
+          <label for="tolerance-select" class="printer-select-label">CIEDE2000 Match</label>
+          <select id="tolerance-select" class="select-control">
+            <option value="15">Strict (ΔE ≤ 15)</option>
+            <option value="22" selected>Balanced (ΔE ≤ 22)</option>
+            <option value="30">Relaxed (ΔE ≤ 30)</option>
+          </select>
+          <span id="catalog-summary" class="catalog-summary">Loading catalog…</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ranked Model Catalog Grid -->
+    <section id="model-grid" class="model-grid" aria-label="Ranked Multicolor Models"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div id="footer-meta">SpoolMatch · $0/mo static catalog · Daily polled via official APIs</div>
+    <div>100% local in-browser CIEDE2000 matching, photo scanning &amp; .3mf parsing · Zero trackers, zero external CDNs</div>
+  </footer>
+
+  <!-- Modal 1: Local Browser Spool Photo Scanner -->
+  <div id="scanner-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="scanner-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="scanner-modal-title" class="modal-title">Local Spool Photo Scanner</h2>
+        <button type="button" class="btn btn-sm" data-close-modal="scanner-modal">Close</button>
+      </div>
+      <div class="modal-body">
+        <div class="scanner-controls">
+          <div class="filter-group">
+            <label for="scanner-mode-select" class="printer-select-label">Layout</label>
+            <select id="scanner-mode-select" class="select-control">
+              <option value="u1-sides">Snapmaker U1 Sides (2L + 2R)</option>
+              <option value="horizontal-row">Horizontal Row (AMS / MMU3 / Shelf)</option>
+            </select>
+            <button type="button" id="scanner-redetect-btn" class="btn btn-sm">Auto-Detect Pins</button>
+          </div>
+          <div class="filter-group">
+            <label class="btn btn-sm btn-primary" for="scanner-file-input">Choose / Capture Photo</label>
+            <input type="file" id="scanner-file-input" accept="image/*" hidden>
+            <button type="button" id="scanner-demo-btn" class="btn btn-sm btn-soft">Try Demo Rack Photo</button>
+          </div>
+        </div>
+
+        <div id="scanner-stage" class="scanner-stage">
+          <canvas id="scanner-canvas" hidden></canvas>
+          <div id="scanner-placeholder" class="scanner-placeholder">
+            <strong>Processed 100% locally in your browser.</strong><br>
+            Snap a photo of your Snapmaker U1 side spool holders (2 Left + 2 Right) or horizontal AMS/CFS bay, then drag any pin to fine-tune the sampled filament color.
+          </div>
+        </div>
+
+        <div id="scanner-pins-grid" class="scanner-pins-grid"></div>
+      </div>
+      <div class="modal-footer">
+        <span class="brand-sub">Drag pins directly on the photo · highlights are trimmed automatically</span>
+        <div class="filter-group">
+          <button type="button" class="btn btn-sm" data-close-modal="scanner-modal">Cancel</button>
+          <button type="button" id="apply-scanned-btn" class="btn btn-sm btn-accent" disabled>Apply Scanned Spools to Rack</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Local Browser .3mf Color Checker -->
+  <div id="threemf-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="threemf-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="threemf-modal-title" class="modal-title">Local .3mf Exact Color Checker</h2>
+        <button type="button" class="btn btn-sm" data-close-modal="threemf-modal">Close</button>
+      </div>
+      <div class="modal-body">
+        <div id="threemf-dropzone" class="dropzone">
+          <strong>Drop any Snapmaker Orca, OrcaSlicer, Bambu Studio, or PrusaSlicer .3mf file here</strong>
+          <p class="brand-sub" style="margin-top:0.35rem;">Reads exact <code>filament_colour</code>, <code>slice_info.config</code>, active extruders, and 3MF materials locally without uploading.</p>
+          <div class="dropzone-actions">
+            <label class="btn btn-sm btn-primary" for="threemf-file-input">Select .3mf File</label>
+            <input type="file" id="threemf-file-input" accept=".3mf,application/zip" hidden>
+            <button type="button" id="threemf-sample-btn" class="btn btn-sm btn-soft">Try Sample 4-Color .3mf</button>
+          </div>
+        </div>
+
+        <div id="threemf-output" hidden></div>
+      </div>
+      <div class="modal-footer">
+        <span class="brand-sub">Matches exact sliced hex codes against your loaded rack using CIEDE2000</span>
+        <button type="button" class="btn btn-sm" data-close-modal="threemf-modal">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Swap-Minimizing Print Queue -->
+  <div id="queue-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="queue-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="queue-modal-title" class="modal-title">Swap-Minimizing Print Queue</h2>
+        <button type="button" class="btn btn-sm" data-close-modal="queue-modal">Close</button>
+      </div>
+      <div class="modal-body" id="queue-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" id="clear-queue-btn" class="btn btn-sm">Clear Queue</button>
+        <div class="filter-group">
+          <button type="button" id="copy-queue-plan-btn" class="btn btn-sm btn-accent">Copy Print Plan</button>
+          <button type="button" class="btn btn-sm" data-close-modal="queue-modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
