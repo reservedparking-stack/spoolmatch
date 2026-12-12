@@ -72,23 +72,56 @@ def load_cache(cache_path: Path, existing_catalog_path: Optional[Path] = None) -
     return entries
 
 
-def save_cache(cache_path: Path, entries: Dict[str, Dict[str, object]]) -> None:
-    """Persist lightweight incremental cache (without duplicating full catalog blobs)."""
-    compact: Dict[str, Dict[str, object]] = {}
+def load_cursors(cache_path: Path) -> Dict[str, int]:
+    """Load persisted per-query pagination cursors from cache.json."""
+    if not cache_path.exists():
+        return {}
+    try:
+        raw = json.loads(cache_path.read_text(encoding="utf-8"))
+        raw_cursors = raw.get("cursors", {}) if isinstance(raw, dict) else {}
+        if isinstance(raw_cursors, dict):
+            return {str(k): max(0, int(v)) for k, v in raw_cursors.items()}
+    except Exception as exc:
+        LOGGER.warning("Could not read cursors from %s: %s", cache_path, exc)
+    return {}
+
+
+def save_cache(
+    cache_path: Path,
+    entries: Dict[str, Dict[str, object]],
+    cursors: Optional[Dict[str, int]] = None,
+) -> None:
+    """Persist compact incremental cache (1 JSON line per entry) and pagination cursors."""
+    header = {
+        "version": 2,
+        "updatedAt": _utc_now_iso(),
+        "cursors": dict(sorted((cursors or {}).items())),
+    }
+    header_json = json.dumps(header, indent=2, ensure_ascii=False)
+    base = header_json[:-1].rstrip()
+
+    entry_lines: List[str] = []
     for mid, entry in sorted(entries.items()):
-        compact[mid] = {
+        compact_entry = {
             "thumbnailUrl": entry.get("thumbnailUrl", ""),
             "isMulticolor": bool(entry.get("isMulticolor", False)),
             "colors": entry.get("colors", []),
             "skipReason": entry.get("skipReason"),
             "extractedAt": entry.get("extractedAt", ""),
         }
+        entry_lines.append(
+            f"    {json.dumps(mid, ensure_ascii=False)}: "
+            f"{json.dumps(compact_entry, separators=(',', ':'), ensure_ascii=False)}"
+        )
+
+    if entry_lines:
+        body = base + ',\n  "entries": {\n' + ",\n".join(entry_lines) + "\n  }\n}\n"
+    else:
+        body = base + ',\n  "entries": {}\n}\n'
+
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     tmp = cache_path.with_suffix(".json.tmp")
-    tmp.write_text(
-        json.dumps({"version": 1, "updatedAt": _utc_now_iso(), "entries": compact}, indent=2),
-        encoding="utf-8",
-    )
+    tmp.write_text(body, encoding="utf-8")
     tmp.replace(cache_path)
 
 
@@ -168,8 +201,9 @@ def run_poll(
     delay_seconds: float = 1.5,
     limit_per_query: int = 28,
     pages_per_query: int = 1,
-    max_per_category: int = 125,
-    max_new_images: int = 160,
+    max_cursor_pages: int = 6,
+    max_per_category: int = 250,
+    max_new_images: int = 180,
     categories: Sequence[Dict[str, object]] = CATEGORIES,
 ) -> Dict[str, object]:
     """Run one incremental poll pass across configured adapters and write catalog.json."""
@@ -178,6 +212,7 @@ def run_poll(
     active_adapters = [a for a in adapter_list if a.is_configured()]
 
     cache = load_cache(cache_path, existing_catalog_path=output_path)
+    cursors = load_cursors(cache_path)
     now_iso = _utc_now_iso()
 
     models_by_id: Dict[str, Dict[str, object]] = {}
@@ -196,15 +231,20 @@ def run_poll(
         "adapterErrors": 0,
     }
 
-    # Phase 1: Poll APIs across all categories, apply instant cache hits, collect uncached per category
+    # Phase 1: Poll APIs across all categories using rotating page cursors
     uncached_by_cat: Dict[str, List[RawModel]] = {}
     polled_cat_names = [str(cat["name"]) for cat in categories]
+    cursor_cycle = max(1, int(max_cursor_pages))
 
     for cat in categories:
         cat_name = str(cat["name"])
         queries = [str(q) for q in cat["queries"]]  # type: ignore[index]
 
         for adapter in active_adapters:
+            page_offsets = {
+                q: cursors.get(f"{adapter.source_name}:{cat_name}:{q}", 0) % cursor_cycle
+                for q in queries
+            }
             try:
                 try:
                     raw_models = adapter.search_category(
@@ -212,6 +252,7 @@ def run_poll(
                         queries,
                         limit_per_query=limit_per_query,
                         pages_per_query=pages_per_query,
+                        page_offsets=page_offsets,
                     )
                 except TypeError:
                     raw_models = adapter.search_category(
@@ -226,6 +267,17 @@ def run_poll(
                     exc,
                 )
                 continue
+
+            # Advance each query's page cursor (wrap to 0 if fewer than a full page came back)
+            last_counts = getattr(adapter, "last_query_counts", None)
+            for q in queries:
+                ckey = f"{adapter.source_name}:{cat_name}:{q}"
+                cur_page = page_offsets[q]
+                returned_len = last_counts.get(q, limit_per_query) if isinstance(last_counts, dict) else limit_per_query
+                if returned_len < limit_per_query:
+                    cursors[ckey] = 0
+                else:
+                    cursors[ckey] = (cur_page + max(1, int(pages_per_query))) % cursor_cycle
 
             for raw in raw_models:
                 stats["polledRaw"] += 1
@@ -355,19 +407,20 @@ def run_poll(
     tmp_out.write_text(_format_catalog_json(catalog), encoding="utf-8")
     tmp_out.replace(output_path)
 
-    save_cache(cache_path, cache)
+    save_cache(cache_path, cache, cursors=cursors)
     return catalog
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="SpoolMatch daily multicolor 3D model poller")
+    parser = argparse.ArgumentParser(description="SpoolMatch continuous multicolor 3D model poller")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="Output catalog JSON path")
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE, help="Incremental cache JSON path")
     parser.add_argument("--delay", type=float, default=1.5, help="Polite request pacing in seconds")
     parser.add_argument("--limit-per-query", type=int, default=28, help="Results per API query")
-    parser.add_argument("--pages-per-query", type=int, default=1, help="Result pages per API query")
-    parser.add_argument("--max-per-category", type=int, default=125, help="Max retained models per category")
-    parser.add_argument("--max-new-images", type=int, default=160, help="Max new thumbnails to download per run")
+    parser.add_argument("--pages-per-query", type=int, default=1, help="Result pages per API query per run")
+    parser.add_argument("--max-cursor-pages", type=int, default=6, help="Pagination depth before cycling back to page 0")
+    parser.add_argument("--max-per-category", type=int, default=250, help="Max retained models per category")
+    parser.add_argument("--max-new-images", type=int, default=180, help="Max new thumbnails to download per run")
     parser.add_argument("--verbose", action="store_true", help="Enable verbose logging")
     args = parser.parse_args(argv)
 
@@ -383,6 +436,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         delay_seconds=args.delay,
         limit_per_query=args.limit_per_query,
         pages_per_query=args.pages_per_query,
+        max_cursor_pages=args.max_cursor_pages,
         max_per_category=args.max_per_category,
         max_new_images=args.max_new_images,
     )

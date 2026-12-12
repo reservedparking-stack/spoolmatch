@@ -30,10 +30,11 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
         "name": "Flexi & Articulated",
         "queries": [
             "multicolor flexi",
-            "articulated dragon multicolor",
+            "flexi dragon",
+            "articulated dragon",
             "flexi ams",
-            "articulated ams",
             "multicolor fidget",
+            "articulated toy",
         ],
     },
     {
@@ -45,6 +46,7 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor gridfinity",
             "multicolor phone stand",
             "multicolor box",
+            "multicolor pen holder",
         ],
     },
     {
@@ -53,7 +55,8 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
         "queries": [
             "multicolor pokemon",
             "multicolor mario",
-            "multicolor zelda",
+            "pokemon",
+            "super mario",
             "multicolor star wars",
             "multicolor gaming",
         ],
@@ -67,6 +70,7 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor wall art",
             "multicolor lightbox",
             "multicolor sign",
+            "hueforge portrait",
         ],
     },
     {
@@ -78,6 +82,7 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor lamp",
             "multicolor ornament",
             "multicolor decor",
+            "multicolor clock",
         ],
     },
     {
@@ -85,10 +90,11 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
         "name": "Tabletop & Minis",
         "queries": [
             "multicolor dice",
-            "multicolor miniature",
+            "catan",
+            "dice tower",
             "multicolor chess",
-            "multicolor board game",
-            "multicolor terrain",
+            "board game organizer",
+            "tabletop miniature",
         ],
     },
     {
@@ -100,6 +106,7 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor badge",
             "multicolor bookmark",
             "multicolor tag",
+            "multicolor charm",
         ],
     },
     {
@@ -111,6 +118,7 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor ams",
             "multi color print",
             "color change",
+            "ams multicolor",
         ],
     },
 )
@@ -295,6 +303,7 @@ class BaseAdapter:
         queries: Sequence[str],
         limit_per_query: int = 28,
         pages_per_query: int = 1,
+        page_offsets: Optional[Mapping[str, int]] = None,
     ) -> List[RawModel]:
         raise NotImplementedError
 
@@ -335,14 +344,19 @@ class PrintablesAdapter(BaseAdapter):
         queries: Sequence[str],
         limit_per_query: int = 28,
         pages_per_query: int = 1,
+        page_offsets: Optional[Mapping[str, int]] = None,
     ) -> List[RawModel]:
         results: List[RawModel] = []
         seen: set[str] = set()
         pages = max(1, int(pages_per_query))
         page_size = max(1, int(limit_per_query))
+        self.last_query_counts: Dict[str, int] = {}
 
         for q in queries:
-            for page_idx in range(pages):
+            start_page = max(0, int((page_offsets or {}).get(q, 0)))
+            last_page_len = 0
+            for page_step in range(pages):
+                page_idx = start_page + page_step
                 offset = page_idx * page_size
                 data = self.http.post_json(
                     self.ENDPOINT,
@@ -361,6 +375,7 @@ class PrintablesAdapter(BaseAdapter):
                     .get("searchPrints2", {})
                     .get("items", [])
                 )
+                last_page_len = len(items or [])
                 if not items:
                     break
                 for item in items:
@@ -402,8 +417,9 @@ class PrintablesAdapter(BaseAdapter):
                             materials=tuple(infer_materials(title, category_name)),
                         )
                     )
-                if len(items) < page_size:
+                if last_page_len < page_size:
                     break
+            self.last_query_counts[q] = last_page_len
         return results
 
 

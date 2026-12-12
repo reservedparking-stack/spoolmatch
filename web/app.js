@@ -614,8 +614,12 @@
     if (relevantModels.length === 0) return null;
 
     let bestTip = null;
+    const testedSlotHexes = new Set();
 
     for (let slotIdx = 0; slotIdx < state.slots.length; slotIdx++) {
+      const slotHex = state.slots[slotIdx].hex;
+      if (testedSlotHexes.has(slotHex)) continue;
+      testedSlotHexes.add(slotHex);
       for (const cand of candidates) {
         const trialSlots = state.slots.map((s, idx) => (idx === slotIdx ? { ...cand } : s));
         const enriched = enrichSlots(trialSlots);

@@ -2,7 +2,7 @@ name: Poll Catalog & Deploy GitHub Pages
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 */4 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -39,7 +39,7 @@ jobs:
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
 
-      - name: Run daily multicolor model poller
+      - name: Run continuous multicolor model poller
         env:
           THINGIVERSE_TOKEN: ${{ secrets.THINGIVERSE_TOKEN }}
           CULTS3D_USER: ${{ secrets.CULTS3D_USER }}
@@ -50,8 +50,9 @@ jobs:
             --delay 1.5 \
             --limit-per-query 28 \
             --pages-per-query 1 \
-            --max-per-category 125 \
-            --max-new-images 160
+            --max-cursor-pages 6 \
+            --max-per-category 250 \
+            --max-new-images 180
 
       - name: Commit updated catalog if changed
         run: |

@@ -373,6 +373,8 @@ def extract_colors_from_image(
     using CIELAB k-means++, merges shading duplicates via CIEDE2000, and flags
     single-color prints (`is_multicolor=False`).
     """
+    if image.mode == "RGB" and max(image.size) > max_dim * 2:
+        image.draft("RGB", (max_dim * 2, max_dim * 2))
     rgba = image.convert("RGBA")
     w, h = rgba.size
     if w == 0 or h == 0:

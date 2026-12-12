@@ -172,6 +172,60 @@ class IncrementalCacheTests(unittest.TestCase):
             picked_ids = {m["id"] for m in cat["models"]}
             self.assertEqual(picked_ids, {"p:1", "p:4"})
 
+    def test_cursor_pagination_advances_and_wraps_across_runs(self) -> None:
+        multi_png = _png_bytes(multicolor=True)
+        seen_pages: List[int] = []
+
+        class _PagedAdapter(BaseAdapter):
+            source_name = "Printables"
+            requires_secret = False
+
+            def search_category(
+                self, category_name, queries, limit_per_query=2, pages_per_query=1, page_offsets=None
+            ):
+                q = queries[0]
+                page = (page_offsets or {}).get(q, 0)
+                seen_pages.append(page)
+                self.last_query_counts = {q: limit_per_query}
+                return [
+                    RawModel(
+                        f"p:{page}_{i}",
+                        "Printables",
+                        category_name,
+                        f"Model p{page}-{i}",
+                        f"https://ex/{page}-{i}",
+                        f"https://ex/{page}-{i}.png",
+                        "Maker",
+                        "https://ex/m",
+                        100 + page,
+                        500,
+                    )
+                    for i in range(limit_per_query)
+                ]
+
+        http = PoliteHttpClient(delay_seconds=0.0, opener=lambda r, t: (200, multi_png, {}))
+        cats = [{"id": "hueforge-art", "name": "HueForge & Art", "queries": ["hueforge"]}]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_path = Path(tmp) / "catalog.json"
+            cache_path = Path(tmp) / "cache.json"
+            adapter = _PagedAdapter(http)
+            # Run 4 passes with max_cursor_pages=3 -> should visit pages 0, 1, 2, then wrap to 0!
+            for _ in range(4):
+                cat = run_poll(
+                    output_path=out_path,
+                    cache_path=cache_path,
+                    adapters=[adapter],
+                    http_client=http,
+                    categories=cats,
+                    limit_per_query=2,
+                    max_cursor_pages=3,
+                    max_new_images=10,
+                )
+            self.assertEqual(seen_pages, [0, 1, 2, 0])
+            # All 6 unique models from pages 0, 1, 2 should be accumulated in catalog.json
+            self.assertEqual(cat["stats"]["totalModels"], 6)
+
 
 if __name__ == "__main__":
     unittest.main()
