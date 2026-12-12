@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T07:40:26Z",
+  "updatedAt": "2026-12-12T07:48:32Z",
   "entries": {
     "printables:1000772": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1000772/images/7614521_0e5c11e2-a899-4108-9e44-0d8d40b59855_3acfa9d8-e2b6-4d22-80da-13bbc4952b66/20240908_150637.jpg",
@@ -34,6 +34,57 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:1007028": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1007028/images/7659210_01aa7ec4-5fa4-46f6-b55c-9b235964c10e_bfde861c-c3d0-4d54-97b5-158a15b5c639/deal.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#9CB3CF",
+          "pct": 82.3,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#BB5041",
+          "pct": 12.4,
+          "name": "Red"
+        },
+        {
+          "hex": "#B2878D",
+          "pct": 5.3,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1024174": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1024174/images/8209391_f0b8ea98-2673-4278-a9e3-f90de7a3c492_3269e42c-de98-4b04-b010-a285717678dc/img_5289.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#262018",
+          "pct": 49.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#8C7965",
+          "pct": 39.8,
+          "name": "Beige"
+        },
+        {
+          "hex": "#5F5343",
+          "pct": 7.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#AEB5B8",
+          "pct": 3.5,
+          "name": "Blue Gray"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:104486": {
       "thumbnailUrl": "https://media.printables.com/media/prints/104486/images/1046963_b2974274-acbc-481c-b5f4-097af228cb46/130d8903a996358cad8dbe8ebb2dfc0d_display_large_10.jpg",
@@ -202,6 +253,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1051885": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1051885/images/7968686_7bf1dc68-1d70-4677-9859-067535ec2910_9e0e1599-8da7-45f0-a7a8-df0eb9c60b2c/img_5569.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#E1DAC8",
+          "pct": 51.1,
+          "name": "Cream"
+        },
+        {
+          "hex": "#D14D39",
+          "pct": 36.9,
+          "name": "Red"
+        },
+        {
+          "hex": "#7A706A",
+          "pct": 6.7,
+          "name": "Grey"
+        },
+        {
+          "hex": "#DDA48E",
+          "pct": 5.2,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1054710": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1054710/images/7990617_e049077b-bdec-4e9c-aa30-5b334f0f3957_932ed66a-82b8-4280-ae36-bc5011b2121a/2024-10-13_b508102bb68e4.webp",
       "isMulticolor": true,
@@ -231,6 +310,44 @@
       "colors": [],
       "skipReason": "single_color",
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1061134": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1061134/images/8042118_69097f59-ca7d-4463-8eb0-4154e33de403_46fd49eb-7024-45d7-b657-28d552ead40a/img_5040.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DCBC71",
+          "pct": 32.3,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#332824",
+          "pct": 23.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#B97F36",
+          "pct": 14.2,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#6D5939",
+          "pct": 11.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#814122",
+          "pct": 10.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#8DB35E",
+          "pct": 8.1,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1062162": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1062162/images/8039157_37281885-7689-4575-90a2-90a8574c74a3_e7e39ae8-2332-4d62-af29-00f7faade671/large_display_image_2_1062162.jpeg",
@@ -798,6 +915,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:1156516": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1156516/images/8723000_20da402e-75ee-4a06-b82a-4f8158256773_f2b91bdb-d71c-419e-af2a-b88d5232f4fd/20250115_210027.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#A7AA15",
+          "pct": 51.7,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#130F11",
+          "pct": 35.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#564A45",
+          "pct": 4.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#393111",
+          "pct": 4.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#646819",
+          "pct": 3.6,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1161819": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1161819/images/8814888_cd8cd5e1-1b6d-4d76-bc67-aacd73805644_e6b889e2-72fc-4d00-a620-50136553db91/img_0671.jpeg",
       "isMulticolor": true,
@@ -826,6 +976,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1171042": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1171042/images/8819299_3bcaff49-18fa-46cd-ba78-b016baae12e5_e22c9e48-e581-4db0-bcbe-698aa7bd58c7/img_8789.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#27A2DA",
+          "pct": 47.0,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#D4CD5E",
+          "pct": 22.0,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#E6796C",
+          "pct": 15.8,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#DEA161",
+          "pct": 11.3,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#5F5A40",
+          "pct": 3.9,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1176044": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1176044/images/8876933_aeb0ed98-cfd8-44cd-a06a-84aeceac9694_c29ecbb7-9469-4dfa-a223-b388dfcc192f/img_0757.jpeg",
       "isMulticolor": true,
@@ -853,6 +1036,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1178666": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1178666/images/8876920_fd4932e0-e438-4baa-a5cd-751d4e511a47_d5339898-50c1-4820-8c45-73a416979dac/img_0758.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#C3C5C1",
+          "pct": 67.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#171715",
+          "pct": 13.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#BAB110",
+          "pct": 13.0,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#605D2A",
+          "pct": 6.2,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1181938": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1181938/images/9043368_3d6896af-ca3b-4056-88dd-1ed21eac4c79_267df730-1d89-412f-b2c7-20d738804a8c/r36s-1.jpg",
@@ -1034,6 +1245,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1214203": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1214203/images/9112688_d94e0f0a-98f1-4876-a6cd-98da8d17a6c2_2f209746-39ca-4d2b-bd53-269532d400b6/minimalisticdartsholder.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#236495",
+          "pct": 30.1,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#E97D22",
+          "pct": 21.4,
+          "name": "Orange"
+        },
+        {
+          "hex": "#5C514D",
+          "pct": 16.7,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#24C5F0",
+          "pct": 12.3,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#CACAC1",
+          "pct": 10.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#632E1E",
+          "pct": 9.5,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1229556": {
       "thumbnailUrl": "https://media.printables.com/media/prints/093d411f-cf20-46e8-be61-4ca54efb9b92/images/9218602_477bd9cb-e154-4dee-84f7-6a82cebd7303_a0ce7855-70cf-48eb-9e47-3e129ce34c47/2024-10-16_2dff20b343e96.webp",
       "isMulticolor": true,
@@ -1061,6 +1310,75 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:123238": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/123238/images/1189643_71fad750-1ebf-4648-b188-1ef74009c0e3/photo_2022-01-23_19-15-28.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D4B42C",
+          "pct": 67.8,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#705E2E",
+          "pct": 32.2,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1245350": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/cb13173e-bf18-4692-9e8e-ea6b6e858c9d/images/9351672_3e153f5b-0a92-4543-9b4d-d342271d3969_621cad88-13b2-404b-913d-5b6b52230c76/20250328_143652.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#13191F",
+          "pct": 44.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#31C6D9",
+          "pct": 34.3,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#337989",
+          "pct": 21.3,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1254955": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/a9206839-ccde-4737-9adb-0289bc056734/images/9421822_f7fdfee1-4fc6-4308-9c4d-ef48b5b3cc4a_06c41601-5e89-4db4-809c-3448bf5016bb/img_0731.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#ED6221",
+          "pct": 50.7,
+          "name": "Orange"
+        },
+        {
+          "hex": "#8D4F38",
+          "pct": 19.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#5A595B",
+          "pct": 16.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#241F22",
+          "pct": 13.6,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1255942": {
       "thumbnailUrl": "https://media.printables.com/media/prints/1318f4f8-05d6-4515-a9f6-808a23baf7ab/images/9428710_cf103e8d-bdb1-4528-b908-c6fa19e408c4_5d17fea1-e22d-4d24-a9b5-3879cf3996d5/img_3798.jpg",
@@ -1123,6 +1441,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:1256433": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/dd80ee4b-92cb-412c-9580-aa9914d59d54/images/9432646_86409fb0-60cd-4d0b-a9e3-f0c45ea2c50b_a11ad009-b38b-4544-b464-6e7a3e8ded67/a57-violet-husky-2.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#BDCBDD",
+          "pct": 58.1,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#434A74",
+          "pct": 17.9,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#202328",
+          "pct": 12.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#7D8096",
+          "pct": 11.8,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1264191": {
       "thumbnailUrl": "https://media.printables.com/media/prints/362d6934-accd-4996-931c-c3cecf9dfa43/images/9495069_bdcf0129-2fe3-46ea-b7ac-57da4331fe0c_0a74cbc3-17df-4db4-b2ee-f2a8e5d8ce6b/img_7224.jpg",
       "isMulticolor": true,
@@ -1160,6 +1506,39 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1264221": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/53b627af-4735-4592-a25d-65e790dc250f/images/9495465_b14216e3-c44e-4850-8801-a0c770b9ca54_24935268-27b4-41ba-99d7-5518d2ca6d28/img_7254.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#505254",
+          "pct": 46.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#212222",
+          "pct": 23.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#838485",
+          "pct": 15.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#CCCCC7",
+          "pct": 8.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#3B4721",
+          "pct": 5.3,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1264254": {
       "thumbnailUrl": "https://media.printables.com/media/prints/5ac2878c-1e9b-4fe0-978d-54c26072f08b/images/9495522_4be659a7-3668-4cce-8fd4-0c8715f63c73_0f254a64-595a-4e09-8f73-ec6f36d2979c/img_7225.jpg",
@@ -1445,6 +1824,82 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1264436": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/8ba96f3c-daa5-4006-b1f8-143c36b18e95/images/9497470_6e9719c4-cfea-4455-a4a5-9b2300dc09cf_e6e87ffb-7d76-464e-aa15-5249a9a28a20/img_7245.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#636456",
+          "pct": 20.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#652B15",
+          "pct": 20.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#E0630E",
+          "pct": 19.0,
+          "name": "Orange"
+        },
+        {
+          "hex": "#B7B9B0",
+          "pct": 15.1,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#7B8F42",
+          "pct": 14.8,
+          "name": "Green"
+        },
+        {
+          "hex": "#1C1E14",
+          "pct": 9.9,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1264443": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/ac0760f2-7aa7-43a1-87c3-6821cdd8a231/images/9497519_b988ec5d-07f9-40b9-af24-ca9387a54bc7_782d1ace-ed2b-4574-816d-46b5f8b6db4b/img_7245.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#636456",
+          "pct": 20.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#652B15",
+          "pct": 20.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#E0630E",
+          "pct": 19.0,
+          "name": "Orange"
+        },
+        {
+          "hex": "#B7B9B0",
+          "pct": 15.1,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#7B8F42",
+          "pct": 14.8,
+          "name": "Green"
+        },
+        {
+          "hex": "#1C1E14",
+          "pct": 9.9,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1265183": {
       "thumbnailUrl": "https://media.printables.com/media/prints/21285939-fc95-4d16-a11f-5c312d5876da/images/9503013_9a5aa19b-82ed-4a98-b4c8-a2c3bd8b7c40_9dcf0406-21bc-4cbf-a4f0-c2c5e22a5fa5/490100761_665098979786409_1813896186671863687_n.jpg",
       "isMulticolor": true,
@@ -1472,6 +1927,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1265487": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/45a332de-b4d8-46c3-b523-2d974c94508c/images/9505466_a5389b29-dfdd-4282-83d7-dc83ccf51266_2ccbd8d6-8762-4f18-8794-27b9f606c75b/img_7264.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#56594C",
+          "pct": 22.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#90A053",
+          "pct": 18.0,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#352E2C",
+          "pct": 17.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#7C4388",
+          "pct": 17.1,
+          "name": "Purple"
+        },
+        {
+          "hex": "#8B8C88",
+          "pct": 14.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#E15C15",
+          "pct": 11.0,
+          "name": "Orange"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1274192": {
       "thumbnailUrl": "https://media.printables.com/media/prints/e1947604-2165-4f0a-8f59-98a0598ec0f4/images/9577246_0fb4469c-fe53-4721-b263-ec7d966a04b0_fb72299d-2711-45be-b69c-75111f8387f9/screenshot-2025-04-23-093124.png",
@@ -1505,6 +1998,105 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1275205": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/5b1c0a4c-9729-421d-a0e0-3ed71e202951/images/9586505_2aec5212-9a02-41cb-b5fd-0412be254aaa_d7a24078-233a-4a3e-b21c-1dfe2d225157/20250424_085016.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#BE3035",
+          "pct": 34.9,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#B3B3B6",
+          "pct": 34.4,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#131310",
+          "pct": 10.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#B4A178",
+          "pct": 9.4,
+          "name": "Beige"
+        },
+        {
+          "hex": "#463C32",
+          "pct": 6.9,
+          "name": "Brown"
+        },
+        {
+          "hex": "#716856",
+          "pct": 4.2,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1284037": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/43c58e2c-dbdc-48ea-9db8-f206af36cd0b/images/9661142_cb64e6ea-cdab-46f8-9808-d3a591ad8f5c_1950fd71-6042-4240-87d1-914551806a16/fossil-hero-shot2.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#807B70",
+          "pct": 38.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#6D3217",
+          "pct": 29.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#262218",
+          "pct": 13.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#415050",
+          "pct": 7.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#A07529",
+          "pct": 6.3,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#344F16",
+          "pct": 3.9,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1291180": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/2185c193-4dcc-4ea2-9971-d82b78cfab9f/images/9720060_5ca27fcc-a721-4f16-a1b2-648cdae19c80_855f967e-b409-4402-89fd-a8e626eadc52/screenshot-2025-05-10-003953.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#242424",
+          "pct": 75.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#A8A8A8",
+          "pct": 18.7,
+          "name": "Grey"
+        },
+        {
+          "hex": "#585858",
+          "pct": 5.6,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:129311": {
       "thumbnailUrl": "https://media.printables.com/media/prints/129311/images/1238381_2fff0936-69cd-4bf1-aadd-43f48fa3ee14/bild-040222-um-1656.jpg",
@@ -1566,6 +2158,62 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1297981": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/066f8a47-db68-425f-86a9-df69127db70f/images/9783172_1a92edd6-1d21-46b5-b15b-01590a91afd8_e4be8311-afe1-43cd-9d51-e2848c802c17/captura-de-pantalla-2025-05-16-193723.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D38556",
+          "pct": 78.4,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#7D5845",
+          "pct": 21.6,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:129865": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/129865/images/1270672_3b99b7d8-ddd6-4f79-8ca9-5cd05885d2f7/img_0351.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#182852",
+          "pct": 24.4,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#9C7F64",
+          "pct": 20.3,
+          "name": "Beige"
+        },
+        {
+          "hex": "#3E2523",
+          "pct": 15.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#63605D",
+          "pct": 15.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#CE4039",
+          "pct": 13.9,
+          "name": "Red"
+        },
+        {
+          "hex": "#245DD1",
+          "pct": 10.1,
+          "name": "Azure Blue"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1322147": {
       "thumbnailUrl": "https://media.printables.com/media/prints/7abd8b16-cd13-4ce7-8f72-b2e8be9b8181/images/9975359_bf82f34c-31a9-4e85-9584-c0847ad5e5d5_81628ca1-9a5a-4a1f-bf13-4a28df5c8f81/pxl_20250604_193126241.jpg",
@@ -1674,6 +2322,82 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1350151": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/f8e96bf1-d239-4b2c-857b-e9197d15ec53/images/10188554_5247e0ba-0b53-4447-9ca6-97c8fd2bb043_2fc9f0a1-b262-40bd-8905-5d7759a311b3/screenshot-2025-07-08-at-110401-pm.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#F9F9F9",
+          "pct": 41.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#B2B2B2",
+          "pct": 14.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#5EAA4A",
+          "pct": 13.7,
+          "name": "Green"
+        },
+        {
+          "hex": "#6B6B6B",
+          "pct": 12.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#262626",
+          "pct": 11.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#23441A",
+          "pct": 7.2,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:135228": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/135228/images/1291611_7d33bef2-1ed7-4a83-86ef-371eb204f629/screenshot-2022-02-16-165814.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#AFAFAF",
+          "pct": 40.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#B40C0A",
+          "pct": 27.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#1D539E",
+          "pct": 11.7,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#5F5C5C",
+          "pct": 11.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#6D3A44",
+          "pct": 4.5,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#607EA0",
+          "pct": 4.1,
+          "name": "Azure Blue"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1352770": {
       "thumbnailUrl": "https://media.printables.com/media/prints/303726e2-c639-415d-980c-1195f89b019a/images/10235349_76f3daaf-21a6-4349-bde4-39f9669b1ff8_42ab9940-9476-4b29-a857-a2f2aa84b337/pxl_20250712_230359657.jpg",
       "isMulticolor": true,
@@ -1729,6 +2453,90 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1363012": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/f8d22389-95dd-4bde-ae21-ecc058ec768d/images/10290141_71cba957-abed-48c9-bd83-a52d0a03fabe_7ccc4625-bbe3-46c1-b36d-392fa172e9c3/showcase.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#A39B7F",
+          "pct": 31.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#592D1E",
+          "pct": 28.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#393A45",
+          "pct": 20.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#56493B",
+          "pct": 11.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#B7C3C8",
+          "pct": 7.5,
+          "name": "Cool White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1365743": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/91938fdd-cdbb-4e54-8e62-9c5bf9643faf/images/10311441_2569c4ad-91f0-4ecb-ad57-2f9c6952b382_7f87f34a-2feb-4636-8218-ce8d934e5fd9/pxl_20250630_175110324mp.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#6D6862",
+          "pct": 55.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#303240",
+          "pct": 36.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#801F1C",
+          "pct": 9.0,
+          "name": "Burgundy"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:137281": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/137281/images/1308101_0989e7be-ecaa-4b1d-913b-74b82014552e/screenshot-2022-02-21-at-12-30-23-wisconsin-badge.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DC1E2D",
+          "pct": 44.3,
+          "name": "Red"
+        },
+        {
+          "hex": "#E8E8E9",
+          "pct": 40.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#994756",
+          "pct": 8.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#8E8997",
+          "pct": 6.7,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:137547": {
       "thumbnailUrl": "https://media.printables.com/media/prints/137547/images/3224608_4571f8fb-129f-49ba-ad8e-a8951e834fab/update.png",
@@ -1828,6 +2636,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:1380340": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/f8284cdd-2acc-4d06-a607-e5f7a1b13f5f/images/10420459_d5766da4-7d76-4963-afa6-b755bdb76b29_7439e715-fbd3-43a0-9aee-f114b66b76b9/bez-nazvi-2.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#831E16",
+          "pct": 33.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#DCC7BB",
+          "pct": 22.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#9B9288",
+          "pct": 20.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#18E8F1",
+          "pct": 10.7,
+          "name": "Turquoise"
+        },
+        {
+          "hex": "#409296",
+          "pct": 9.5,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#DE766B",
+          "pct": 4.0,
+          "name": "Magenta"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1384207": {
       "thumbnailUrl": "https://media.printables.com/media/prints/b8a6b164-9a4b-4d53-88af-fc3f6f2eef26/images/10450794_fa8f344d-5a97-43d0-9314-2391b861f348_5292955e-bbb3-4e2d-8f21-112682c707e1/parts.png",
@@ -2072,6 +2918,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1411653": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/d75f79ad-7d01-4315-8dc9-d48052eebee9/images/10672385_84eeebbc-17c1-4714-9509-42375efbf8cc_4352105f-2e47-49a1-8993-cb645ddb8ddf/img_20250914_171323.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#819CB6",
+          "pct": 41.8,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#1B2636",
+          "pct": 24.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#4B647F",
+          "pct": 22.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#5C4240",
+          "pct": 7.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#977D7D",
+          "pct": 4.0,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1413116": {
       "thumbnailUrl": "https://media.printables.com/media/prints/67f726b0-f66d-403e-9873-19c6a0d0acca/images/10663412_92884f61-06c0-45ff-ad23-6bb8bf96032d_19ca211a-7dcb-4a94-8ece-18d656566733/jack_001.jpg",
       "isMulticolor": true,
@@ -2099,6 +2978,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1413334": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/c656ae0f-5f95-4763-bb14-fd5218a14b06/images/10665265_72e46df4-b842-452a-97b2-91c082228b53_d056055b-735b-4336-8d5c-ba4d1327c9a0/img_20250913_203340_edit_738188399821524.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#16161B",
+          "pct": 39.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#47382B",
+          "pct": 30.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#7C6753",
+          "pct": 19.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#A59380",
+          "pct": 10.9,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1416301": {
       "thumbnailUrl": "https://media.printables.com/media/prints/e86ca577-f55f-4bb9-b30a-5145c7ba36c8/images/10687992_37ddcb6a-3515-431d-b36f-0f58f0a03bfd_524b15d4-aed6-47e3-98f2-ed191aeacdb1/tissueboxdessert_43.png",
@@ -2144,6 +3051,100 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1422480": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/ff19749c-fbaa-40a8-816a-2efae450a845/images/10730055_47d60457-0a56-47f4-835c-e184ca7a3f71_cbb88432-5462-4dc6-a5f7-e1a886239f22/owl2.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#80332C",
+          "pct": 42.9,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#736E69",
+          "pct": 27.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#443733",
+          "pct": 20.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#E6A09A",
+          "pct": 5.1,
+          "name": "Pink"
+        },
+        {
+          "hex": "#CEC4BB",
+          "pct": 4.7,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1422527": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/f7e4c776-5018-46d1-871e-f5971f44e37f/images/10730547_197d0f78-df9f-4e19-bc4d-78776fcd3e8f_38bc58a3-14ea-40e8-9a87-d7e8d572c85a/blue-morpho2.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#732F2A",
+          "pct": 27.4,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#444345",
+          "pct": 18.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#7C7771",
+          "pct": 17.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#607BB4",
+          "pct": 15.7,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#2A2D52",
+          "pct": 15.7,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#D4D0D0",
+          "pct": 5.8,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1422609": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1ce097d3-dbb0-448e-9a74-04ae7ba76f9b/images/10731100_87cbc5ff-7eaf-4ee6-916d-52e837b066c5_7a5fb33b-50ea-4fd6-8ae4-cb556c59bcda/dragon.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#444A4B",
+          "pct": 60.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#85878A",
+          "pct": 28.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#B3CECA",
+          "pct": 10.8,
+          "name": "Mint"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1428942": {
       "thumbnailUrl": "https://media.printables.com/media/prints/32eab979-e61a-4c7b-837a-4df5b604e5df/images/10777428_560a7a4e-3ba3-417d-b5f0-4fccbc941389_4d70025e-dcf7-4fd1-b9b3-417562b628fd/img_3996.jpg",
@@ -2233,6 +3234,34 @@
       "skipReason": "dominant_single_color",
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:1429994": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/b182a1d4-b91f-4c78-a5d8-93b57b120e0a/images/10784332_7cd3c718-43f7-4afe-b3eb-4027ccb9047e_621820f2-15a7-4db7-bce3-b65e800e3223/pancakes-cute-decoration3.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DB4A43",
+          "pct": 36.9,
+          "name": "Red"
+        },
+        {
+          "hex": "#9D3B0A",
+          "pct": 30.1,
+          "name": "Brown"
+        },
+        {
+          "hex": "#D77320",
+          "pct": 29.3,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#677E3D",
+          "pct": 3.7,
+          "name": "Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1430005": {
       "thumbnailUrl": "https://media.printables.com/media/prints/84d3437e-195f-4685-8403-d15236dc95af/images/10784388_ec01f38d-2a63-4715-87ae-792df163c3d8_fcd94cc7-bd20-4abd-8feb-3547cd448727/pumpkin-decoration2.png",
       "isMulticolor": false,
@@ -2290,6 +3319,110 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1442470": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/9cf84326-d05d-47cb-a4b3-3baa0cfc02c9/images/10875186_ee60c90e-607d-44ce-9a76-e3707d041b42_f7f5d4f5-0461-4580-a2c2-3652a3872978/2025-10-12-no-stupid-people-beyond-this-point-1.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#ECECEB",
+          "pct": 47.9,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#2E2D29",
+          "pct": 21.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#EA3C23",
+          "pct": 14.5,
+          "name": "Red"
+        },
+        {
+          "hex": "#A8A5A4",
+          "pct": 8.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#5C5855",
+          "pct": 7.6,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1443858": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/7a25cbab-7601-42ec-bcd1-9f970a006e40/images/10885113_4ff18076-e0a9-4b02-9acc-de76f823a5f0_85c4e5fc-710e-41a0-96d2-8f40771e6234/rose1.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B82732",
+          "pct": 46.0,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#735069",
+          "pct": 17.4,
+          "name": "Purple"
+        },
+        {
+          "hex": "#B99FC9",
+          "pct": 15.6,
+          "name": "Lavender"
+        },
+        {
+          "hex": "#37171D",
+          "pct": 14.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#9B9F78",
+          "pct": 6.2,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1443916": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/87628aa4-ccd3-41ba-8265-19f49ddafd41/images/10885391_f5410379-5a4c-4e33-94a5-b1f6afdba952_7f4b3af2-3342-4db9-8a8f-3d9a44d4c472/lily.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#274341",
+          "pct": 24.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#336D6A",
+          "pct": 20.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#770B15",
+          "pct": 20.0,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#16C0BB",
+          "pct": 17.7,
+          "name": "Turquoise"
+        },
+        {
+          "hex": "#301719",
+          "pct": 9.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#89B68F",
+          "pct": 7.8,
+          "name": "Mint"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:14490": {
       "thumbnailUrl": "https://media.printables.com/media/prints/14490/images/131384_256955e9-82fd-4303-bac8-709b06f87e3a/img_0155a.jpg",
@@ -2375,6 +3508,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1466530": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/7bd89279-9194-47c5-a8d7-c82f07b6704d/images/11056024_55c6cbb1-7907-4f5f-9c45-54a5bf25f100_6ed98283-537d-47bf-aaf9-1f4f6a67a48c/whatsapp-bild-2025-11-01-um-144017_2594b94a.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#963225",
+          "pct": 29.2,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#3B2627",
+          "pct": 20.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#194B30",
+          "pct": 16.6,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#D79B7C",
+          "pct": 14.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#6FB99A",
+          "pct": 10.2,
+          "name": "Mint"
+        },
+        {
+          "hex": "#72766B",
+          "pct": 9.3,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1475925": {
       "thumbnailUrl": "https://media.printables.com/media/prints/19436fc8-2458-4368-9b7e-7c7bdd61498a/images/11132182_5352e364-8906-48cf-9f9c-aed0e5bc7f13_71ab9859-f5df-4a1f-900f-2e7dfd0fe0b2/pxl_20251111_033552395.jpg",
       "isMulticolor": true,
@@ -2458,6 +3629,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:1497628": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/67b7e792-ba2a-4e3f-81fd-bf9344d1d461/images/11283035_b1c55349-0a74-4f90-8de0-80badb2fde83_a846d808-2b6b-4be9-bc05-d56fb25cce76/zelda-bookmark-mmu-photo.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#C39427",
+          "pct": 59.8,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#092138",
+          "pct": 22.2,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#645624",
+          "pct": 9.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#31352A",
+          "pct": 8.1,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1498423": {
       "thumbnailUrl": "https://media.printables.com/media/prints/9aec6d06-b9f1-4c0b-8c41-849da676c028/images/11289276_5617e501-f1f3-439b-b3e5-49a3de5eedb8_4a0b8441-9bdd-44aa-9dc6-097ddc8590f3/o1-2.jpg",
@@ -2548,6 +3747,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T08:04:59Z"
     },
+    "printables:1509606": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/e1faf4ff-cdc8-4dc7-ac36-b786d4014816/images/11372039_cbf026a6-aadc-4e6c-821d-79f612c4257a_cc9fa82d-d49a-4483-80d4-204f161cd344/toothless4x3.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#5E1712",
+          "pct": 42.7,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#87B42E",
+          "pct": 20.5,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#584F49",
+          "pct": 19.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#4B5A22",
+          "pct": 10.2,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#D2C9BF",
+          "pct": 7.3,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:15127": {
       "thumbnailUrl": "https://media.printables.com/media/prints/15127/images/142127_6ad0d1e1-0d14-421e-98fc-36d17bb920c5/tdt_mmu1_15127.jpg",
       "isMulticolor": true,
@@ -2570,6 +3802,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:1513334": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/0d71d7cb-9a54-4ff4-85e4-5379241f1e74/images/11400159_3c0e680c-689b-46b7-bb16-75cb8a914622_8ba00d34-8ac2-4afe-a5f1-fbb2338a74de/mario-copertina.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DEDDD2",
+          "pct": 22.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#46A333",
+          "pct": 18.4,
+          "name": "Green"
+        },
+        {
+          "hex": "#C79599",
+          "pct": 17.1,
+          "name": "Pink"
+        },
+        {
+          "hex": "#A1443D",
+          "pct": 17.1,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#58B8D4",
+          "pct": 12.8,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#CAA945",
+          "pct": 12.1,
+          "name": "Yellow"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1513667": {
       "thumbnailUrl": "https://media.printables.com/media/prints/90d2dcd3-b8f1-4295-b4c0-d0ec110b3a5d/images/11402601_ac522723-04f5-4411-8b8b-5bf99a5ee62f_f0482287-579a-43b7-9044-6ee1b07dcf2e/cover.jpg",
@@ -2609,6 +3879,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1517835": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1c707915-d18c-4fc5-a412-502bde1f940b/images/11435181_22f9442e-540a-491c-8276-3de925175b9a_5871f6fa-3899-4494-b013-d07e27e88758/4x3.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#9D2213",
+          "pct": 41.5,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#F0C823",
+          "pct": 15.3,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#EC7906",
+          "pct": 13.2,
+          "name": "Orange"
+        },
+        {
+          "hex": "#3B1814",
+          "pct": 13.0,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#605248",
+          "pct": 11.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#9D8636",
+          "pct": 6.0,
+          "name": "Caramel"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1519654": {
       "thumbnailUrl": "https://media.printables.com/media/prints/9453711d-1d7b-4078-8ed1-8c6eb127c620/images/11449173_86f641f5-9d5e-41db-b1f4-7f431b19aac2_0214bc92-3665-4f90-b33f-33dffe649e2e/1_cr.png",
       "isMulticolor": true,
@@ -2631,6 +3939,39 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1525096": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/53df4c87-0012-43bd-8b34-1de27ec4b934/images/11488938_e94bdab5-961f-4022-9b9c-d7e3fb8e5571_ada622d4-0cb5-4082-9db6-9196e430bd03/img_0841.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#BEBCB3",
+          "pct": 40.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#C01214",
+          "pct": 25.9,
+          "name": "Red"
+        },
+        {
+          "hex": "#6E6C68",
+          "pct": 16.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#3D1012",
+          "pct": 13.5,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#D85963",
+          "pct": 4.2,
+          "name": "Magenta"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:15282": {
       "thumbnailUrl": "https://media.printables.com/media/prints/15282/images/143714_2dfc7b6b-50a3-46ca-abfc-f3ca5bc8610f/img_20191028_171822_15282.jpg",
@@ -3145,6 +4486,62 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:1584743": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/90c09fc0-36c1-48a6-a45f-0386bee4f3f0/images/11929420_7b429e3a-c1e1-4fd0-9d7d-4ab7829a0400_25977017-d9bc-4245-a374-613cfcce8118/cover-landscape.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#522514",
+          "pct": 58.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#C2302A",
+          "pct": 31.1,
+          "name": "Red"
+        },
+        {
+          "hex": "#DE812E",
+          "pct": 6.8,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#2E2523",
+          "pct": 3.6,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1587068": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/40f50876-3e4e-4e6d-a5a1-02595f707825/images/11945556_11e63403-3c90-4989-a44f-c7f60dad462a_cc6bec50-d99a-423a-87c7-855b4beda35c/coverrr.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#12782C",
+          "pct": 41.4,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#B2B6B3",
+          "pct": 25.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#2B362A",
+          "pct": 25.3,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#B2A519",
+          "pct": 7.9,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1602553": {
       "thumbnailUrl": "https://media.printables.com/media/prints/ba079b60-533b-449b-a3bf-0c7bca0b3015/images/12058133_21e26070-f442-494d-88d9-8a0b4da60c8c_fdd6ffec-0966-47f1-917f-c84420fb82f0/super-mario-piranha-plant-recovered.png",
       "isMulticolor": true,
@@ -3338,6 +4735,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1643014": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/59774c3f-f99f-4be2-acce-bf4628c4477f/images/12346121_c5f16fce-17e3-4212-bfb9-58f68ce43633_ad17fdad-d866-47af-9c91-69a423eccb3c/0-1.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#302D2F",
+          "pct": 48.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#6F6968",
+          "pct": 42.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#999A9C",
+          "pct": 9.0,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1648230": {
       "thumbnailUrl": "https://media.printables.com/media/prints/7fe3c48e-7b32-4bc2-8d45-fc2864adc470/images/12388502_2158bdcc-a30c-49c3-bd66-34ff09ff1ec7_76830563-361d-4f24-b63b-ba22d9d8518c/screenshot-2026-03-23-at-45302-pm.png",
       "isMulticolor": true,
@@ -3394,6 +4814,57 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:165742": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/165742/images/1540085_8bdb8fad-d388-4ed3-b5c3-9bff6514d46a/sign.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CCC9BF",
+          "pct": 51.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#3E3E3B",
+          "pct": 29.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#D16A64",
+          "pct": 11.1,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#7A7973",
+          "pct": 8.3,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1659489": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/9373065d-5317-4864-a3a1-fbe11e418e2e/images/12471310_840d34f3-fb8a-4905-b929-c8ff8871c660_a5d258b6-4ac3-457a-8318-5f0c0bed2c4a/2024-12-21_eec83381b4eea.webp",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CCBDAF",
+          "pct": 60.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#D6513C",
+          "pct": 29.1,
+          "name": "Red"
+        },
+        {
+          "hex": "#786A65",
+          "pct": 10.3,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1662990": {
       "thumbnailUrl": "https://media.printables.com/media/prints/71cad4a3-3634-4ff4-877f-b97cc1c65e97/images/12493923_c059e224-7937-4223-a6b5-ecca062070cd_bccc4b38-e6f5-43b1-8518-5e53ee679db8/coverrr.png",
       "isMulticolor": true,
@@ -3421,6 +4892,115 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1672797": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/47abb6c2-d540-4b67-b744-952b7412abf8/images/12559031_ee8724f7-1691-483d-9eed-a09f38b7f586_f43263d1-14ab-4ca7-b653-0e312b8e8d58/prusa-stand-1.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#A79484",
+          "pct": 26.5,
+          "name": "Beige"
+        },
+        {
+          "hex": "#2A333C",
+          "pct": 21.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#3F758B",
+          "pct": 19.4,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#B7C3BE",
+          "pct": 16.9,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#665B56",
+          "pct": 10.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#D46A40",
+          "pct": 4.8,
+          "name": "Orange"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1673737": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/4c7a17d9-7fe9-443e-a60d-4a1234336edd/images/12567758_7e2d87a6-9314-4968-a50c-7b879ec7c313_bd9b23b3-467c-4e73-9db4-4983b64a56c7/unnamed-4.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#1A1D1C",
+          "pct": 37.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#868378",
+          "pct": 27.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#D5D7D5",
+          "pct": 22.3,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#556732",
+          "pct": 8.8,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#036AB6",
+          "pct": 4.2,
+          "name": "Azure Blue"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1686557": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/ab7923e7-c106-4d7c-bf59-daf30e7e77df/images/12940732_216ec6c9-3a8e-47be-bc3d-c9be68ddb59a_cd425b69-2cea-4a11-b33a-c1a0f13aaac5/whatsapp-image-2026-05-18-at-084740.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#AD241B",
+          "pct": 38.1,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#385C50",
+          "pct": 22.8,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#0B1024",
+          "pct": 21.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#3879B1",
+          "pct": 7.9,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#ED7F5D",
+          "pct": 5.0,
+          "name": "Orange"
+        },
+        {
+          "hex": "#82CF92",
+          "pct": 4.4,
+          "name": "Mint"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1692747": {
       "thumbnailUrl": "https://media.printables.com/media/prints/410f76ca-222a-406e-943f-dd8a5b4c96dc/images/12699291_e7b337d5-34ea-47a6-aa98-ac9a1596e6b4_86640a0b-037b-4113-af73-3ae878b4a0a9/promo_1.jpg",
@@ -3689,6 +5269,24 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:1723177": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/77a98cde-fd27-4d5c-b314-7192c54f9fec/images/12926313_46e728cb-33b5-4768-8564-134dc8ac732f_2575aebc-1000-4fa0-9629-7424ede32b55/best-dad-ever-001.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D79C65",
+          "pct": 74.6,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#51260E",
+          "pct": 25.4,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1725024": {
       "thumbnailUrl": "https://media.printables.com/media/prints/6ec26403-6c33-4ed5-a0ed-b5534019b054/images/12939872_1f383f3e-7844-4904-9170-4bfe0a8afab1_3770d9d0-7472-46e3-9b9e-8aee660c80fb/nr-1-dad-001.jpeg",
       "isMulticolor": true,
@@ -3706,6 +5304,90 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1725025": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/4d75b26c-bf94-4040-96ab-a424a826e118/images/12939881_0678d6ab-c6d5-4274-ba61-54430566b275_e9d47972-7312-4b9a-bdef-edf48cb441d5/nr-1-papa-001.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B98D65",
+          "pct": 40.0,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#F2DFC8",
+          "pct": 36.5,
+          "name": "Cream"
+        },
+        {
+          "hex": "#A21413",
+          "pct": 18.7,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#5A311C",
+          "pct": 4.9,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1725433": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/189c0127-6b9a-4de4-a471-59cd753c7d3c/images/12942737_e2403d11-59ef-47b6-adec-233c5f181951_7bdc1e52-e803-415b-bafc-7e479a57b6e8/amazemakerz_graduatemale_flexi02.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#6F439B",
+          "pct": 49.1,
+          "name": "Purple"
+        },
+        {
+          "hex": "#2B2A2D",
+          "pct": 21.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#A4A0AE",
+          "pct": 16.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#C5A277",
+          "pct": 7.0,
+          "name": "Beige"
+        },
+        {
+          "hex": "#7E4F3D",
+          "pct": 6.4,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1726379": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/8db13899-590a-4315-9551-a257b237ea1f/images/12947961_32b59a30-7837-4a53-b960-d85376474b29_941530b2-54d8-4b19-a45e-8dd251bb8f9b/so-shit-sherlock-002.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CF9866",
+          "pct": 62.8,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#653A1B",
+          "pct": 19.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#961C10",
+          "pct": 18.2,
+          "name": "Burgundy"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1731723": {
       "thumbnailUrl": "https://media.printables.com/media/prints/db37e3ef-f1f1-41d0-94fa-6a5240d2af4e/images/12985955_feca4ef4-9346-496d-a07e-123c7567bf72_a7964001-2519-42c4-9122-f71ba07ebe87/free3.jpg",
@@ -3745,6 +5427,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:173320": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/173320/images/1630214_46b1ab4b-a9de-4031-bc4d-e3433aae0826/pxl_20220417_192733265.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#0B3363",
+          "pct": 77.9,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#B8B6A7",
+          "pct": 13.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#7E888A",
+          "pct": 4.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#796952",
+          "pct": 4.0,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1758712": {
       "thumbnailUrl": "https://media.printables.com/media/prints/c0c415cc-3e51-496d-a932-5d3db61625e1/images/13286511_77b06e8e-f8f8-46f6-b5c3-a7ad1a550821_414b07b3-76e7-4fd7-8e90-693d40242b74/file_000000006ee0720a95ca0e5bbe5c310e.png",
       "isMulticolor": true,
@@ -3782,6 +5492,29 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1761983": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/31ff7213-f7b8-4e39-8a7c-9354c821c051/images/13198852_726628d3-2c76-4de4-b6bf-abd097c8b9b2_8d715692-89e6-46b6-9658-98c0705b911c/img_5109.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#ECA243",
+          "pct": 60.8,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#91724D",
+          "pct": 27.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#423A34",
+          "pct": 11.9,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1765792": {
       "thumbnailUrl": "https://media.printables.com/media/prints/d165e334-aa05-4e15-924f-4891a85fab62/images/13227697_4508d853-3cd9-44fe-93ba-052e247c24e8_1e8b6cc2-e864-4d93-8654-dd0c492fd601/img_20260627_085205.jpg",
@@ -4014,6 +5747,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1778922": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/115185a3-8ee4-4fd0-a87d-036da4f06aaf/images/13333203_232b23fc-a532-4a74-a5c6-e48df00e085f_34645e4e-36ee-4eff-8db5-10e26f099953/screenshot-2026-07-11-at-100301-pm.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#444B9D",
+          "pct": 83.0,
+          "name": "Purple"
+        },
+        {
+          "hex": "#18151F",
+          "pct": 6.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#EDC23E",
+          "pct": 5.9,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#A19574",
+          "pct": 4.8,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1780494": {
       "thumbnailUrl": "https://media.printables.com/media/prints/c3b5103b-4a7d-425e-b456-5bad40d99e79/images/13343997_6f6d93c1-b20f-42c8-b69d-5d03ddfdf16c_256b4a76-2eaa-4b40-bdb6-59bf3e4bf6a8/img_20260712_135751531-copy.jpg",
       "isMulticolor": true,
@@ -4085,6 +5846,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1783932": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/22ef05a3-9692-4c0c-ab03-3979518d4966/images/13369114_388dc695-e54b-4f56-ab3c-d2328e9056b8_fdd98770-0aaf-4392-b6ba-54c367bee424/screenshot-2026-07-17-at-52652-pm.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#2F50C8",
+          "pct": 41.4,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#E8264F",
+          "pct": 27.3,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#E8A141",
+          "pct": 18.8,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#72331C",
+          "pct": 12.5,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1784102": {
       "thumbnailUrl": "https://media.printables.com/media/prints/c3e7a2f1-4873-4207-9aeb-10eca75023bb/images/13370443_158c9c72-ec5c-460b-b621-7cd721ec0662_3ef0bc8e-9c70-4fec-a7d4-1647d980e1f7/screenshot-2026-07-17-at-105215-pm.png",
       "isMulticolor": true,
@@ -4117,6 +5906,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1787863": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/3fe46e08-9c19-49ed-b7f8-57cbbc3bcad1/images/13400992_6b4ff748-029a-438c-96c4-0718eb7aef31_2516d8c8-e37a-40da-883c-b2c39277c97e/screenshot-2026-07-22-at-21452-am.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#241F1D",
+          "pct": 42.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#654E3F",
+          "pct": 23.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#E6E4E4",
+          "pct": 11.1,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#BB9778",
+          "pct": 10.4,
+          "name": "Beige"
+        },
+        {
+          "hex": "#2198E7",
+          "pct": 6.8,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#928D8B",
+          "pct": 5.6,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1787893": {
       "thumbnailUrl": "https://media.printables.com/media/prints/83cd13c0-8d47-4a9a-9cb1-bbd5deeb201a/images/13401245_3c059951-2988-4987-8439-2df048d903c2_82c87b1c-1447-43b8-be35-979351271520/screenshot-2026-07-22-at-31119-am.png",
@@ -4156,6 +5983,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1788519": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/fb15b469-398a-4673-bead-00d1417a68ab/images/13406404_d6c24a8b-08ca-4562-97fd-970ddaab2875_6b49ced0-323a-4b67-9857-9d0e48c72948/screenshot-2026-07-22-at-32110-pm.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#684326",
+          "pct": 49.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#DCA734",
+          "pct": 21.5,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#1B120C",
+          "pct": 21.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#EB2622",
+          "pct": 7.6,
+          "name": "Red"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1789421": {
       "thumbnailUrl": "https://media.printables.com/media/prints/709c20e4-f523-4e7c-a32b-4f876d6eb4ee/images/13414496_4e70a9d2-3202-4282-a637-769f730ed369_9443d94f-c177-45b1-9cde-bda2fc929209/flexi-crocodile.webp",
       "isMulticolor": true,
@@ -4183,6 +6038,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:1793301": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/36ac4575-f335-4225-aa67-cbe2c89eb25c/images/13444851_412372d2-49c4-4b1f-9539-e86e89759fac_f3f156a2-f3df-49eb-9614-b3d9a60b4231/img_3025.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B9C3C5",
+          "pct": 35.7,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#737675",
+          "pct": 30.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#F1C0C8",
+          "pct": 9.4,
+          "name": "Pink"
+        },
+        {
+          "hex": "#5C4029",
+          "pct": 8.9,
+          "name": "Brown"
+        },
+        {
+          "hex": "#A2726B",
+          "pct": 8.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#181615",
+          "pct": 7.2,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1797658": {
       "thumbnailUrl": "https://media.printables.com/media/prints/70dd593d-bda6-4e10-b893-db7cf8219be3/images/13478933_b6c70496-815f-4760-b11a-1c3d50187115_561788be-87c8-453d-8e44-c1f6bf716a49/screenshot-2026-08-02-at-125406-am.png",
@@ -4344,6 +6237,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T08:04:59Z"
     },
+    "printables:18363": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/18363/images/178636_ad684683-fdb6-4da0-97b4-fc8a0ab82bb3/dsc_0014.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B09691",
+          "pct": 47.3,
+          "name": "Beige"
+        },
+        {
+          "hex": "#71240E",
+          "pct": 24.2,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#4C4A4B",
+          "pct": 16.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#E57F5A",
+          "pct": 12.3,
+          "name": "Orange"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1837705": {
       "thumbnailUrl": "https://media.printables.com/media/prints/626ce2eb-94d0-4f33-adcc-40757bc8865d/images/13774984_270856d1-c6cb-4981-b83d-5bc5802de0ea_4db94ae2-1510-442b-880f-57f9c1806e7b/zdjecie14kropka3.png",
       "isMulticolor": true,
@@ -4414,6 +6335,29 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:1846226": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/384a926c-0f25-4da8-abf3-d8dc5dea006e/images/13842583_f8d42224-956e-44f8-914d-2087b54f7de1_b93f3aa0-1829-4388-a320-1da590e9ec20/screenshot-2026-09-18-124724-pm.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#A64B72",
+          "pct": 87.9,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#ADB4C1",
+          "pct": 6.1,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#75768E",
+          "pct": 6.0,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1856536": {
       "thumbnailUrl": "https://media.printables.com/media/prints/6e28b792-d2f6-4407-b91f-f99a729e64d6/images/13921759_28a8fdb3-46b4-4cf4-ba65-35f3e2c089d4_e3d49526-84a7-4772-88b0-00a2a8e6a02d/coverrrr.png",
@@ -4542,6 +6486,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:1892305": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/9f9dd334-853c-4967-a778-b0f54a60fa21/images/14250343_a51cb57b-a8f7-4533-9c02-2046913021c1_871ccd24-df43-46c8-9d6b-afc994266b53/hero.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D7CBBE",
+          "pct": 25.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#67301C",
+          "pct": 23.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#9E9087",
+          "pct": 20.5,
+          "name": "Beige"
+        },
+        {
+          "hex": "#544842",
+          "pct": 18.9,
+          "name": "Brown"
+        },
+        {
+          "hex": "#C86229",
+          "pct": 8.1,
+          "name": "Orange"
+        },
+        {
+          "hex": "#D8994D",
+          "pct": 3.7,
+          "name": "Caramel"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1893569": {
       "thumbnailUrl": "https://media.printables.com/media/prints/0f1d2a65-3f19-4eb6-b50d-249f3a8d7c81/images/14263874_6918725c-d894-4142-a545-dcc92d3858d7_1f436520-b57e-46f2-9fc4-8c6555c07cf0/01_cover.jpg",
       "isMulticolor": true,
@@ -4570,12 +6552,342 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:1904896": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/f680c326-dbf8-49f6-9487-9dd483fab489/images/14386340_72f595a5-1e95-4c05-818e-c018207bd9d1_232796dd-6bb8-45f8-873f-1ec2c76835ff/1-knight-noname.gif",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#333023",
+          "pct": 65.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#9A914C",
+          "pct": 16.4,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#717071",
+          "pct": 10.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#A2A5AD",
+          "pct": 7.6,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:1905816": {
       "thumbnailUrl": "https://media.printables.com/media/prints/616b02af-4abf-4d7d-b77c-ba132d729909/images/14481642_3f4b0b39-26ab-4a6e-95bc-aa19c3b4377c_162ad8bc-a827-4218-a4f1-799f9cf3f52e/bunny_cover_1x1.jpg",
       "isMulticolor": false,
       "colors": [],
       "skipReason": "dominant_single_color",
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:1906123": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/bdc261ef-28a2-4831-87ff-0f7948d03e80/images/14396097_2c32e537-aa7f-4a7f-a6e9-fc454dd07e77_51a5065a-b056-48d9-8db7-ce14528e574a/gondor-lotr-action-figure.gif",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#474C21",
+          "pct": 34.5,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#0D0F13",
+          "pct": 19.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#8493A7",
+          "pct": 12.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#C6C5BB",
+          "pct": 11.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#989868",
+          "pct": 11.6,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#3D4652",
+          "pct": 10.0,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1906744": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/52f8ccd9-1473-41ea-b322-66afea4ad11b/images/14401365_c225d8ee-ecd5-4000-bc83-7da352be5a17_c8abfaa5-59d9-4b76-b430-3f702e6f3f03/2a7eabbc049de149-1.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#2A2915",
+          "pct": 34.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#BDB6AC",
+          "pct": 25.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#8A806C",
+          "pct": 15.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#6B3B2A",
+          "pct": 10.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#735E26",
+          "pct": 9.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#C5A45B",
+          "pct": 5.6,
+          "name": "Yellow"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1909901": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/5b9ed235-d367-4ede-83f5-da7c2ef75b74/images/14434157_e96e8d93-bad3-41a3-9b6c-17dc607cb9ff_cb5a4526-28ce-4a70-80c2-b7c896e72d72/cover.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#4F9867",
+          "pct": 45.2,
+          "name": "Green"
+        },
+        {
+          "hex": "#505356",
+          "pct": 27.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#7D7F81",
+          "pct": 15.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#ADB0B1",
+          "pct": 11.5,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1909909": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/f26cfcfc-facc-4129-92c7-aa673e4e95cf/images/14434250_5796d556-1810-4816-9eec-0ef25b1cc6d9_76e1c5b5-9629-4bea-96d5-1cd3856df69f/cover.jpg",
+      "isMulticolor": false,
+      "colors": [],
+      "skipReason": "single_color",
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1909912": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/7b5e832a-4617-47a4-a1dc-d0d249048f9f/images/14434269_f398e196-a352-4a98-87a8-f72a962babdf_6cdec419-b5fe-4b4d-97b6-dc9ed762c270/cover.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#3F8F5A",
+          "pct": 74.1,
+          "name": "Green"
+        },
+        {
+          "hex": "#DDE4E1",
+          "pct": 17.4,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#4E5354",
+          "pct": 8.5,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1909913": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/d02dfea2-4527-4895-80a2-566a7336d399/images/14434286_d78197aa-58a3-45bf-af67-06d2765ff434_c63ce7b6-ce2b-4dce-beac-f82ea9da2f78/cover.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#42865A",
+          "pct": 65.4,
+          "name": "Green"
+        },
+        {
+          "hex": "#B0B3B2",
+          "pct": 21.8,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#515356",
+          "pct": 12.8,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1910474": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/69a4a493-2b0d-4174-96fb-699f731fed6c/images/14439379_959642e8-75da-4e51-aede-d90a8064d281_44f0287c-621c-4a3f-98ed-6058277c097c/20261112_011047.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#8E8882",
+          "pct": 55.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#1D1B1B",
+          "pct": 24.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#C8A979",
+          "pct": 14.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#585552",
+          "pct": 5.5,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1910638": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/01ee4e29-86be-4c04-b614-f8393aecdd10/images/14449383_e9d71545-a8c2-41af-a32c-a5da934995db_7d67a44e-53f1-412d-a173-ad8d840b5882/flexi-gingerbread-man-01-first-image.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#9C6040",
+          "pct": 54.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#B23B3C",
+          "pct": 23.1,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#CA9F9E",
+          "pct": 9.1,
+          "name": "Beige"
+        },
+        {
+          "hex": "#8F9B9F",
+          "pct": 7.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#EDDFD8",
+          "pct": 6.2,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1912667": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/0ba25e19-0fdb-4917-bf95-2fd2ad74ff99/images/14455489_106cc75a-5466-4e88-9929-c686dcb3c002_a660f2fc-720f-403b-bb7b-cf043145f5b7/img_1181.gif",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#625931",
+          "pct": 38.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#958D82",
+          "pct": 30.7,
+          "name": "Grey"
+        },
+        {
+          "hex": "#22201F",
+          "pct": 25.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#B5AA59",
+          "pct": 5.3,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1915": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/1915/images/11704_40efb43a-661a-4561-a66f-279ddd56164e/img_20190428_113424.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#A14851",
+          "pct": 30.4,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#574643",
+          "pct": 18.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#18191C",
+          "pct": 17.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#91A2AD",
+          "pct": 13.8,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#2B5480",
+          "pct": 11.3,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#70747C",
+          "pct": 9.0,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1919498": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/97364b80-3fb2-4bcf-bc41-d8cb3b4139e8/images/14530766_a138d9c5-3105-42d2-85ec-e918e8773430_1404ed9e-6625-4c2a-87df-f5f9ae8dbc4a/07-flexi-pup-animated.gif",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D48B45",
+          "pct": 80.2,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#E5D33D",
+          "pct": 19.8,
+          "name": "Bright Yellow"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:1925835": {
       "thumbnailUrl": "https://media.printables.com/media/prints/a298d026-2a45-4cff-9fa6-1fba84d25813/images/14585443_557ae5d7-f386-4345-95ba-6890eb065dad_39b57f13-2bde-49e6-b413-7e2111f40938/zipper.gif",
@@ -4681,12 +6993,172 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:1933018": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/0b62feeb-0c65-407a-be37-761194582406/images/14647030_ca0d9954-aa81-417e-a2d3-8a76bb03f0ec_24c7b7ae-e5db-4aaa-8355-a6fcfb8a50b4/img_5545.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D7D0C1",
+          "pct": 65.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#A8CE99",
+          "pct": 11.7,
+          "name": "Mint"
+        },
+        {
+          "hex": "#8F8D86",
+          "pct": 10.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#5D5B57",
+          "pct": 8.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#67728E",
+          "pct": 3.8,
+          "name": "Purple"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1939498": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/3db61312-1908-40ab-825c-44bd87d75eb5/images/14705628_9a55b2a4-c9e1-49b9-8b36-ccf32bfd62a2_c897462e-f528-4bb9-84a2-6b8a7f3a6505/flexi_tree_cover.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#669C77",
+          "pct": 49.7,
+          "name": "Green"
+        },
+        {
+          "hex": "#3B514C",
+          "pct": 20.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#B89550",
+          "pct": 16.3,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#8E94AC",
+          "pct": 7.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#C36571",
+          "pct": 6.4,
+          "name": "Magenta"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1940203": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/4d96fd18-689c-4a0e-998f-35ca6226118e/images/14711414_4552b838-cfb4-4fd0-9231-db248b3497b0_480b27f7-f72f-4877-a5a1-9d6b65a1cd44/01_mech01-crusher-model.gif",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#625929",
+          "pct": 35.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#15171A",
+          "pct": 31.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#8C857D",
+          "pct": 14.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#44454A",
+          "pct": 10.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#A3975A",
+          "pct": 8.8,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:1951835": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/849d07af-60ea-44fd-8ada-1a4958926b6c/images/14816337_fe9d1cc9-b936-450d-9f45-09a9e73476a6_81234812-c650-4124-8057-02cb4165bd4a/image_f76d79d1-1.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#A99370",
+          "pct": 35.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#5C4834",
+          "pct": 21.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#2F3433",
+          "pct": 15.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#636F7B",
+          "pct": 12.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#699E9E",
+          "pct": 8.8,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#A86237",
+          "pct": 6.8,
+          "name": "Caramel"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:19997": {
       "thumbnailUrl": "https://media.printables.com/media/prints/19997/images/195544_ec834dd9-94b3-432f-975d-91c59b0df45a/bildschirmfoto-2020-02-01-um-001908.png",
       "isMulticolor": false,
       "colors": [],
       "skipReason": "single_color",
       "extractedAt": "2026-12-11T08:04:59Z"
+    },
+    "printables:20027": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/20027/images/195790_119df09d-eba5-44d3-b2a2-0db1d9541359/ezy-watermark_31-01-2020_08-59-03pm.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#24262F",
+          "pct": 72.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#656569",
+          "pct": 16.6,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#EA585D",
+          "pct": 10.9,
+          "name": "Magenta"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:204388": {
       "thumbnailUrl": "https://media.printables.com/media/prints/204388/images/1886602_65b50415-f71b-4420-88d8-20ee4afd71ad/color-change-buddy4.jpg",
@@ -5186,6 +7658,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:317939": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/317939/images/2749572_d3f8bff3-ffa5-4218-b142-65e67e9c9578/ea580e84034b2f0df64fcaebde45d63e_display_large_317939.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#852016",
+          "pct": 45.5,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#2A221D",
+          "pct": 25.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#C15E64",
+          "pct": 12.6,
+          "name": "Magenta"
+        },
+        {
+          "hex": "#73655B",
+          "pct": 9.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#DAB0B5",
+          "pct": 7.2,
+          "name": "Pink"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:32419": {
       "thumbnailUrl": "https://media.printables.com/media/prints/32419/images/318158_2be482cb-b914-44bc-88ee-d7fe684f9ae5/togepi.png",
       "isMulticolor": true,
@@ -5272,6 +7777,197 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:328662": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/328662/images/2831411_b07f2889-be73-4175-9aa2-7cbeba9b1110/2022-11-30-152608.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#E6E6E3",
+          "pct": 62.9,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#DB4332",
+          "pct": 16.8,
+          "name": "Red"
+        },
+        {
+          "hex": "#191A1D",
+          "pct": 9.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#B2AAA7",
+          "pct": 6.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#656767",
+          "pct": 4.5,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:328724": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/328724/images/2832226_51879644-879e-4b10-a461-416744590c68/2022-11-30-204432.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#E2E1DC",
+          "pct": 83.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#333338",
+          "pct": 7.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#939493",
+          "pct": 5.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#6A6B6C",
+          "pct": 3.9,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:330095": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/330095/images/2847564_f5d6cd11-2cff-4581-acf9-548488410216/2022-12-03-235938.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#202327",
+          "pct": 85.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#D3D2C9",
+          "pct": 9.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#8B8A85",
+          "pct": 4.7,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:330109": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/330109/images/2841568_33db1a95-982f-4510-892e-83e8fe9a9c30/2022-12-02-174656.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D7D6D4",
+          "pct": 76.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#17171C",
+          "pct": 12.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#B63930",
+          "pct": 6.2,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#716F71",
+          "pct": 5.1,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:330779": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/330779/images/2846428_d5bef694-5745-48b8-95be-60e2499210b9/2022-12-03-123345.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#C7C8C6",
+          "pct": 77.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#1A1A1C",
+          "pct": 12.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#909191",
+          "pct": 5.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#616263",
+          "pct": 4.5,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:331821": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/331821/images/2868292_9992bf1c-ef37-4d00-b7bd-b91f63a83361/2022-12-07-100517.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DBDCDA",
+          "pct": 63.9,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#0F0F12",
+          "pct": 26.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#9D9D9D",
+          "pct": 5.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#626364",
+          "pct": 4.1,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:332816": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/332816/images/2860559_a2f178fa-8114-42a6-adb1-f4ad7b18b91b/2022-12-05-155209.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#EBEBEB",
+          "pct": 70.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#212124",
+          "pct": 15.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#908D8E",
+          "pct": 14.1,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:336399": {
       "thumbnailUrl": "https://media.printables.com/media/prints/336399/images/2879812_fb2ff164-e966-46a9-852e-3a344e7996c3/20221209_165548.jpg",
       "isMulticolor": true,
@@ -5300,6 +7996,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:348235": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/348235/images/2962188_28b8a4e0-bf69-4645-a5b8-5e111eea0079/img_20221224_124005.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DA4E3A",
+          "pct": 65.4,
+          "name": "Red"
+        },
+        {
+          "hex": "#632727",
+          "pct": 23.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#EFE1E2",
+          "pct": 10.8,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:351166": {
       "thumbnailUrl": "https://media.printables.com/media/prints/351166/images/2982071_8d4315f5-4f64-4459-a989-bb5198ae77c0/preview.png",
       "isMulticolor": true,
@@ -5317,6 +8036,67 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:355300": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/355300/images/3013921_47f414f0-2cfe-4564-b5ce-6c379e7e2afb/bigeinsycover_cover.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#E9A74E",
+          "pct": 37.2,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#BF5715",
+          "pct": 32.3,
+          "name": "Red"
+        },
+        {
+          "hex": "#695A4D",
+          "pct": 15.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#47281D",
+          "pct": 15.2,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:355333": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/355333/images/3014629_755cd87b-1802-46de-96d5-e9140d7246a4/bigeinsycase_cover.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CB4D0E",
+          "pct": 41.3,
+          "name": "Red"
+        },
+        {
+          "hex": "#6F2A0F",
+          "pct": 31.3,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#26100D",
+          "pct": 15.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#6C5243",
+          "pct": 5.9,
+          "name": "Brown"
+        },
+        {
+          "hex": "#DAAE8C",
+          "pct": 5.6,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:355666": {
       "thumbnailUrl": "https://media.printables.com/media/prints/355666/images/3016824_c299d6a1-f3be-4aba-b05a-ca60f1ae5851/img_20230101_165948_2_cover.png",
@@ -5679,6 +8459,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:406909": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/406909/images/3383820_f6e0cf69-8a43-462c-81ea-a53ece1c6ffa/toilet-sign.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#47423E",
+          "pct": 76.7,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#BCB4AD",
+          "pct": 19.1,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#7A736D",
+          "pct": 4.2,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:407016": {
       "thumbnailUrl": "https://media.printables.com/media/prints/407016/images/3386334_8f6d28ad-c5c8-4ef4-8472-35c89f663d91/20230223_175801.jpg",
       "isMulticolor": true,
@@ -5706,6 +8509,62 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:414578": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/414578/images/3440258_c3ed03be-faba-4727-adae-a955d7144f77/20230302_151733.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D0BB76",
+          "pct": 51.1,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#BFB7B3",
+          "pct": 21.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#514137",
+          "pct": 11.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#867A6B",
+          "pct": 10.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#9C4A21",
+          "pct": 6.6,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:415221": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/415221/images/3445804_3741f6bc-cf9e-42ce-8bac-e4f857700e88/20230304_175132.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CDCECA",
+          "pct": 77.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#5F5148",
+          "pct": 18.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#221D1B",
+          "pct": 3.7,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:422366": {
       "thumbnailUrl": "https://media.printables.com/media/prints/422366/images/3498560_1e104385-eafc-45e6-ad83-b2f0d5b47b3f/img_6557.jpg",
@@ -5767,6 +8626,90 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:436495": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/436495/images/3610809_90da7e10-3b59-48be-958d-127ed2505f79/immagine-whatsapp-2023-03-06-ore-211317.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#522B3C",
+          "pct": 57.4,
+          "name": "Plum"
+        },
+        {
+          "hex": "#A686A7",
+          "pct": 42.6,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:439749": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/439749/images/3635453_3bce24c5-93a2-4dcd-8814-ecf29d371060/do_not_dist.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D1CFCF",
+          "pct": 48.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#D8130D",
+          "pct": 31.5,
+          "name": "Red"
+        },
+        {
+          "hex": "#101010",
+          "pct": 8.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#9F9595",
+          "pct": 7.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#484848",
+          "pct": 3.8,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:440159": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/440159/images/3638398_8e68a41e-f395-40d3-aae5-203cd304e173/20230402_001437.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#4C5C96",
+          "pct": 31.2,
+          "name": "Purple"
+        },
+        {
+          "hex": "#752815",
+          "pct": 22.7,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#C7D4EA",
+          "pct": 22.5,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#23242F",
+          "pct": 14.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#816654",
+          "pct": 9.3,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:442240": {
       "thumbnailUrl": "https://media.printables.com/media/prints/442240/images/3653002_34ea584e-5f44-47e2-8a14-755ad7a280c7/affiche.png",
@@ -5934,6 +8877,29 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:459151": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/459151/images/3770411_fd0ed0e8-b507-4bac-bdc2-a8e75f2c3886/ltt-case-logo.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D3D2D2",
+          "pct": 82.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#D44A42",
+          "pct": 9.2,
+          "name": "Red"
+        },
+        {
+          "hex": "#8C8D8E",
+          "pct": 8.3,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:465769": {
       "thumbnailUrl": "https://media.printables.com/media/prints/465769/images/3818455_e06febf0-2bc8-446a-8400-8ae9f5d36f1c/20230429_101822841_ios-2.jpg",
@@ -6145,6 +9111,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:491303": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/491303/images/4006414_b517f2c6-64ad-4d96-b811-90ae350574a0/img_20230527_104907.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#2C271C",
+          "pct": 71.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#F0F0E2",
+          "pct": 16.8,
+          "name": "Cream"
+        },
+        {
+          "hex": "#B3B2A4",
+          "pct": 6.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#6F6C60",
+          "pct": 5.5,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:492624": {
       "thumbnailUrl": "https://media.printables.com/media/prints/492624/images/4015838_c512b348-0d1c-4b16-af8b-479da35ea21d/img_4916.jpeg",
@@ -6550,6 +9544,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:513637": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/513637/images/4161534_b51dafd9-e211-46cc-9b60-b339a6dcce9c/whatsapp-image-2023-03-07-at-065248.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D6AA38",
+          "pct": 29.2,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#505946",
+          "pct": 28.9,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#CF2C24",
+          "pct": 14.8,
+          "name": "Red"
+        },
+        {
+          "hex": "#D77017",
+          "pct": 13.3,
+          "name": "Orange"
+        },
+        {
+          "hex": "#1F1C1C",
+          "pct": 7.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#BF6E74",
+          "pct": 6.0,
+          "name": "Magenta"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:514375": {
       "thumbnailUrl": "https://media.printables.com/media/prints/514375/images/4167085_36a2eeac-0388-4ec6-b27d-c8c7451779ce/thumbnail_img_9480.jpg",
       "isMulticolor": true,
@@ -6677,6 +9709,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:519424": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/519424/images/4207473_952ab0de-53d5-44da-a6c5-f5b18c866920/img_9107.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#9E692B",
+          "pct": 40.0,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#131722",
+          "pct": 22.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#6D6E67",
+          "pct": 13.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#E0B646",
+          "pct": 9.9,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#9B9A8B",
+          "pct": 9.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#CFCEB6",
+          "pct": 4.7,
+          "name": "Cream"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:520308": {
       "thumbnailUrl": "https://media.printables.com/media/prints/520308/images/4505502_ffaf1930-512c-47cc-98f0-db88c5ebfb09/img_3536.jpeg",
       "isMulticolor": true,
@@ -6709,6 +9779,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:521593": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/521593/images/4219630_02454759-9be7-4515-8562-562918dd86e3/coplanar_lid.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#ADBEC3",
+          "pct": 71.6,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#33A87D",
+          "pct": 14.0,
+          "name": "Green"
+        },
+        {
+          "hex": "#2C1A14",
+          "pct": 10.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#6F6A67",
+          "pct": 3.8,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:522308": {
       "thumbnailUrl": "https://media.printables.com/media/prints/522308/images/4243665_0c11b77f-e23d-4d2d-a859-8e6b138fd826/doc2.jpg",
@@ -6832,6 +9930,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:531578": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/531578/images/4293496_93f1dbb6-6bac-4e3e-9f44-d267a7509dbb/flexizebralouis2.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#8F97AD",
+          "pct": 42.3,
+          "name": "Grey"
+        },
+        {
+          "hex": "#20222A",
+          "pct": 28.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#50535F",
+          "pct": 14.6,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#9A9083",
+          "pct": 14.4,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:531668": {
       "thumbnailUrl": "https://media.printables.com/media/prints/531668/images/4293094_505ed5df-8871-45af-8498-1ea478d85c9e/pxl_20230720_123127151.jpg",
       "isMulticolor": true,
@@ -6860,6 +9986,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:533523": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/533523/images/8776739_2f296fb3-bafd-4ea6-8502-83e954759c37_e34a2cd9-b141-423e-93ba-9eac95f29351/17378952597341.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#EA922D",
+          "pct": 49.0,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#9A4C2D",
+          "pct": 37.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#4B3E33",
+          "pct": 13.5,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:539433": {
       "thumbnailUrl": "https://media.printables.com/media/prints/7f619259-e1db-4ade-82c6-cd7cd4aec449/images/12858195_98625bed-01ee-44d2-bfbb-42154dc43cc0_99dce9c1-e762-423f-a3d4-b56eb5fa8475/wave-coasters-4-3-01.jpg",
       "isMulticolor": true,
@@ -6882,6 +10031,77 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:540745": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/540745/images/4354395_25a3e2a5-6a53-47bd-bd0c-b2f4d19ce80a/20230731_150013.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#837364",
+          "pct": 33.5,
+          "name": "Brown"
+        },
+        {
+          "hex": "#423B35",
+          "pct": 26.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#87A9BB",
+          "pct": 19.9,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#4B606D",
+          "pct": 13.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#8E503A",
+          "pct": 7.3,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:549222": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/549222/images/4413549_5369bcc8-94b8-4174-ba53-274ee5cf4bb0/20230810_164151.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#3A3030",
+          "pct": 29.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#ED9361",
+          "pct": 23.4,
+          "name": "Orange"
+        },
+        {
+          "hex": "#D3CDC6",
+          "pct": 17.5,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#7D6D6F",
+          "pct": 16.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#F7D670",
+          "pct": 7.0,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#BB4023",
+          "pct": 6.2,
+          "name": "Red"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:552566": {
       "thumbnailUrl": "https://media.printables.com/media/prints/552566/images/4450244_2ac56c84-7a19-493a-9c7b-98cd9bd93f33/td-test.png",
@@ -6977,6 +10197,72 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:560125": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/560125/images/4490464_cdb2a2cc-9b6a-43f3-b44d-fef7f43e7a48/svengoolie.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#171717",
+          "pct": 42.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#838383",
+          "pct": 27.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 19.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#515151",
+          "pct": 10.2,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:563897": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/563897/images/4517419_9a39e8bb-3c47-46ac-86df-0518e29d9219/untitled.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#999998",
+          "pct": 23.1,
+          "name": "Grey"
+        },
+        {
+          "hex": "#263F2A",
+          "pct": 22.1,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#8D3812",
+          "pct": 19.1,
+          "name": "Brown"
+        },
+        {
+          "hex": "#475190",
+          "pct": 13.4,
+          "name": "Purple"
+        },
+        {
+          "hex": "#9A9633",
+          "pct": 12.3,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#70279C",
+          "pct": 10.0,
+          "name": "Plum"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:564251": {
       "thumbnailUrl": "https://media.printables.com/media/prints/564251/images/4539258_cfed226f-dcd1-4a7c-95ba-e56c53dc4563/pxl_20230828_164531750.jpg",
       "isMulticolor": true,
@@ -7061,6 +10347,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T08:04:59Z"
     },
+    "printables:572959": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/572959/images/4581985_14e4a35d-f00a-4471-8c3d-de3475bb3bf5/galactic-empire.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#171617",
+          "pct": 56.9,
+          "name": "Black"
+        },
+        {
+          "hex": "#AEACA8",
+          "pct": 32.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#656362",
+          "pct": 10.6,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:572977": {
       "thumbnailUrl": "https://media.printables.com/media/prints/572977/images/4582030_85488558-346e-4937-a94b-69bcb2109d74/mudhorn.jpg",
       "isMulticolor": true,
@@ -7130,6 +10439,29 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:572986": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/572986/images/4582065_cffb98e6-8846-4a36-97ea-300150437749/republic.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#292729",
+          "pct": 57.0,
+          "name": "Black"
+        },
+        {
+          "hex": "#A19FA0",
+          "pct": 36.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#5A5758",
+          "pct": 6.5,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:574497": {
       "thumbnailUrl": "https://media.printables.com/media/prints/574497/images/4604477_e5901171-2fa3-4269-8843-0812dd453679/img_1071.jpg",
       "isMulticolor": true,
@@ -7185,6 +10517,115 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:587371": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/587371/images/4685883_1ea10e72-0fc0-439e-ba82-b3c37cf992e9_d52aecd5-98c3-4292-9ee5-db7df8193c26/20230916_185740.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#E68546",
+          "pct": 26.9,
+          "name": "Orange"
+        },
+        {
+          "hex": "#768190",
+          "pct": 21.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#BDBCB9",
+          "pct": 18.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#323034",
+          "pct": 13.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#CCBD68",
+          "pct": 9.9,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#8A5B3C",
+          "pct": 9.1,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:588441": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/588441/images/4692912_c02980ae-5a92-4339-b3c8-c86717abff2a_15b0017c-877e-418b-86f7-819b42cbc4dd/mario-in-a-hoodie.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#BE2426",
+          "pct": 40.5,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#EFD3C8",
+          "pct": 19.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#A0867C",
+          "pct": 18.5,
+          "name": "Beige"
+        },
+        {
+          "hex": "#161212",
+          "pct": 13.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#4A1D1B",
+          "pct": 8.4,
+          "name": "Burgundy"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:588469": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/588469/images/4693103_881dd14c-7389-4e42-a5d5-c8f9067d1d79_abc497c7-ab70-4a02-a34c-bcd31672073e/mario-leaning-on-block.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#874E33",
+          "pct": 37.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#1461A4",
+          "pct": 15.8,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#8E8B8A",
+          "pct": 14.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#442B27",
+          "pct": 14.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#D0112D",
+          "pct": 10.1,
+          "name": "Red"
+        },
+        {
+          "hex": "#D5D6D8",
+          "pct": 7.9,
+          "name": "Cool White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:590399": {
       "thumbnailUrl": "https://media.printables.com/media/prints/590399/images/4743490_9afc84c2-b6b5-43ee-945c-9c221712dcbf_3a9df0f5-9d1c-43a3-a3bd-4886cf2500be/scb_001_02_m_board_smaller_text.png",
@@ -7496,6 +10937,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:608043": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/608043/images/4832786_79d4a8d9-44de-46e8-ab32-6bcec417402e_30d9bbd8-4bfb-4763-afcf-1b239e2fc7e1/customizable_nametag_openscad_preview.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B2B7BA",
+          "pct": 36.2,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#9D870F",
+          "pct": 26.1,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#495994",
+          "pct": 23.2,
+          "name": "Purple"
+        },
+        {
+          "hex": "#676345",
+          "pct": 9.7,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#9D0306",
+          "pct": 4.7,
+          "name": "Burgundy"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:609046": {
       "thumbnailUrl": "https://media.printables.com/media/prints/609046/images/4839260_98883317-c57a-4e2d-ad09-be9d092c6f39_23504515-c60d-4cdb-8f03-92c86203aa93/img_0903.jpeg",
       "isMulticolor": true,
@@ -7552,6 +11026,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:609303": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/609303/images/4841015_5bb36bbf-f2d3-4204-98a7-2f84c1cebfe2_e45ce77d-1042-4220-99e8-11ba9b319a90/screenshot-2023-10-09-194022.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#868609",
+          "pct": 39.7,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#090906",
+          "pct": 32.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#373712",
+          "pct": 14.2,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#727277",
+          "pct": 7.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#32764D",
+          "pct": 6.4,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:610348": {
       "thumbnailUrl": "https://media.printables.com/media/prints/610348/images/4848037_4680fc98-cd82-43aa-8682-7eafc15285be_fb56f1d9-f679-4239-b547-225478da9e38/trello8100581441330534955.jpg",
       "isMulticolor": true,
@@ -7585,6 +11092,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:610372": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/610372/images/4848162_693136af-268d-4e73-b96b-535286181754_58c3db9f-13a9-4472-ad2f-de72e0e7eed8/img_0917.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#E3A774",
+          "pct": 40.1,
+          "name": "Beige"
+        },
+        {
+          "hex": "#8C604A",
+          "pct": 29.2,
+          "name": "Brown"
+        },
+        {
+          "hex": "#423530",
+          "pct": 17.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#525C7A",
+          "pct": 9.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#D7CDC1",
+          "pct": 4.0,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:610405": {
       "thumbnailUrl": "https://media.printables.com/media/prints/610405/images/4848447_6fbcef93-51ed-4ced-87a3-a7912b177684_0500814e-a3dd-4c14-9362-2148a23be332/prusa-four-color.png",
       "isMulticolor": true,
@@ -7612,6 +11152,39 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:61229": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/61229/images/641976_eae2c64f-93db-495d-9548-456af31e0d76/large_display_maxresdefault_61229.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#546051",
+          "pct": 37.7,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#813E33",
+          "pct": 26.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#799090",
+          "pct": 14.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#BECECA",
+          "pct": 11.8,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#1C1C1B",
+          "pct": 9.5,
+          "name": "Black"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:612332": {
       "thumbnailUrl": "https://media.printables.com/media/prints/612332/images/4861192_f7e57a89-20ca-4ca0-9728-fdb523bd04c9_5a6fc753-2ed4-4a0e-8f3f-686b5801eab0/yoda.jpg",
@@ -7755,6 +11328,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
     },
+    "printables:613774": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/613774/images/4872269_9246f8d8-f360-48d7-82b0-d0fac5fd99e2_5210f445-64d6-4ad4-9009-be96284f6ca5/img_5006.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#7F7F7B",
+          "pct": 24.9,
+          "name": "Grey"
+        },
+        {
+          "hex": "#383838",
+          "pct": 21.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#CCB88A",
+          "pct": 19.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#A01C1A",
+          "pct": 16.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#D1CFCA",
+          "pct": 11.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#2B1C4E",
+          "pct": 6.5,
+          "name": "Plum"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:614164": {
       "thumbnailUrl": "https://media.printables.com/media/prints/614164/images/4875176_b46eaf51-c4d6-4bc4-b601-14f51f08707e_aea78d17-5167-4ee0-95fe-813b46a2e7af/img_0944.jpeg",
       "isMulticolor": true,
@@ -7792,6 +11403,143 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T08:04:59Z"
+    },
+    "printables:615079": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/615079/images/4882168_80cde8b2-c1bf-485c-b393-565d564e697c_9b3bb528-875c-42f1-b773-c9b11b6c85a2/img_0945.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#3E5E8B",
+          "pct": 38.9,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#F0D468",
+          "pct": 26.5,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#4F3F2D",
+          "pct": 11.9,
+          "name": "Brown"
+        },
+        {
+          "hex": "#2E2D31",
+          "pct": 9.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#8F7C5B",
+          "pct": 8.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#E6D9CB",
+          "pct": 4.7,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:615170": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/615170/images/4882701_c0c8bfa1-8ee4-438f-b6c4-2b9200c265d4_338908d7-f04d-4caf-8b06-85e40866f6cf/img_0947.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#EDD573",
+          "pct": 46.3,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#3A2E22",
+          "pct": 20.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#81674D",
+          "pct": 16.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#EC8448",
+          "pct": 12.5,
+          "name": "Orange"
+        },
+        {
+          "hex": "#D6CDC1",
+          "pct": 4.0,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:615602": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/615602/images/4885769_d5a569c6-1cce-44e3-aa39-66396839f0af_780157e6-8291-4eb8-ade8-5e74a9868190/img_5014.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#303132",
+          "pct": 26.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#7E807E",
+          "pct": 23.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#E0DFDA",
+          "pct": 23.3,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#B01215",
+          "pct": 17.6,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#BCA581",
+          "pct": 9.3,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:616069": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/616069/images/4889285_2b25262f-e590-44a6-aa61-f1a2b34d7274_422513d3-c69c-416a-86c1-8ad1b251f232/img_0955.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#504A3F",
+          "pct": 41.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#B08F72",
+          "pct": 23.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#ABC8CF",
+          "pct": 18.2,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#078947",
+          "pct": 10.1,
+          "name": "Green"
+        },
+        {
+          "hex": "#D8CA32",
+          "pct": 6.1,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:616995": {
       "thumbnailUrl": "https://media.printables.com/media/prints/616995/images/4896413_d8bc72af-c83a-4b14-864a-c7bb8918a6ff_f598f36a-aa28-4489-98d4-a2bdddcc1d7c/img_0959.jpeg",
@@ -7864,6 +11612,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:620970": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/620970/images/4927020_f66585ac-ea42-43f0-9dc2-460b86d003be_da411d0f-72e9-4804-9214-b7d82852fd3a/jian_single-multi-copy.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#203A8C",
+          "pct": 51.4,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#0A7BEB",
+          "pct": 23.5,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#655E52",
+          "pct": 14.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#96C5E3",
+          "pct": 10.2,
+          "name": "Blue Gray"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:622114": {
       "thumbnailUrl": "https://media.printables.com/media/prints/622114/images/4934918_6403aa5e-605e-4d11-9859-479d76c03277_d1759618-73eb-4cc1-aa84-9e806bfd5f75/img_1004.jpeg",
       "isMulticolor": true,
@@ -7891,6 +11667,133 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:622286": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/622286/images/4935743_2256a08b-1dfa-4c70-8a39-14a6542069d0_b58d2a04-1a00-458e-b46a-9683c210fb8e/img_1007.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#F6ECDE",
+          "pct": 37.6,
+          "name": "Cream"
+        },
+        {
+          "hex": "#41362F",
+          "pct": 35.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#766961",
+          "pct": 21.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#B4A9A0",
+          "pct": 5.8,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:623152": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/623152/images/4941688_b488cb08-3e68-4fee-a4a5-03e8700077a1_555e88f8-8085-498e-9dc8-5edc0e0a6a7f/img_1013.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#ECE2DB",
+          "pct": 40.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#A52A1F",
+          "pct": 23.0,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#392E25",
+          "pct": 15.7,
+          "name": "Black"
+        },
+        {
+          "hex": "#776F64",
+          "pct": 11.8,
+          "name": "Brown"
+        },
+        {
+          "hex": "#60B470",
+          "pct": 9.3,
+          "name": "Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:623434": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/623434/images/4943874_31033669-c952-46af-af47-c3da09216815_5ba387aa-ae3c-4eca-9d04-7f2eb29b88c6/img_1015.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#E2443F",
+          "pct": 53.2,
+          "name": "Red"
+        },
+        {
+          "hex": "#40362D",
+          "pct": 35.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#76372E",
+          "pct": 7.2,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#756052",
+          "pct": 3.9,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:623782": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/623782/images/4946809_9e07e430-75b3-4110-9869-c42c2ead71f8_39192ffc-3938-4f56-87d1-46b950526eab/img_1018.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#565E53",
+          "pct": 21.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#F3E5D6",
+          "pct": 21.8,
+          "name": "Cream"
+        },
+        {
+          "hex": "#393534",
+          "pct": 16.9,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#429674",
+          "pct": 15.9,
+          "name": "Green"
+        },
+        {
+          "hex": "#A39991",
+          "pct": 14.0,
+          "name": "Beige"
+        },
+        {
+          "hex": "#6A648B",
+          "pct": 9.5,
+          "name": "Purple"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:62447": {
       "thumbnailUrl": "https://media.printables.com/media/prints/62447/images/653133_55f7c662-b066-4d83-910a-0d0277b5c0c1/large_display_ep082cover_62447.jpg",
@@ -7929,6 +11832,39 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T08:04:59Z"
+    },
+    "printables:628300": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/628300/images/4981069_84a13096-b02f-498e-b0b6-1970488f385b_cde0a9b7-eedc-410a-9799-d32414124541/9ca6361e-5ddd-4dfd-ba2b-54d90d267d6b.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#EEB82E",
+          "pct": 33.5,
+          "name": "Yellow"
+        },
+        {
+          "hex": "#BF823C",
+          "pct": 27.7,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#574B4C",
+          "pct": 23.4,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#D0ADAE",
+          "pct": 10.8,
+          "name": "Pink"
+        },
+        {
+          "hex": "#3A2EA5",
+          "pct": 4.7,
+          "name": "Navy Blue"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:633451": {
       "thumbnailUrl": "https://media.printables.com/media/prints/633451/images/5014820_e68f340a-e6cd-46b3-90e2-4eba52bbda16_efc09e40-5a6d-480a-934f-dd780e76e61c/pic-1.jpg",
@@ -8077,6 +12013,77 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:640174": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/640174/images/5057620_a80faf2b-87eb-424e-b2f4-33910e34c422_fd4197cc-6a0e-45df-bc74-2a94830de706/ezgifcom-gif-to-mp4.gif",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#563A28",
+          "pct": 36.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#816C5E",
+          "pct": 26.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#DDF3F3",
+          "pct": 20.9,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#92A5A2",
+          "pct": 9.1,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#3C5553",
+          "pct": 7.0,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:640536": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/640536/images/5059761_47c31107-85dc-4460-8d08-38f8299c944f_31e9e89e-4267-4347-a141-c265b6180497/img_1075.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#119561",
+          "pct": 31.6,
+          "name": "Green"
+        },
+        {
+          "hex": "#33291F",
+          "pct": 24.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#535D49",
+          "pct": 14.5,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#A93124",
+          "pct": 14.3,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#E8DAC9",
+          "pct": 8.7,
+          "name": "Cream"
+        },
+        {
+          "hex": "#E17836",
+          "pct": 6.0,
+          "name": "Orange"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:641489": {
       "thumbnailUrl": "https://media.printables.com/media/prints/641489/images/5066923_dba22d91-25df-4c57-ae5e-52fd6ce648bc_aff9f5a4-b2e0-40d3-81a3-f3f15f8edee4/pxl_20231024_124413377.jpg",
       "isMulticolor": true,
@@ -8115,6 +12122,13 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:64204": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/64204/images/669034_9bcc100b-f617-4b0c-8369-130d46d4d51a/174148056_366106848024526_1962026619103355349_n.jpg",
+      "isMulticolor": false,
+      "colors": [],
+      "skipReason": "dominant_single_color",
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:642042": {
       "thumbnailUrl": "https://media.printables.com/media/prints/642042/images/5070606_18e41b41-3975-4f80-b624-cb59435ec3ff_edcc6382-0496-47ec-bd67-7d5af8745833/ezgifcom-crop.gif",
       "isMulticolor": true,
@@ -8147,6 +12161,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:642048": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/642048/images/5070633_93a9ef12-db49-451b-a231-6fc194dda4a0_cd91675a-8d6a-4bea-ab45-9ec05ec316a8/ezgifcom-crop-1.gif",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CFE9F3",
+          "pct": 64.9,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#CCB0A6",
+          "pct": 9.2,
+          "name": "Beige"
+        },
+        {
+          "hex": "#324249",
+          "pct": 7.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#657074",
+          "pct": 6.3,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#543A2F",
+          "pct": 6.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#90A6AF",
+          "pct": 6.2,
+          "name": "Blue Gray"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:642758": {
       "thumbnailUrl": "https://media.printables.com/media/prints/642758/images/5075882_047f02bd-b73c-4e63-924f-edb141195fe9_5659c6fd-7d0f-4894-964d-ccef7800573d/stoli_dice_3.jpg",
@@ -8185,6 +12237,39 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:643280": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/643280/images/5079062_8d354447-fed9-47ff-99e7-7abf29add708_f824a7e6-91bf-4567-8b34-ef2eb2babca5/img_1089-2.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#261E15",
+          "pct": 54.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#CEA581",
+          "pct": 20.7,
+          "name": "Beige"
+        },
+        {
+          "hex": "#E5E3DE",
+          "pct": 11.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#1B975A",
+          "pct": 7.1,
+          "name": "Green"
+        },
+        {
+          "hex": "#837363",
+          "pct": 5.8,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:643389": {
       "thumbnailUrl": "https://media.printables.com/media/prints/75f7d712-0557-4986-81cb-0af63bda0e2c/images/9390656_107c8d9c-8d80-4617-8924-b77bce0bab0e_ae89939f-6d36-4abe-a30a-1d627f919e90/umbrella-corporation-tool-box-correct-orientation-print-narrenkonig-frikarte3d.jpg",
@@ -8636,6 +12721,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:67680": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/67680/images/741546_6f5347f5-6ab1-4f06-b51c-757d79d3323e/large_display_globe-30_67680.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#163534",
+          "pct": 27.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#17618F",
+          "pct": 20.1,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#8C9095",
+          "pct": 18.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#C0C1BE",
+          "pct": 17.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#5F5958",
+          "pct": 12.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#E2E6A0",
+          "pct": 5.6,
+          "name": "Olive Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:678155": {
       "thumbnailUrl": "https://media.printables.com/media/prints/678155/images/5330492_9aa8a10e-3337-436f-9abb-be2727a4763a_6ff5304b-d354-433d-85ab-a7c1e1821523/milleniumfalcon.gif",
       "isMulticolor": true,
@@ -8696,6 +12819,29 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:681028": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/681028/images/5352151_2d87a464-1fec-4347-9217-0ce42cc575b4_f0cf9cc6-8432-40b3-b5c2-03b3cc7b3637/20231214_011615.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#A73D1D",
+          "pct": 44.8,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#28251F",
+          "pct": 32.2,
+          "name": "Black"
+        },
+        {
+          "hex": "#47271C",
+          "pct": 23.0,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:681189": {
       "thumbnailUrl": "https://media.printables.com/media/prints/681189/images/5353218_7ed03ab9-98ca-4f53-afe0-477d21c199b5_d6e53a4e-39ab-470c-9bbd-bf192a3d371b/gingerbreadindyithelpcom1080.jpg",
@@ -9063,6 +13209,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:709292": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/709292/images/5563893_f8a1f037-5295-448b-aabf-e6a811cbd228_78b6a0b3-2dcf-42f3-935d-cb8d5824a5a3/percy.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DEDD0E",
+          "pct": 63.1,
+          "name": "Bright Yellow"
+        },
+        {
+          "hex": "#D5720D",
+          "pct": 17.7,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#4D4B2A",
+          "pct": 11.7,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#149209",
+          "pct": 7.5,
+          "name": "Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:711498": {
       "thumbnailUrl": "https://media.printables.com/media/prints/711498/images/5577882_9ed3fc7e-b6e3-4e1a-9d80-aa0dcfbe9cab_4410516b-ae42-4f49-b95c-490b7e2831c8/upperbox.png",
       "isMulticolor": true,
@@ -9213,6 +13387,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:724851": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/724851/images/5677202_266c5728-7814-4d99-b0b8-08720d9ce399_1ee276cc-efdd-4ffb-8d5d-205bed7ff3dc/poke-coasters.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#CB9729",
+          "pct": 32.3,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#A79791",
+          "pct": 21.4,
+          "name": "Beige"
+        },
+        {
+          "hex": "#50413C",
+          "pct": 20.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#6475A5",
+          "pct": 14.4,
+          "name": "Purple"
+        },
+        {
+          "hex": "#A24E52",
+          "pct": 6.4,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#36839B",
+          "pct": 5.2,
+          "name": "Azure Blue"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:727292": {
       "thumbnailUrl": "https://media.printables.com/media/prints/727292/images/5694411_d2ea2068-1b64-428a-a420-f70ace93aa9b_f4bed155-31c3-4239-8b2b-fb71ba816522/image3.png",
       "isMulticolor": true,
@@ -9346,6 +13558,29 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:73472": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/73472/images/796516_6380f33c-9de1-4a0e-b6aa-4d71a5a6f7c6/large_display_0919201800a_73472.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#312720",
+          "pct": 61.4,
+          "name": "Black"
+        },
+        {
+          "hex": "#D4DAD8",
+          "pct": 32.8,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#A9774F",
+          "pct": 5.7,
+          "name": "Caramel"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:735811": {
       "thumbnailUrl": "https://media.printables.com/media/prints/735811/images/5751778_1d240ab7-7ef2-4428-8002-a19e41a98ac8_89e372fd-5667-432a-a934-c870b1277d1b/screenshot-2024-01-23-alle-234641.png",
@@ -9726,6 +13961,77 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:7575": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/7575/images/56857_9ffebc32-fc6b-4fd4-984d-423d7d00bad8/annotation_2019-06-27_211440_7575.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#060404",
+          "pct": 53.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#04D105",
+          "pct": 13.6,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#797979",
+          "pct": 13.5,
+          "name": "Grey"
+        },
+        {
+          "hex": "#4C4E4C",
+          "pct": 9.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#B4B4B4",
+          "pct": 5.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#1E831B",
+          "pct": 5.1,
+          "name": "Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:757712": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/757712/images/5910705_38d500d9-b9ea-40ad-97ce-e9cf2a4f4fab_81d098d6-bfe3-41bf-9e63-66d6f73f2d8b/img_8294.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D9D6D4",
+          "pct": 45.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#181617",
+          "pct": 29.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#1F5321",
+          "pct": 10.8,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#847976",
+          "pct": 9.6,
+          "name": "Grey"
+        },
+        {
+          "hex": "#1C2C1C",
+          "pct": 5.0,
+          "name": "Forest Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:757962": {
       "thumbnailUrl": "https://media.printables.com/media/prints/757962/images/5912284_60416fee-4021-49c2-943d-21a8d0156aad_207472ed-b3e0-4082-994a-5870e3d88cbb/axisallies_tray_usa2.png",
       "isMulticolor": true,
@@ -9804,6 +14110,34 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:770769": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/770769/images/5996144_cf31d27f-3b75-4823-a178-ebeab1cebb7e_c14cb9b4-46a9-49db-95a9-86a5fd3b16cf/img-20240218-wa0003.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#131210",
+          "pct": 42.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#908075",
+          "pct": 26.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#66584C",
+          "pct": 21.4,
+          "name": "Brown"
+        },
+        {
+          "hex": "#5B3220",
+          "pct": 9.0,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:771369": {
       "thumbnailUrl": "https://media.printables.com/media/prints/771369/images/5999898_aa275674-5bd2-458c-b07d-2e036bcd59e7_5e784df1-3239-4c91-b1a1-290a59e0dd0f/whatsapp-image-2024-02-18-at-195013_6c641b2a.jpg",
@@ -9893,6 +14227,24 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:777288": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/790963e1-3ad5-437d-b6a4-caaa2071c22a/images/9354988_c9956517-dc83-4df6-b0df-cf6489b7386a_d19dc63f-9745-49f5-94e1-ad76455e59a9/dmviolatorcoaster.jpeg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#323236",
+          "pct": 79.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#C2CDD0",
+          "pct": 20.9,
+          "name": "Cool White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:785275": {
       "thumbnailUrl": "https://media.printables.com/media/prints/785275/images/6092406_c0d45c2c-3bb2-4207-910c-8f5f235cd9d8_5c001039-b119-4101-aa3e-5303b66a4c8c/msg580864461-185975.jpg",
@@ -10056,6 +14408,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:796976": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/796976/images/6530353_9e38cfad-0cfc-4212-bd09-53b46e9daf1b_e0efdb9e-2641-4ba3-9535-00b82dfc5229/img_20240418_233203416.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#C14130",
+          "pct": 38.6,
+          "name": "Red"
+        },
+        {
+          "hex": "#BEA688",
+          "pct": 25.8,
+          "name": "Beige"
+        },
+        {
+          "hex": "#7D6F66",
+          "pct": 21.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#3F302B",
+          "pct": 13.9,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:800555": {
       "thumbnailUrl": "https://media.printables.com/media/prints/800555/images/6217382_13ac4780-a4ce-45ae-a266-8e1d6502d97f_9393e48e-b4cf-4ea1-b962-292aa53b0196/img_2425.jpeg",
       "isMulticolor": true,
@@ -10116,6 +14496,29 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:57:17Z"
+    },
+    "printables:809204": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/809204/images/6258128_ce5fcb3d-fa38-4136-94b2-7539e3bb4679_e075e218-a839-4530-8a5f-3eb376631135/tesla_coaster.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#464242",
+          "pct": 78.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#847F7D",
+          "pct": 16.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#CBC8C7",
+          "pct": 6.0,
+          "name": "Pearl White"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:815683": {
       "thumbnailUrl": "https://media.printables.com/media/prints/815683/images/6302633_033e1c82-9f38-4842-bc71-c3c3197bed96_9d605dc7-8614-4aaf-816a-8bda7f42dfee/20240322_183136.jpg",
@@ -10267,6 +14670,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:837183": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/837183/images/6449743_9462cd2f-b1a5-4c86-935d-e983a23cacd5_e4f2b234-1a3c-4eb3-a7a0-b71758d34d88/pxl_20240408_2002228932.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#7F4629",
+          "pct": 37.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#281D18",
+          "pct": 24.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#3D4C4E",
+          "pct": 22.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#769898",
+          "pct": 10.5,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#DF5352",
+          "pct": 4.8,
+          "name": "Red"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:837923": {
       "thumbnailUrl": "https://media.printables.com/media/prints/837923/images/6454389_e5c6a655-1caa-4a9b-925a-f989f1d055d4_d575b241-c31b-4946-a5a0-f4c1377be69c/20240409_161202.jpg",
       "isMulticolor": true,
@@ -10338,6 +14774,39 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:838987": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/838987/images/6463065_bb66e6a3-1742-41a7-a3b8-0d6a38db9939_f589996d-586f-456f-8051-29e6568806a4/pxl_20240410_1252561982.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B8594D",
+          "pct": 48.1,
+          "name": "Red"
+        },
+        {
+          "hex": "#C6C7CD",
+          "pct": 30.0,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#363332",
+          "pct": 9.0,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#CCA29D",
+          "pct": 7.6,
+          "name": "Beige"
+        },
+        {
+          "hex": "#64788A",
+          "pct": 5.2,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:840857": {
       "thumbnailUrl": "https://media.printables.com/media/prints/840857/images/6475366_d3ef383a-f86c-40e8-a83a-32f2a4ed9bd6_5abafcf6-1c1e-42d9-a915-206d675738ce/img_0137.jpg",
       "isMulticolor": true,
@@ -10370,6 +14839,72 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
+    },
+    "printables:841925": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/841925/images/6482332_5b3d0c5d-48be-4ac7-b4ec-c4631856105a_01b4e7d0-ce20-413f-b759-5a2f5f8f66a8/20240320_110529.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#5E9EA1",
+          "pct": 36.9,
+          "name": "Sky Blue"
+        },
+        {
+          "hex": "#28625F",
+          "pct": 22.5,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#E4D7DD",
+          "pct": 13.9,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#5A8564",
+          "pct": 13.0,
+          "name": "Green"
+        },
+        {
+          "hex": "#A9A658",
+          "pct": 7.0,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#A16046",
+          "pct": 6.7,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:842352": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/842352/images/6485634_acb9e47d-0564-40aa-baf0-f89948415c70_54c313a6-db68-4b1c-b0f6-a7f10e9e84e6/untitled_2023-sep-19_07-56-40am-000_customizedview39422004042.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B18131",
+          "pct": 63.1,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#2A2A29",
+          "pct": 19.1,
+          "name": "Black"
+        },
+        {
+          "hex": "#635130",
+          "pct": 12.7,
+          "name": "Brown"
+        },
+        {
+          "hex": "#6B6A68",
+          "pct": 5.1,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:844509": {
       "thumbnailUrl": "https://media.printables.com/media/prints/844509/images/6500827_3612b901-1a4a-4cea-8f15-24d391e2cc35_88851a99-ee02-4afb-bcd9-0d1db3fb5267/20240415_070545893_ios-1.jpg",
@@ -10493,6 +15028,82 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:864283": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/864283/images/6636273_36c618f3-3f67-487f-b76f-8bbb0d3dd6e2_bff79dd9-5501-4e8d-8b38-14c3bf133b4c/pxl_20240501_1345261313.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#626360",
+          "pct": 36.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#859790",
+          "pct": 22.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#EAE7E2",
+          "pct": 14.3,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#29282A",
+          "pct": 10.8,
+          "name": "Black"
+        },
+        {
+          "hex": "#C29E65",
+          "pct": 9.5,
+          "name": "Caramel"
+        },
+        {
+          "hex": "#7F4F47",
+          "pct": 6.4,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:871284": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/871284/images/6687235_72999467-fc90-4433-8dd2-30cb03aa56e4_e5341279-8498-4b9c-9463-dd65e5d6de96/pxl_20240506_122054081.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#666E77",
+          "pct": 22.8,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#4EA2EB",
+          "pct": 22.0,
+          "name": "Blue Gray"
+        },
+        {
+          "hex": "#8A6F51",
+          "pct": 17.0,
+          "name": "Brown"
+        },
+        {
+          "hex": "#2273D9",
+          "pct": 16.3,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#A5D1B5",
+          "pct": 11.8,
+          "name": "Mint"
+        },
+        {
+          "hex": "#C9521E",
+          "pct": 10.2,
+          "name": "Red"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:875452": {
       "thumbnailUrl": "https://media.printables.com/media/prints/875452/images/6715980_f7cb51be-3191-49e3-bac7-9aac6785dbc0_b532e0ac-7141-42a1-8727-cc2f96cd3743/monte-fuji.jpg",
       "isMulticolor": true,
@@ -10531,6 +15142,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:881471": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/881471/images/6758042_1a933b42-5915-4368-983d-cb384f785d20_133e8913-b443-48a0-a2d9-28d2ba8dda5a/triforce_01.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#312D2A",
+          "pct": 54.6,
+          "name": "Black"
+        },
+        {
+          "hex": "#BBB6B3",
+          "pct": 25.6,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#685A52",
+          "pct": 7.6,
+          "name": "Brown"
+        },
+        {
+          "hex": "#C13633",
+          "pct": 4.5,
+          "name": "Red"
+        },
+        {
+          "hex": "#299C65",
+          "pct": 3.9,
+          "name": "Green"
+        },
+        {
+          "hex": "#2664A2",
+          "pct": 3.8,
+          "name": "Azure Blue"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:883233": {
       "thumbnailUrl": "https://media.printables.com/media/prints/883233/images/6820742_b64eaff6-31de-4e96-8b23-fd14e91f2997_4a499b91-88c8-4477-81db-01b36b228db8/20240524_172330.jpg",
       "isMulticolor": true,
@@ -10564,6 +15213,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
     },
+    "printables:896264": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/896264/images/6857051_830c404a-825c-4ccf-8997-b382d09e8acf_a0ecb728-6674-4286-a051-f89726a9bdd4/realone.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#D40909",
+          "pct": 35.0,
+          "name": "Red"
+        },
+        {
+          "hex": "#B5BCB3",
+          "pct": 25.4,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#CFD862",
+          "pct": 19.0,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#53433F",
+          "pct": 9.3,
+          "name": "Brown"
+        },
+        {
+          "hex": "#54B048",
+          "pct": 7.7,
+          "name": "Green"
+        },
+        {
+          "hex": "#95579C",
+          "pct": 3.7,
+          "name": "Purple"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:897979": {
       "thumbnailUrl": "https://media.printables.com/media/prints/897979/images/6868752_de7fa50b-c4e8-4841-95e1-9b81c85c1d80_ff4eb4af-9662-4654-98e1-cf9bff6a5d50/lego-evolution-wall-art-coloured.jpg",
       "isMulticolor": true,
@@ -10596,6 +15283,57 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T08:04:59Z"
+    },
+    "printables:899307": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/899307/images/6877894_803c2764-8c46-4dfb-ae84-fd445e7b6131_998a71d1-f9d3-44aa-8fc3-5a11abf4d526/preview2.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#171818",
+          "pct": 85.3,
+          "name": "Black"
+        },
+        {
+          "hex": "#747474",
+          "pct": 6.2,
+          "name": "Grey"
+        },
+        {
+          "hex": "#234672",
+          "pct": 4.3,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#474747",
+          "pct": 4.2,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:90224": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/90224/images/948478_169e7297-77ec-4b5e-8d05-9bbc3c84e473/tempimage6oqayp.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#C2B9A9",
+          "pct": 60.7,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#33363A",
+          "pct": 32.2,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#796E5F",
+          "pct": 7.1,
+          "name": "Brown"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:906492": {
       "thumbnailUrl": "https://media.printables.com/media/prints/906492/images/6930103_e3006381-b624-4118-8b8f-f203fa1ebfc0_736a8958-87ed-41b1-8789-048452050602/pxl_20240608_1853458532.jpg",
@@ -10757,6 +15495,44 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:920057": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/920057/images/7022336_2184c2f1-f582-4f1c-804c-05a35a94af9d_f68bdfc5-ba66-4cfa-89c2-d013ddcd3618/1.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#3A3B39",
+          "pct": 23.5,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#BB4231",
+          "pct": 22.9,
+          "name": "Red"
+        },
+        {
+          "hex": "#B7B4A5",
+          "pct": 21.8,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#D3CB04",
+          "pct": 11.7,
+          "name": "Olive Green"
+        },
+        {
+          "hex": "#657059",
+          "pct": 11.2,
+          "name": "Forest Green"
+        },
+        {
+          "hex": "#54CC53",
+          "pct": 8.9,
+          "name": "Green"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:927300": {
       "thumbnailUrl": "https://media.printables.com/media/prints/927300/images/7071884_d3c70b6f-62f5-4775-b3cd-4394e75b1528_4bfccd8a-22ee-4f75-9ed4-5939ea96e0f0/img_1252.jpg",
       "isMulticolor": true,
@@ -10822,6 +15598,44 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T07:51:54Z"
+    },
+    "printables:929646": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/929646/images/7087533_7a13f29c-1485-4d1d-a33e-76e2e6f1473b_c0d026c7-43c9-4a3e-aa71-d484267cde73/img_20240701_222152755.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#494C54",
+          "pct": 21.1,
+          "name": "Charcoal"
+        },
+        {
+          "hex": "#BED2D6",
+          "pct": 19.0,
+          "name": "Cool White"
+        },
+        {
+          "hex": "#758489",
+          "pct": 18.0,
+          "name": "Grey"
+        },
+        {
+          "hex": "#E0483F",
+          "pct": 16.7,
+          "name": "Red"
+        },
+        {
+          "hex": "#8F4A58",
+          "pct": 12.7,
+          "name": "Burgundy"
+        },
+        {
+          "hex": "#B49177",
+          "pct": 12.4,
+          "name": "Beige"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:936698": {
       "thumbnailUrl": "https://media.printables.com/media/prints/936698/images/7159363_c73f6100-8fab-413e-9329-c995ecca9c39_fbc5029a-47d5-4d0b-89ec-a96c1d05e8b0/wn0kg5gnaabd1.jpg",
@@ -10889,6 +15703,34 @@
       "skipReason": null,
       "extractedAt": "2026-12-12T07:31:50Z"
     },
+    "printables:938986": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/938986/images/7219588_37f7623b-549a-4887-b7d5-15b62b55a38e_b4efe315-392e-4296-9d45-ce44b7dc0b06/ford_logo_2.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#B2B3B0",
+          "pct": 34.2,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#435B82",
+          "pct": 24.0,
+          "name": "Azure Blue"
+        },
+        {
+          "hex": "#7A7F84",
+          "pct": 23.8,
+          "name": "Grey"
+        },
+        {
+          "hex": "#4E4E4D",
+          "pct": 18.1,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
     "printables:9441": {
       "thumbnailUrl": "https://media.printables.com/media/prints/9441/images/75535_15ed9ed3-40c4-4e56-a2d5-4a61fbfdaf8e/sign_workshop_logo_9441.png",
       "isMulticolor": true,
@@ -10926,6 +15768,67 @@
       ],
       "skipReason": null,
       "extractedAt": "2026-12-11T08:04:59Z"
+    },
+    "printables:945255": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/945255/images/7218303_d8cf76a2-a94a-4e01-a9c7-584f1811b606_63a66009-19ff-4160-85f6-7cdbc2633ed3/m.png",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#1B13D6",
+          "pct": 40.5,
+          "name": "Navy Blue"
+        },
+        {
+          "hex": "#D83123",
+          "pct": 31.5,
+          "name": "Red"
+        },
+        {
+          "hex": "#CDB493",
+          "pct": 21.5,
+          "name": "Beige"
+        },
+        {
+          "hex": "#9E9AAC",
+          "pct": 6.6,
+          "name": "Grey"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
+    },
+    "printables:945489": {
+      "thumbnailUrl": "https://media.printables.com/media/prints/945489/images/7220059_131562c6-6895-4d5d-bc0e-df585c32ac12_37bafe91-6d8e-457d-9d1c-e47a0eb5d5c7/personal-branding-34.jpg",
+      "isMulticolor": true,
+      "colors": [
+        {
+          "hex": "#DA7566",
+          "pct": 23.5,
+          "name": "Red"
+        },
+        {
+          "hex": "#BAB6B3",
+          "pct": 23.0,
+          "name": "Pearl White"
+        },
+        {
+          "hex": "#83796E",
+          "pct": 21.4,
+          "name": "Grey"
+        },
+        {
+          "hex": "#281B18",
+          "pct": 20.5,
+          "name": "Black"
+        },
+        {
+          "hex": "#524A43",
+          "pct": 11.6,
+          "name": "Charcoal"
+        }
+      ],
+      "skipReason": null,
+      "extractedAt": "2026-12-12T07:43:32Z"
     },
     "printables:950437": {
       "thumbnailUrl": "https://media.printables.com/media/prints/950437/images/7253140_da7d22db-8ec1-4607-b46c-c92808abef35_f55b742c-6e3e-4c11-b20e-ab46b4025514/20240701_150135.jpg",
