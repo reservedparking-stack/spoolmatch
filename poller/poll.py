@@ -113,6 +113,52 @@ def _model_to_record(raw: RawModel, colors: List[Dict[str, object]]) -> Dict[str
     }
 
 
+def _interleave_round_robin(
+    buckets: Dict[str, List[RawModel]],
+    category_order: Sequence[str],
+) -> List[RawModel]:
+    """Interleave uncached models round-robin across categories, highest popularity first."""
+    queues: List[List[RawModel]] = []
+    for cname in category_order:
+        items = buckets.get(cname)
+        if items:
+            items.sort(key=lambda m: (m.popularity_score, m.likes, m.downloads), reverse=True)
+            queues.append(items)
+
+    ordered: List[RawModel] = []
+    seen_ids: set[str] = set()
+    idx = 0
+    while True:
+        added_any = False
+        for q in queues:
+            if idx < len(q):
+                added_any = True
+                m = q[idx]
+                if m.id not in seen_ids:
+                    seen_ids.add(m.id)
+                    ordered.append(m)
+        if not added_any:
+            break
+        idx += 1
+    return ordered
+
+
+def _format_catalog_json(catalog: Dict[str, object]) -> str:
+    """Format catalog.json cleanly with 1 compact JSON line per model for fast loads & small diffs."""
+    header = {k: v for k, v in catalog.items() if k != "models"}
+    header_json = json.dumps(header, indent=2, ensure_ascii=False)
+    # Strip closing brace so we can append compact per-line "models" array
+    base = header_json[:-1].rstrip()
+    models = catalog.get("models") or []
+    if not models:
+        return base + ',\n  "models": []\n}\n'
+    model_lines = [
+        "    " + json.dumps(m, separators=(",", ":"), ensure_ascii=False)
+        for m in models  # type: ignore[union-attr]
+    ]
+    return base + ',\n  "models": [\n' + ",\n".join(model_lines) + "\n  ]\n}\n"
+
+
 def run_poll(
     *,
     output_path: Path = DEFAULT_OUTPUT,
@@ -120,8 +166,9 @@ def run_poll(
     adapters: Optional[Sequence[BaseAdapter]] = None,
     http_client: Optional[PoliteHttpClient] = None,
     delay_seconds: float = 1.5,
-    limit_per_query: int = 10,
-    max_per_category: int = 24,
+    limit_per_query: int = 28,
+    pages_per_query: int = 1,
+    max_per_category: int = 125,
     max_new_images: int = 160,
     categories: Sequence[Dict[str, object]] = CATEGORIES,
 ) -> Dict[str, object]:
@@ -149,15 +196,27 @@ def run_poll(
         "adapterErrors": 0,
     }
 
+    # Phase 1: Poll APIs across all categories, apply instant cache hits, collect uncached per category
+    uncached_by_cat: Dict[str, List[RawModel]] = {}
+    polled_cat_names = [str(cat["name"]) for cat in categories]
+
     for cat in categories:
         cat_name = str(cat["name"])
         queries = [str(q) for q in cat["queries"]]  # type: ignore[index]
 
         for adapter in active_adapters:
             try:
-                raw_models = adapter.search_category(
-                    cat_name, queries, limit_per_query=limit_per_query
-                )
+                try:
+                    raw_models = adapter.search_category(
+                        cat_name,
+                        queries,
+                        limit_per_query=limit_per_query,
+                        pages_per_query=pages_per_query,
+                    )
+                except TypeError:
+                    raw_models = adapter.search_category(
+                        cat_name, queries, limit_per_query=limit_per_query
+                    )
             except Exception as exc:
                 stats["adapterErrors"] += 1
                 LOGGER.warning(
@@ -181,7 +240,6 @@ def run_poll(
                     cached_colors = cached.get("colors")
                     if isinstance(cached_colors, list) and len(cached_colors) >= 2:
                         rec = _model_to_record(raw, cached_colors)
-                        # Prefer keeping the higher-relevance category if model appears twice
                         if raw.id not in models_by_id:
                             models_by_id[raw.id] = rec
                         else:
@@ -197,42 +255,49 @@ def run_poll(
                             )
                         continue
 
-                if stats["imagesDownloaded"] >= max_new_images:
-                    continue
+                uncached_by_cat.setdefault(cat_name, []).append(raw)
 
-                # Fetch real preview image and extract colors
-                try:
-                    img_bytes = http.request_bytes(raw.thumbnail_url)
-                    stats["imagesDownloaded"] += 1
-                    extraction = extract_colors_from_bytes(img_bytes)
-                except Exception as exc:
-                    stats["imageErrors"] += 1
-                    LOGGER.warning("Failed extracting image for %s: %s", raw.id, exc)
-                    continue
+    # Phase 2: Interleave uncached models round-robin across all categories (highest popularity first)
+    to_extract = _interleave_round_robin(uncached_by_cat, polled_cat_names)
 
-                if not extraction.is_multicolor or len(extraction.colors) < 2:
-                    stats["skippedSingleColor"] += 1
-                    cache[raw.id] = {
-                        "thumbnailUrl": raw.thumbnail_url,
-                        "isMulticolor": False,
-                        "colors": [],
-                        "skipReason": extraction.skip_reason or "single_color",
-                        "extractedAt": now_iso,
-                    }
-                    # Remove from catalog if a previously cached thumbnail became single-color
-                    models_by_id.pop(raw.id, None)
-                    continue
+    for raw in to_extract:
+        if stats["imagesDownloaded"] >= max_new_images:
+            break
+        # Skip if already resolved earlier in this same run under another category
+        if raw.id in cache and cache[raw.id].get("thumbnailUrl") == raw.thumbnail_url:
+            continue
 
-                color_dicts = [c.to_dict() for c in extraction.colors]
-                rec = _model_to_record(raw, color_dicts)
-                models_by_id[raw.id] = rec
-                cache[raw.id] = {
-                    "thumbnailUrl": raw.thumbnail_url,
-                    "isMulticolor": True,
-                    "colors": color_dicts,
-                    "skipReason": None,
-                    "extractedAt": now_iso,
-                }
+        try:
+            img_bytes = http.request_bytes(raw.thumbnail_url)
+            stats["imagesDownloaded"] += 1
+            extraction = extract_colors_from_bytes(img_bytes)
+        except Exception as exc:
+            stats["imageErrors"] += 1
+            LOGGER.warning("Failed extracting image for %s: %s", raw.id, exc)
+            continue
+
+        if not extraction.is_multicolor or len(extraction.colors) < 2:
+            stats["skippedSingleColor"] += 1
+            cache[raw.id] = {
+                "thumbnailUrl": raw.thumbnail_url,
+                "isMulticolor": False,
+                "colors": [],
+                "skipReason": extraction.skip_reason or "single_color",
+                "extractedAt": now_iso,
+            }
+            models_by_id.pop(raw.id, None)
+            continue
+
+        color_dicts = [c.to_dict() for c in extraction.colors]
+        rec = _model_to_record(raw, color_dicts)
+        models_by_id[raw.id] = rec
+        cache[raw.id] = {
+            "thumbnailUrl": raw.thumbnail_url,
+            "isMulticolor": True,
+            "colors": color_dicts,
+            "skipReason": None,
+            "extractedAt": now_iso,
+        }
 
     # Cap per category while keeping the most popular models in each category
     by_cat: Dict[str, List[Dict[str, object]]] = {name: [] for name in CATEGORY_NAMES}
@@ -287,7 +352,7 @@ def run_poll(
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     tmp_out = output_path.with_suffix(".json.tmp")
-    tmp_out.write_text(json.dumps(catalog, indent=2, ensure_ascii=False), encoding="utf-8")
+    tmp_out.write_text(_format_catalog_json(catalog), encoding="utf-8")
     tmp_out.replace(output_path)
 
     save_cache(cache_path, cache)
@@ -299,9 +364,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="Output catalog JSON path")
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE, help="Incremental cache JSON path")
     parser.add_argument("--delay", type=float, default=1.5, help="Polite request pacing in seconds")
-    parser.add_argument("--limit-per-query", type=int, default=10, help="Results per API query")
-    parser.add_argument("--max-per-category", type=int, default=24, help="Max retained models per category")
-    parser.add_argument("--max-new-images", type=int, default=140, help="Max new thumbnails to download per run")
+    parser.add_argument("--limit-per-query", type=int, default=28, help="Results per API query")
+    parser.add_argument("--pages-per-query", type=int, default=1, help="Result pages per API query")
+    parser.add_argument("--max-per-category", type=int, default=125, help="Max retained models per category")
+    parser.add_argument("--max-new-images", type=int, default=160, help="Max new thumbnails to download per run")
     parser.add_argument("--verbose", action="store_true", help="Enable verbose logging")
     args = parser.parse_args(argv)
 
@@ -316,6 +382,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         cache_path=args.cache,
         delay_seconds=args.delay,
         limit_per_query=args.limit_per_query,
+        pages_per_query=args.pages_per_query,
         max_per_category=args.max_per_category,
         max_new_images=args.max_new_images,
     )

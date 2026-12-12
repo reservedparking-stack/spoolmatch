@@ -384,6 +384,7 @@
 
   /* ── App State & Persistence ───────────────────────────────────────────── */
   const STORAGE_KEY = "spoolmatch_state_v1";
+  const PAGE_SIZE = 36;
 
   const state = {
     printerId: "snapmaker-u1",
@@ -392,6 +393,7 @@
     activeCategory: "All",
     swapFilter: "all",
     tolerance: 22,
+    visibleCount: PAGE_SIZE,
     catalog: null,
     models: [],
     queueIds: [],
@@ -981,6 +983,7 @@
 
   function renderCatalogGrid(ranked) {
     const grid = document.getElementById("model-grid");
+    const pager = document.getElementById("catalog-pagination");
     const prof = getProfile();
     const queueSet = new Set(state.queueIds);
 
@@ -1000,6 +1003,8 @@
       `${sorted.length} models · ${zeroCount} ready (0 swaps)`;
 
     if (sorted.length === 0) {
+      pager.hidden = true;
+      pager.innerHTML = "";
       grid.innerHTML = `
         <div class="empty-state" style="grid-column: 1 / -1;">
           <strong>No models match this swap filter right now.</strong>
@@ -1009,7 +1014,9 @@
       return;
     }
 
-    grid.innerHTML = sorted
+    const visibleSlice = sorted.slice(0, state.visibleCount);
+
+    grid.innerHTML = visibleSlice
       .map(({ model, match }) => {
         const badgeClass =
           match.swapsNeeded === 0 ? "is-zero" : match.swapsNeeded === 1 ? "is-one" : "is-many";
@@ -1080,6 +1087,31 @@
         `;
       })
       .join("");
+
+    const remaining = sorted.length - visibleSlice.length;
+    if (remaining > 0) {
+      const nextStep = Math.min(PAGE_SIZE, remaining);
+      pager.hidden = false;
+      pager.innerHTML = `
+        <span class="pagination-meta">Showing ${visibleSlice.length} of ${sorted.length} models</span>
+        <button type="button" id="load-more-btn" class="btn btn-primary">Load ${nextStep} More</button>
+        <button type="button" id="show-all-btn" class="btn btn-soft">Show All (${sorted.length})</button>
+      `;
+      document.getElementById("load-more-btn").addEventListener("click", () => {
+        state.visibleCount += PAGE_SIZE;
+        renderCatalogGrid(ranked);
+      });
+      document.getElementById("show-all-btn").addEventListener("click", () => {
+        state.visibleCount = sorted.length;
+        renderCatalogGrid(ranked);
+      });
+    } else if (sorted.length > PAGE_SIZE) {
+      pager.hidden = false;
+      pager.innerHTML = `<span class="pagination-meta">Showing all ${sorted.length} models</span>`;
+    } else {
+      pager.hidden = true;
+      pager.innerHTML = "";
+    }
   }
 
   function updateQueueBadge() {
@@ -2032,6 +2064,7 @@
       const btn = e.target.closest("[data-cat]");
       if (!btn) return;
       state.activeCategory = btn.dataset.cat;
+      state.visibleCount = PAGE_SIZE;
       renderAll();
     });
 
@@ -2039,6 +2072,7 @@
     document.querySelectorAll("[data-swap-filter]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.swapFilter = btn.dataset.swapFilter;
+        state.visibleCount = PAGE_SIZE;
         document.querySelectorAll("[data-swap-filter]").forEach((b) => {
           b.classList.toggle("is-active", b === btn);
         });
@@ -2049,6 +2083,7 @@
     // CIEDE2000 tolerance select
     document.getElementById("tolerance-select").addEventListener("change", (e) => {
       state.tolerance = Number(e.target.value);
+      state.visibleCount = PAGE_SIZE;
       persistState();
       renderAll();
     });

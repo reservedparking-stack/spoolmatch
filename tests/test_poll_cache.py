@@ -136,6 +136,42 @@ class IncrementalCacheTests(unittest.TestCase):
             disk = json.loads(out_path.read_text(encoding="utf-8"))
             self.assertEqual(disk["models"][0]["id"], "printables:100")
 
+    def test_round_robin_balances_categories_under_image_budget(self) -> None:
+        multi_png = _png_bytes(multicolor=True)
+
+        def fake_open(req: urllib.request.Request, timeout: float) -> Tuple[int, bytes, Dict[str, str]]:
+            return 200, multi_png, {"Content-Type": "image/png"}
+
+        http = PoliteHttpClient(delay_seconds=0.0, opener=fake_open)
+        cats = [
+            {"id": "flexi-articulated", "name": "Flexi & Articulated", "queries": ["flexi"]},
+            {"id": "gaming-pop-culture", "name": "Gaming & Pop Culture", "queries": ["gaming"]},
+        ]
+        models = [
+            RawModel("p:1", "Printables", "Flexi & Articulated", "Flexi A", "https://ex/1", "https://ex/1.png", "A", "https://ex/a", 500, 2000),
+            RawModel("p:2", "Printables", "Flexi & Articulated", "Flexi B", "https://ex/2", "https://ex/2.png", "A", "https://ex/a", 400, 1500),
+            RawModel("p:3", "Printables", "Flexi & Articulated", "Flexi C", "https://ex/3", "https://ex/3.png", "A", "https://ex/a", 300, 1000),
+            RawModel("p:4", "Printables", "Gaming & Pop Culture", "Game A", "https://ex/4", "https://ex/4.png", "B", "https://ex/b", 600, 2500),
+            RawModel("p:5", "Printables", "Gaming & Pop Culture", "Game B", "https://ex/5", "https://ex/5.png", "B", "https://ex/b", 200, 900),
+        ]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_path = Path(tmp) / "catalog.json"
+            cache_path = Path(tmp) / "cache.json"
+            cat = run_poll(
+                output_path=out_path,
+                cache_path=cache_path,
+                adapters=[_FakeAdapter(http, models)],
+                http_client=http,
+                categories=cats,
+                max_new_images=2,
+            )
+            # Budget of 2 should pick 1 top model from EACH category instead of 2 from Flexi!
+            self.assertEqual(cat["categoryCounts"]["Flexi & Articulated"], 1)
+            self.assertEqual(cat["categoryCounts"]["Gaming & Pop Culture"], 1)
+            picked_ids = {m["id"] for m in cat["models"]}
+            self.assertEqual(picked_ids, {"p:1", "p:4"})
+
 
 if __name__ == "__main__":
     unittest.main()

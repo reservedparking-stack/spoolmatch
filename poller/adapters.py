@@ -28,42 +28,90 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
     {
         "id": "flexi-articulated",
         "name": "Flexi & Articulated",
-        "queries": ["multicolor flexi", "articulated dragon multicolor"],
+        "queries": [
+            "multicolor flexi",
+            "articulated dragon multicolor",
+            "flexi ams",
+            "articulated ams",
+            "multicolor fidget",
+        ],
     },
     {
         "id": "functional-desk",
         "name": "Functional & Desk",
-        "queries": ["multicolor desk organizer", "multicolor coaster"],
+        "queries": [
+            "multicolor desk organizer",
+            "multicolor coaster",
+            "multicolor gridfinity",
+            "multicolor phone stand",
+            "multicolor box",
+        ],
     },
     {
         "id": "gaming-pop-culture",
         "name": "Gaming & Pop Culture",
-        "queries": ["multicolor pokemon", "multicolor gaming controller"],
+        "queries": [
+            "multicolor pokemon",
+            "multicolor mario",
+            "multicolor zelda",
+            "multicolor star wars",
+            "multicolor gaming",
+        ],
     },
     {
         "id": "hueforge-art",
         "name": "HueForge & Art",
-        "queries": ["hueforge", "multicolor wall art"],
+        "queries": [
+            "hueforge",
+            "hueforge bookmark",
+            "multicolor wall art",
+            "multicolor lightbox",
+            "multicolor sign",
+        ],
     },
     {
         "id": "home-planters",
         "name": "Home & Planters",
-        "queries": ["multicolor planter", "multicolor vase", "multicolor lamp"],
+        "queries": [
+            "multicolor planter",
+            "multicolor vase",
+            "multicolor lamp",
+            "multicolor ornament",
+            "multicolor decor",
+        ],
     },
     {
         "id": "tabletop-minis",
         "name": "Tabletop & Minis",
-        "queries": ["multicolor dice", "multicolor miniature", "multicolor chess"],
+        "queries": [
+            "multicolor dice",
+            "multicolor miniature",
+            "multicolor chess",
+            "multicolor board game",
+            "multicolor terrain",
+        ],
     },
     {
         "id": "keychains-quick",
         "name": "Keychains & Quick",
-        "queries": ["multicolor keychain", "multicolor magnet"],
+        "queries": [
+            "multicolor keychain",
+            "multicolor magnet",
+            "multicolor badge",
+            "multicolor bookmark",
+            "multicolor tag",
+        ],
     },
     {
         "id": "multi-material",
         "name": "Multi-Material",
-        "queries": ["multi material tpu", "mmu multicolor", "tpu pla dual"],
+        "queries": [
+            "multi material tpu",
+            "mmu multicolor",
+            "multicolor ams",
+            "multi color print",
+            "color change",
+        ],
     },
 )
 
@@ -245,7 +293,8 @@ class BaseAdapter:
         self,
         category_name: str,
         queries: Sequence[str],
-        limit_per_query: int = 12,
+        limit_per_query: int = 28,
+        pages_per_query: int = 1,
     ) -> List[RawModel]:
         raise NotImplementedError
 
@@ -259,8 +308,8 @@ class PrintablesAdapter(BaseAdapter):
     MEDIA_BASE = "https://media.printables.com/"
 
     QUERY = """
-    query SearchPrints($query: String!, $limit: Int, $ordering: SearchChoicesEnum) {
-      searchPrints2(query: $query, printType: print, limit: $limit, ordering: $ordering) {
+    query SearchPrints($query: String!, $limit: Int, $offset: Int, $ordering: SearchChoicesEnum) {
+      searchPrints2(query: $query, printType: print, limit: $limit, offset: $offset, ordering: $ordering) {
         items {
           id
           name
@@ -284,66 +333,77 @@ class PrintablesAdapter(BaseAdapter):
         self,
         category_name: str,
         queries: Sequence[str],
-        limit_per_query: int = 12,
+        limit_per_query: int = 28,
+        pages_per_query: int = 1,
     ) -> List[RawModel]:
         results: List[RawModel] = []
         seen: set[str] = set()
-        for q in queries:
-            data = self.http.post_json(
-                self.ENDPOINT,
-                {
-                    "query": self.QUERY,
-                    "variables": {
-                        "query": q,
-                        "limit": int(limit_per_query),
-                        "ordering": "popular",
-                    },
-                },
-            )
-            items = (
-                ((data.get("data") or {}) if isinstance(data, dict) else {})
-                .get("searchPrints2", {})
-                .get("items", [])
-            )
-            for item in items or []:
-                if not isinstance(item, dict):
-                    continue
-                raw_id = str(item.get("id") or "").strip()
-                slug = str(item.get("slug") or "").strip()
-                title = str(item.get("name") or "").strip()
-                img_path = ((item.get("image") or {}) if isinstance(item.get("image"), dict) else {}).get("filePath") or ""
-                if not raw_id or not title or not img_path:
-                    continue
-                model_id = f"printables:{raw_id}"
-                if model_id in seen:
-                    continue
-                seen.add(model_id)
+        pages = max(1, int(pages_per_query))
+        page_size = max(1, int(limit_per_query))
 
-                user = item.get("user") if isinstance(item.get("user"), dict) else {}
-                handle = str(user.get("handle") or "maker").strip()
-                creator = str(user.get("publicUsername") or handle).strip()
-                url = f"https://www.printables.com/model/{raw_id}-{slug}" if slug else f"https://www.printables.com/model/{raw_id}"
-                thumb = (
-                    img_path
-                    if str(img_path).startswith(("http://", "https://"))
-                    else f"{self.MEDIA_BASE}{str(img_path).lstrip('/')}"
+        for q in queries:
+            for page_idx in range(pages):
+                offset = page_idx * page_size
+                data = self.http.post_json(
+                    self.ENDPOINT,
+                    {
+                        "query": self.QUERY,
+                        "variables": {
+                            "query": q,
+                            "limit": page_size,
+                            "offset": offset,
+                            "ordering": "popular",
+                        },
+                    },
                 )
-                results.append(
-                    RawModel(
-                        id=model_id,
-                        source=self.source_name,
-                        category=category_name,
-                        title=title,
-                        url=url,
-                        thumbnail_url=thumb,
-                        creator=creator,
-                        creator_url=f"https://www.printables.com/@{handle}",
-                        likes=int(item.get("likesCount") or 0),
-                        downloads=int(item.get("downloadCount") or 0),
-                        published_at=str(item.get("datePublished") or ""),
-                        materials=tuple(infer_materials(title, category_name)),
+                items = (
+                    ((data.get("data") or {}) if isinstance(data, dict) else {})
+                    .get("searchPrints2", {})
+                    .get("items", [])
+                )
+                if not items:
+                    break
+                for item in items:
+                    if not isinstance(item, dict):
+                        continue
+                    raw_id = str(item.get("id") or "").strip()
+                    slug = str(item.get("slug") or "").strip()
+                    title = str(item.get("name") or "").strip()
+                    img_path = ((item.get("image") or {}) if isinstance(item.get("image"), dict) else {}).get("filePath") or ""
+                    if not raw_id or not title or not img_path:
+                        continue
+                    model_id = f"printables:{raw_id}"
+                    if model_id in seen:
+                        continue
+                    seen.add(model_id)
+
+                    user = item.get("user") if isinstance(item.get("user"), dict) else {}
+                    handle = str(user.get("handle") or "maker").strip()
+                    creator = str(user.get("publicUsername") or handle).strip()
+                    url = f"https://www.printables.com/model/{raw_id}-{slug}" if slug else f"https://www.printables.com/model/{raw_id}"
+                    thumb = (
+                        img_path
+                        if str(img_path).startswith(("http://", "https://"))
+                        else f"{self.MEDIA_BASE}{str(img_path).lstrip('/')}"
                     )
-                )
+                    results.append(
+                        RawModel(
+                            id=model_id,
+                            source=self.source_name,
+                            category=category_name,
+                            title=title,
+                            url=url,
+                            thumbnail_url=thumb,
+                            creator=creator,
+                            creator_url=f"https://www.printables.com/@{handle}",
+                            likes=int(item.get("likesCount") or 0),
+                            downloads=int(item.get("downloadCount") or 0),
+                            published_at=str(item.get("datePublished") or ""),
+                            materials=tuple(infer_materials(title, category_name)),
+                        )
+                    )
+                if len(items) < page_size:
+                    break
         return results
 
 

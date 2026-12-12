@@ -101,6 +101,33 @@ class AdapterTests(unittest.TestCase):
         self.assertEqual(m.downloads, 4594)
         self.assertEqual(m.popularity_score, compute_popularity_score(553, 4594))
 
+    def test_printables_adapter_offset_pagination(self) -> None:
+        seen_offsets: List[int] = []
+
+        def fake_open(req: urllib.request.Request, timeout: float) -> Tuple[int, bytes, Dict[str, str]]:
+            variables = json.loads(req.data.decode("utf-8"))["variables"]
+            offset = int(variables["offset"])
+            seen_offsets.append(offset)
+            items = [
+                {
+                    "id": str(offset + idx + 1),
+                    "name": f"Model {offset + idx + 1}",
+                    "slug": f"model-{offset + idx + 1}",
+                    "likesCount": 100 - idx,
+                    "downloadCount": 500,
+                    "user": {"handle": "maker", "publicUsername": "Maker"},
+                    "image": {"filePath": f"media/prints/{offset + idx + 1}.png"},
+                }
+                for idx in range(2)
+            ]
+            return 200, json.dumps({"data": {"searchPrints2": {"items": items}}}).encode("utf-8"), {}
+
+        http = PoliteHttpClient(delay_seconds=0.0, opener=fake_open)
+        adapter = PrintablesAdapter(http)
+        models = adapter.search_category("HueForge & Art", ["hueforge"], limit_per_query=2, pages_per_query=2)
+        self.assertEqual(seen_offsets, [0, 2])
+        self.assertEqual([m.id for m in models], ["printables:1", "printables:2", "printables:3", "printables:4"])
+
     def test_optional_adapters_skip_cleanly_without_secrets(self) -> None:
         http = PoliteHttpClient(delay_seconds=0.0)
         tv = ThingiverseAdapter(http, token="")

@@ -48,9 +48,10 @@ jobs:
         run: |
           python -m poller.poll \
             --delay 1.5 \
-            --limit-per-query 8 \
-            --max-per-category 20 \
-            --max-new-images 60
+            --limit-per-query 28 \
+            --pages-per-query 1 \
+            --max-per-category 125 \
+            --max-new-images 160
 
       - name: Commit updated catalog if changed
         run: |
