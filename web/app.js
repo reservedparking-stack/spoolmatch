@@ -1,7 +1,7 @@
 /* SpoolMatch — Client-Side Engine (Zero external dependencies / Zero CDNs)
  * - Exact CIEDE2000 perceptual color matching & optimal slot assignment
  * - Native Snapmaker U1 (4 fixed SnapSwap T1-T4, 2L + 2R) + AMS / MMU3 / ACE Pro / CFS
- * - All 20 official Snapmaker SnapSpeed PLA (RFID) swatches + TPU 95A HF + PETG HF
+ * - 20 official Snapmaker color swatches + custom hex picker
  * - Smart 1-Swap Tip & Swap-Minimizing Print Queue optimizer
  * - Local browser Spool Photo Scanner (U1 2L+2R & Horizontal Row + draggable pins)
  * - Local browser .3mf ZIP + filament_colour parser (zero uploads)
@@ -10,61 +10,28 @@
 (function () {
   "use strict";
 
-  /* ── Official Snapmaker Swatch Catalog (exact manufacturer hex codes) ─── */
-  const SNAPSPEED_PLA_SWATCHES = [
-    { name: "Black", hex: "#080A0D", material: "SnapSpeed PLA", rfid: true },
-    { name: "Pearl White", hex: "#E2DEDB", material: "SnapSpeed PLA", rfid: true },
-    { name: "Cool White", hex: "#D9DFE5", material: "SnapSpeed PLA", rfid: true },
-    { name: "Grey", hex: "#8C9099", material: "SnapSpeed PLA", rfid: true },
-    { name: "Charcoal Gray", hex: "#485259", material: "SnapSpeed PLA", rfid: true },
-    { name: "Red", hex: "#E72F1D", material: "SnapSpeed PLA", rfid: true },
-    { name: "Burgundy Red", hex: "#911821", material: "SnapSpeed PLA", rfid: true },
-    { name: "Orange", hex: "#F97429", material: "SnapSpeed PLA", rfid: true },
-    { name: "Yellow", hex: "#F4C032", material: "SnapSpeed PLA", rfid: true },
-    { name: "Bright Yellow", hex: "#F8F81C", material: "SnapSpeed PLA", rfid: true },
-    { name: "Green", hex: "#2D9E59", material: "SnapSpeed PLA", rfid: true },
-    { name: "Olive Green", hex: "#AFC33C", material: "SnapSpeed PLA", rfid: true },
-    { name: "Mint Green", hex: "#AFD6C1", material: "SnapSpeed PLA", rfid: true },
-    { name: "Sky Blue", hex: "#5EBDDB", material: "SnapSpeed PLA", rfid: true },
-    { name: "Azure Blue", hex: "#0066D9", material: "SnapSpeed PLA", rfid: true },
-    { name: "Blue", hex: "#003776", material: "SnapSpeed PLA", rfid: true },
-    { name: "Purple", hex: "#6C5BB1", material: "SnapSpeed PLA", rfid: true },
-    { name: "Magenta", hex: "#F24574", material: "SnapSpeed PLA", rfid: true },
-    { name: "Pink", hex: "#FFC0CB", material: "SnapSpeed PLA", rfid: true },
-    { name: "Brown", hex: "#6F4C2F", material: "SnapSpeed PLA", rfid: true }
-  ];
-
-  const TPU_95A_SWATCHES = [
-    { name: "Black", hex: "#000000", material: "TPU 95A HF", rfid: true },
-    { name: "White", hex: "#FFFFFF", material: "TPU 95A HF", rfid: true },
-    { name: "Silver Gray", hex: "#9E9E9E", material: "TPU 95A HF", rfid: true },
-    { name: "Dark Gray", hex: "#595E69", material: "TPU 95A HF", rfid: true },
-    { name: "Red", hex: "#EE2A20", material: "TPU 95A HF", rfid: true },
-    { name: "Yellow", hex: "#FFC72C", material: "TPU 95A HF", rfid: true },
-    { name: "Green", hex: "#33A15A", material: "TPU 95A HF", rfid: true },
-    { name: "Bright Blue", hex: "#0683EF", material: "TPU 95A HF", rfid: true },
-    { name: "Brown", hex: "#865B41", material: "TPU 95A HF", rfid: true }
-  ];
-
-  const PETG_HF_SWATCHES = [
-    { name: "Black", hex: "#16171B", material: "PETG HF", rfid: true },
-    { name: "White", hex: "#F4F9FF", material: "PETG HF", rfid: true },
-    { name: "Light Gray", hex: "#ACB8C5", material: "PETG HF", rfid: true },
-    { name: "Silver Gray", hex: "#7C818E", material: "PETG HF", rfid: true },
-    { name: "Red", hex: "#FF1523", material: "PETG HF", rfid: true },
-    { name: "Orange", hex: "#FB7E1B", material: "PETG HF", rfid: true },
-    { name: "Yellow", hex: "#FBE95C", material: "PETG HF", rfid: true },
-    { name: "Green", hex: "#38B837", material: "PETG HF", rfid: true },
-    { name: "Cobalt Blue", hex: "#0049B8", material: "PETG HF", rfid: true },
-    { name: "Ocean Blue", hex: "#4EC3E0", material: "PETG HF", rfid: true },
-    { name: "Violet", hex: "#493AB2", material: "PETG HF", rfid: true },
-    { name: "Cocoa Brown", hex: "#6B504C", material: "PETG HF", rfid: true }
-  ];
-
-  const ALL_OFFICIAL_SWATCHES = [
-    ...SNAPSPEED_PLA_SWATCHES,
-    ...TPU_95A_SWATCHES,
-    ...PETG_HF_SWATCHES
+  /* ── 20 Core Spool Color Swatches (Snapmaker U1 official hex codes) ───── */
+  const COLOR_SWATCHES = [
+    { name: "Black", hex: "#080A0D" },
+    { name: "Pearl White", hex: "#E2DEDB" },
+    { name: "Cool White", hex: "#D9DFE5" },
+    { name: "Grey", hex: "#8C9099" },
+    { name: "Charcoal Gray", hex: "#485259" },
+    { name: "Red", hex: "#E72F1D" },
+    { name: "Burgundy Red", hex: "#911821" },
+    { name: "Orange", hex: "#F97429" },
+    { name: "Yellow", hex: "#F4C032" },
+    { name: "Bright Yellow", hex: "#F8F81C" },
+    { name: "Green", hex: "#2D9E59" },
+    { name: "Olive Green", hex: "#AFC33C" },
+    { name: "Mint Green", hex: "#AFD6C1" },
+    { name: "Sky Blue", hex: "#5EBDDB" },
+    { name: "Azure Blue", hex: "#0066D9" },
+    { name: "Blue", hex: "#003776" },
+    { name: "Purple", hex: "#6C5BB1" },
+    { name: "Magenta", hex: "#F24574" },
+    { name: "Pink", hex: "#FFC0CB" },
+    { name: "Brown", hex: "#6F4C2F" }
   ];
 
   /* ── Printer Profiles ──────────────────────────────────────────────────── */
@@ -86,7 +53,7 @@
     "bambu-ams": {
       id: "bambu-ams",
       name: "Bambu Lab AMS",
-      spec: "4–16 Filament Slots · Chained AMS Ready",
+      spec: "4–16 Color Slots · Chained AMS Ready",
       layout: "linear",
       fixedSlots: false,
       minSlots: 4,
@@ -100,7 +67,7 @@
     "prusa-mmu3": {
       id: "prusa-mmu3",
       name: "Prusa MMU3",
-      spec: "5 Fixed Filament Channels · S1–S5",
+      spec: "5 Fixed Color Channels · S1–S5",
       layout: "linear",
       fixedSlots: true,
       minSlots: 5,
@@ -114,7 +81,7 @@
     "anycubic-ace": {
       id: "anycubic-ace",
       name: "Anycubic ACE Pro",
-      spec: "4–8 Active Dryer Bays",
+      spec: "4–8 Color Bays",
       layout: "linear",
       fixedSlots: false,
       minSlots: 4,
@@ -128,7 +95,7 @@
     "creality-cfs": {
       id: "creality-cfs",
       name: "Creality CFS",
-      spec: "4–16 CFS Slots · RFID Ready",
+      spec: "4–16 CFS Slots",
       layout: "linear",
       fixedSlots: false,
       minSlots: 4,
@@ -141,25 +108,25 @@
     }
   };
 
-  /* ── Quick Rack Presets ────────────────────────────────────────────────── */
+  /* ── Quick Color Rack Presets ──────────────────────────────────────────── */
   const QUICK_RACKS = {
     "u1-starter": [
-      { name: "Black", hex: "#080A0D", material: "SnapSpeed PLA", rfid: true },
-      { name: "Pearl White", hex: "#E2DEDB", material: "SnapSpeed PLA", rfid: true },
-      { name: "Red", hex: "#E72F1D", material: "SnapSpeed PLA", rfid: true },
-      { name: "Yellow", hex: "#F4C032", material: "SnapSpeed PLA", rfid: true }
-    ],
-    "u1-multimat": [
-      { name: "Black", hex: "#080A0D", material: "SnapSpeed PLA", rfid: true },
-      { name: "Pearl White", hex: "#E2DEDB", material: "SnapSpeed PLA", rfid: true },
-      { name: "Cobalt Blue", hex: "#0049B8", material: "PETG HF", rfid: true },
-      { name: "Red", hex: "#EE2A20", material: "TPU 95A HF", rfid: true }
+      { name: "Black", hex: "#080A0D" },
+      { name: "Pearl White", hex: "#E2DEDB" },
+      { name: "Red", hex: "#E72F1D" },
+      { name: "Yellow", hex: "#F4C032" }
     ],
     vibrant: [
-      { name: "Sky Blue", hex: "#5EBDDB", material: "SnapSpeed PLA", rfid: true },
-      { name: "Magenta", hex: "#F24574", material: "SnapSpeed PLA", rfid: true },
-      { name: "Bright Yellow", hex: "#F8F81C", material: "SnapSpeed PLA", rfid: true },
-      { name: "Black", hex: "#080A0D", material: "SnapSpeed PLA", rfid: true }
+      { name: "Sky Blue", hex: "#5EBDDB" },
+      { name: "Magenta", hex: "#F24574" },
+      { name: "Bright Yellow", hex: "#F8F81C" },
+      { name: "Black", hex: "#080A0D" }
+    ],
+    earth: [
+      { name: "Pearl White", hex: "#E2DEDB" },
+      { name: "Green", hex: "#2D9E59" },
+      { name: "Brown", hex: "#6F4C2F" },
+      { name: "Orange", hex: "#F97429" }
     ]
   };
 
@@ -300,7 +267,7 @@
     return Math.sqrt(tL * tL + tC * tC + tH * tH + RT * tC * tH);
   }
 
-  function nearestOfficialSwatch(hex, pool = SNAPSPEED_PLA_SWATCHES) {
+  function nearestOfficialSwatch(hex, pool = COLOR_SWATCHES) {
     const lab = hexToLab(hex);
     let best = pool[0];
     let bestDe = Infinity;
@@ -422,7 +389,6 @@
     printerId: "snapmaker-u1",
     slots: QUICK_RACKS["u1-starter"].map((s) => ({ ...s })),
     selectedSlot: 0,
-    materialTab: "snapspeed",
     activeCategory: "All",
     swapFilter: "all",
     tolerance: 22,
@@ -452,12 +418,10 @@
           .slice(0, prof.maxSlots)
           .map((s) => ({
             name: String(s.name || "Custom"),
-            hex: normalizeHex(s.hex) || "#080A0D",
-            material: String(s.material || "PLA"),
-            rfid: Boolean(s.rfid)
+            hex: normalizeHex(s.hex) || "#080A0D"
           }));
         while (state.slots.length < prof.minSlots) {
-          state.slots.push({ ...SNAPSPEED_PLA_SWATCHES[state.slots.length % SNAPSPEED_PLA_SWATCHES.length] });
+          state.slots.push({ ...COLOR_SWATCHES[state.slots.length % COLOR_SWATCHES.length] });
         }
       }
       if (typeof saved.tolerance === "number" && [15, 22, 30].includes(saved.tolerance)) {
@@ -477,7 +441,7 @@
         STORAGE_KEY,
         JSON.stringify({
           printerId: state.printerId,
-          slots: state.slots.map(({ name, hex, material, rfid }) => ({ name, hex, material, rfid })),
+          slots: state.slots.map(({ name, hex }) => ({ name, hex })),
           tolerance: state.tolerance,
           queueIds: state.queueIds
         })
@@ -553,10 +517,7 @@
     const prof = getProfile();
     const lines = [`=== ${prof.slicerName} Toolhead Map (${prof.name}) ===`];
     state.slots.forEach((slot, i) => {
-      const rfidTag = slot.rfid ? " [RFID]" : "";
-      lines.push(
-        `${prof.slotLabel(i)} (${prof.slotPosition(i)}): ${slot.material} ${slot.name} ${slot.hex}${rfidTag}`
-      );
+      lines.push(`${prof.slotLabel(i)} (${prof.slotPosition(i)}): ${slot.name} ${slot.hex}`);
     });
     return lines.join("\n");
   }
@@ -576,7 +537,7 @@
       if (a.matched) {
         const slot = state.slots[a.slotIndex];
         lines.push(
-          `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> ${prof.slotLabel(a.slotIndex)} (${prof.slotPosition(a.slotIndex)}: ${slot.material} ${slot.name}, ΔE ${a.deltaE.toFixed(1)})`
+          `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> ${prof.slotLabel(a.slotIndex)} (${prof.slotPosition(a.slotIndex)}: ${slot.name}, ΔE ${a.deltaE.toFixed(1)})`
         );
       } else {
         // Recommend an unused slot if available
@@ -589,10 +550,10 @@
             break;
           }
         }
-        const nearSw = nearestOfficialSwatch(mc.hex, SNAPSPEED_PLA_SWATCHES).swatch;
+        const nearSw = nearestOfficialSwatch(mc.hex, COLOR_SWATCHES).swatch;
         const targetLabel = targetSlot >= 0 ? `Load into ${prof.slotLabel(targetSlot)} (${prof.slotPosition(targetSlot)})` : "Exceeds toolhead count (pause/swap)";
         lines.push(
-          `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> SWAP (${targetLabel}; closest SnapSpeed PLA: ${nearSw.name} ${nearSw.hex})`
+          `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> SWAP (${targetLabel}; closest color: ${nearSw.name} ${nearSw.hex})`
         );
       }
     });
@@ -639,9 +600,9 @@
     );
     const baselineZeroCount = baselineZeroIds.size;
 
-    // Candidate swatches: all 20 official SnapSpeed PLA + PETG/TPU distinct shades not already loaded
+    // Candidate colors: all 20 core color swatches not already loaded
     const loadedLabs = state.slots.map((s) => hexToLab(s.hex));
-    const candidates = SNAPSPEED_PLA_SWATCHES.filter((sw) => {
+    const candidates = COLOR_SWATCHES.filter((sw) => {
       const swLab = hexToLab(sw.hex);
       return loadedLabs.every((lLab) => ciede2000(swLab, lLab) > 10.0);
     });
@@ -859,21 +820,6 @@
   /* ── Rendering: Loaded Rack & Swatches ─────────────────────────────────── */
   function renderSlotButton(slot, index, prof) {
     const isSel = index === state.selectedSlot;
-    const matLower = slot.material.toLowerCase();
-    const matClass = matLower.includes("tpu")
-      ? "is-tpu"
-      : matLower.includes("petg")
-      ? "is-petg"
-      : slot.rfid
-      ? "is-rfid"
-      : "";
-    const shortMat = matLower.includes("tpu")
-      ? "TPU 95A"
-      : matLower.includes("petg")
-      ? "PETG HF"
-      : slot.rfid
-      ? "PLA RFID"
-      : slot.material;
 
     return `
       <button type="button" class="spool-slot ${isSel ? "is-selected" : ""}" data-slot-index="${index}" aria-pressed="${isSel}">
@@ -881,7 +827,6 @@
         <span class="spool-meta">
           <span class="spool-slot-header">
             <span class="spool-slot-id">${escapeHtml(prof.slotLabel(index))} · ${escapeHtml(prof.slotPosition(index))}</span>
-            <span class="spool-mat-badge ${matClass}">${escapeHtml(shortMat)}</span>
           </span>
           <span class="spool-name">${escapeHtml(slot.name)}</span>
           <span class="spool-hex">${escapeHtml(slot.hex)}</span>
@@ -949,38 +894,14 @@
 
   function renderSwatchDrawer() {
     const grid = document.getElementById("swatch-grid");
-    const customPanel = document.getElementById("custom-swatch-panel");
     const activeSlot = state.slots[state.selectedSlot];
 
-    document.querySelectorAll(".material-tab").forEach((btn) => {
-      const active = btn.dataset.matTab === state.materialTab;
-      btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-selected", String(active));
-    });
+    document.getElementById("custom-color-picker").value = activeSlot.hex;
+    document.getElementById("custom-hex-input").value = activeSlot.hex;
 
-    if (state.materialTab === "custom") {
-      grid.hidden = true;
-      customPanel.hidden = false;
-      document.getElementById("custom-color-picker").value = activeSlot.hex;
-      document.getElementById("custom-hex-input").value = activeSlot.hex;
-      return;
-    }
-
-    grid.hidden = false;
-    customPanel.hidden = true;
-
-    const list =
-      state.materialTab === "tpu95a"
-        ? TPU_95A_SWATCHES
-        : state.materialTab === "petghf"
-        ? PETG_HF_SWATCHES
-        : SNAPSPEED_PLA_SWATCHES;
-
-    grid.innerHTML = list
+    grid.innerHTML = COLOR_SWATCHES
       .map((sw, idx) => {
-        const isCurrent =
-          sw.hex.toUpperCase() === activeSlot.hex.toUpperCase() &&
-          sw.material === activeSlot.material;
+        const isCurrent = sw.hex.toUpperCase() === activeSlot.hex.toUpperCase();
         return `
           <button type="button" class="swatch-chip ${isCurrent ? "is-current" : ""}" data-swatch-idx="${idx}">
             <span class="swatch-dot" style="background:${escapeHtml(sw.hex)}" aria-hidden="true"></span>
@@ -1459,7 +1380,7 @@
     const grid = document.getElementById("scanner-pins-grid");
     grid.innerHTML = state.scannerPins
       .map((pin) => {
-        const nearest = nearestOfficialSwatch(pin.hex, ALL_OFFICIAL_SWATCHES);
+        const nearest = nearestOfficialSwatch(pin.hex, COLOR_SWATCHES);
         return `
           <div class="pin-readout">
             <span class="pin-readout-swatch" style="background:${escapeHtml(pin.hex)}"></span>
@@ -1931,7 +1852,7 @@
               <span class="swatch-dot" style="background:${escapeHtml(mc.hex)}"></span>
               <strong>Ext #${mc.extruder}</strong>
               <span>${escapeHtml(mc.name)}</span>
-              <span class="spool-hex">${escapeHtml(mc.hex)} · ${escapeHtml(mc.material)}${grams}</span>
+              <span class="spool-hex">${escapeHtml(mc.hex)}${grams}</span>
             </div>
             ${statusHtml}
           </div>
@@ -1944,7 +1865,7 @@
         <div class="filter-toolbar">
           <div>
             <strong>${escapeHtml(parsed.fileName)}</strong>
-            <div class="brand-sub">Parsed <code>${escapeHtml(parsed.source)}</code> · ${modelColors.length} active filament${modelColors.length === 1 ? "" : "s"}</div>
+            <div class="brand-sub">Parsed <code>${escapeHtml(parsed.source)}</code> · ${modelColors.length} active color${modelColors.length === 1 ? "" : "s"}</div>
           </div>
           <span class="swap-badge ${match.swapsNeeded === 0 ? "is-zero" : match.swapsNeeded === 1 ? "is-one" : "is-many"}">
             ${match.swapsNeeded === 0 ? "0 Swaps · Print Ready" : `${match.swapsNeeded} Swap${match.swapsNeeded === 1 ? "" : "s"} Needed`}
@@ -1964,17 +1885,15 @@
     });
     document.getElementById("load-3mf-rack-btn").addEventListener("click", () => {
       modelColors.slice(0, state.slots.length).forEach((mc, idx) => {
-        const near = nearestOfficialSwatch(mc.hex, ALL_OFFICIAL_SWATCHES);
+        const near = nearestOfficialSwatch(mc.hex, COLOR_SWATCHES);
         state.slots[idx] = {
           name: mc.name || near.swatch.name,
-          hex: mc.hex,
-          material: mc.material || "PLA",
-          rfid: near.deltaE < 4.0
+          hex: mc.hex
         };
       });
       persistState();
       renderAll();
-      showToast(`Loaded ${Math.min(modelColors.length, state.slots.length)} .3mf filaments into rack`);
+      showToast(`Loaded ${Math.min(modelColors.length, state.slots.length)} .3mf colors into rack`);
     });
   }
 
@@ -2011,7 +1930,7 @@
       document.getElementById("scanner-mode-select").value = state.scannerMode;
 
       while (state.slots.length < prof.minSlots) {
-        state.slots.push({ ...SNAPSPEED_PLA_SWATCHES[state.slots.length % SNAPSPEED_PLA_SWATCHES.length] });
+        state.slots.push({ ...COLOR_SWATCHES[state.slots.length % COLOR_SWATCHES.length] });
       }
       if (state.slots.length > prof.maxSlots) {
         state.slots = state.slots.slice(0, prof.maxSlots);
@@ -2021,15 +1940,15 @@
       renderAll();
     });
 
-    // Quick Rack Presets
+    // Quick Color Rack Presets
     document.getElementById("preset-u1-starter").addEventListener("click", () => {
       applyQuickRack("u1-starter", "Loaded U1 Starter Box (Black, Pearl White, Red, Yellow)");
     });
-    document.getElementById("preset-u1-multimat").addEventListener("click", () => {
-      applyQuickRack("u1-multimat", "Loaded Multi-Material Rack (PLA + PETG HF + TPU 95A)");
-    });
     document.getElementById("preset-vibrant").addEventListener("click", () => {
-      applyQuickRack("vibrant", "Loaded Vibrant Flexi Rack");
+      applyQuickRack("vibrant", "Loaded Vibrant palette");
+    });
+    document.getElementById("preset-earth").addEventListener("click", () => {
+      applyQuickRack("earth", "Loaded Earth & Nature palette");
     });
 
     function applyQuickRack(key, toastMsg) {
@@ -2049,7 +1968,7 @@
     document.getElementById("add-slot-btn").addEventListener("click", () => {
       const prof = getProfile();
       if (prof.fixedSlots || state.slots.length >= prof.maxSlots) return;
-      const nextSw = SNAPSPEED_PLA_SWATCHES[(state.slots.length + 5) % SNAPSPEED_PLA_SWATCHES.length];
+      const nextSw = COLOR_SWATCHES[(state.slots.length + 5) % COLOR_SWATCHES.length];
       state.slots.push({ ...nextSw });
       state.selectedSlot = state.slots.length - 1;
       persistState();
@@ -2078,32 +1997,18 @@
       renderRack();
     });
 
-    // Material tabs
-    document.querySelectorAll(".material-tab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.materialTab = btn.dataset.matTab;
-        renderSwatchDrawer();
-      });
-    });
-
-    // Official swatch click (delegated)
+    // Color swatch click (delegated)
     document.getElementById("swatch-grid").addEventListener("click", (e) => {
       const chip = e.target.closest("[data-swatch-idx]");
       if (!chip) return;
-      const list =
-        state.materialTab === "tpu95a"
-          ? TPU_95A_SWATCHES
-          : state.materialTab === "petghf"
-          ? PETG_HF_SWATCHES
-          : SNAPSPEED_PLA_SWATCHES;
-      const sw = list[Number(chip.dataset.swatchIdx)];
+      const sw = COLOR_SWATCHES[Number(chip.dataset.swatchIdx)];
       if (!sw) return;
       state.slots[state.selectedSlot] = { ...sw };
       persistState();
       renderAll();
     });
 
-    // Custom hex picker
+    // Inline custom hex picker
     const colorPicker = document.getElementById("custom-color-picker");
     const hexInput = document.getElementById("custom-hex-input");
     colorPicker.addEventListener("input", () => {
@@ -2115,18 +2020,11 @@
     });
     document.getElementById("apply-custom-swatch-btn").addEventListener("click", () => {
       const norm = normalizeHex(hexInput.value) || colorPicker.value.toUpperCase();
-      const customName = document.getElementById("custom-name-input").value.trim();
-      const mat = document.getElementById("custom-mat-select").value;
-      const fallbackName = nearestOfficialSwatch(norm).swatch.name;
-      state.slots[state.selectedSlot] = {
-        name: customName || fallbackName,
-        hex: norm,
-        material: mat,
-        rfid: false
-      };
+      const nearestName = nearestOfficialSwatch(norm).swatch.name;
+      state.slots[state.selectedSlot] = { name: nearestName, hex: norm };
       persistState();
       renderAll();
-      showToast(`Assigned ${norm} (${mat}) to ${getProfile().slotLabel(state.selectedSlot)}`);
+      showToast(`Assigned ${norm} to ${getProfile().slotLabel(state.selectedSlot)}`);
     });
 
     // Category tabs
@@ -2229,16 +2127,16 @@
     });
     document.getElementById("apply-scanned-btn").addEventListener("click", () => {
       state.scannerPins.slice(0, state.slots.length).forEach((pin, i) => {
-        const near = nearestOfficialSwatch(pin.hex, ALL_OFFICIAL_SWATCHES);
+        const near = nearestOfficialSwatch(pin.hex, COLOR_SWATCHES);
         const snapOfficial = near.deltaE < 11.0;
         state.slots[i] = snapOfficial
           ? { ...near.swatch }
-          : { name: near.swatch.name, hex: pin.hex, material: "PLA", rfid: false };
+          : { name: near.swatch.name, hex: pin.hex };
       });
       persistState();
       closeModal("scanner-modal");
       renderAll();
-      showToast(`Applied ${Math.min(state.scannerPins.length, state.slots.length)} scanned spools to rack!`);
+      showToast(`Applied ${Math.min(state.scannerPins.length, state.slots.length)} scanned colors to rack!`);
     });
     setupScannerPointerEvents();
 
@@ -2270,13 +2168,7 @@
           name: "Metadata/project_settings.config",
           content: JSON.stringify({
             filament_colour: ["#080A0D", "#E2DEDB", "#E72F1D", "#2D9E59"],
-            filament_type: ["PLA", "PLA", "PLA", "PLA"],
-            filament_settings_id: [
-              "SnapSpeed PLA Black",
-              "SnapSpeed PLA Pearl White",
-              "SnapSpeed PLA Red",
-              "SnapSpeed PLA Green"
-            ]
+            filament_settings_id: ["Black", "Pearl White", "Red", "Green"]
           })
         },
         {

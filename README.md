@@ -16,9 +16,9 @@
 
 2. **Static GitHub Pages Web App (`web/`, zero external CDNs)**
    - Browse daily polled models by category ranked by **fewest spool swaps (0 swaps first)**, popularity, and CIEDE2000 color match — showing real preview thumbnails and direct links to the original model pages.
-   - **Snapmaker U1 default profile**: 4 fixed SnapSwap toolheads (`T1–T4`, 2L + 2R), all **20 official Snapmaker SnapSpeed PLA (RFID)** swatches plus **TPU 95A HF** and **PETG HF**, **U1 Starter Box** & **Multi-Material** quick racks, and one-click **Copy Snapmaker Orca T1–T4 Map**.
+   - **Snapmaker U1 default profile**: 4 fixed SnapSwap toolheads (`T1–T4`, 2L + 2R), 20 official Snapmaker color swatches plus inline custom hex picker, quick color presets (**U1 Starter Box**, **Vibrant**, **Earth & Nature**), and one-click **Copy Snapmaker Orca T1–T4 Map**.
    - **Local Browser Spool Photo Scanner**: 100% client-side `<canvas>` detection with **Snapmaker U1 Sides (2L + 2R)** and **Horizontal Row** modes + draggable sampling pins.
-   - **Local Browser `.3mf` Drop-in Color Checker**: parses `.3mf` archives in-browser without uploading and maps exact filament hex codes to your loaded rack.
+   - **Local Browser `.3mf` Drop-in Color Checker**: parses `.3mf` archives in-browser without uploading and maps exact hex colors to your loaded rack.
    - **Smart 1-Swap Tip** and **Swap-Minimizing Print Queue** optimizer.
 
 3. **Automated Daily Pipeline (`.github/workflows/poll-and-deploy.yml`)**

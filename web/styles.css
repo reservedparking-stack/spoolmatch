@@ -475,35 +475,8 @@ a {
   white-space: nowrap;
 }
 
-.spool-mat-badge {
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  font-weight: 700;
-  padding: 0.1rem 0.38rem;
-  border-radius: 4px;
-  background: var(--surface-muted);
-  color: var(--ink-secondary);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.spool-mat-badge.is-rfid {
-  background: #edf5ff;
-  color: #1d4ed8;
-}
-
-.spool-mat-badge.is-tpu {
-  background: #fdf2f8;
-  color: #9d174d;
-}
-
-.spool-mat-badge.is-petg {
-  background: #ecfeff;
-  color: #0e7490;
-}
-
 .spool-name {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
@@ -545,29 +518,33 @@ a {
   font-family: var(--font-mono);
 }
 
-.material-tabs {
-  display: inline-flex;
-  background: var(--surface-muted);
-  padding: 3px;
-  border-radius: var(--radius-sm);
-  gap: 2px;
+.custom-color-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
   flex-wrap: wrap;
 }
 
-.material-tab {
-  border: none;
-  background: transparent;
-  padding: 0.3rem 0.65rem;
-  border-radius: 4px;
-  font-size: 0.76rem;
-  font-weight: 600;
-  color: var(--ink-secondary);
+.custom-color-inline input[type="color"] {
+  width: 30px;
+  height: 28px;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  background: none;
+  padding: 2px;
+  cursor: pointer;
 }
 
-.material-tab.is-active {
+.text-input {
+  padding: 0.32rem 0.55rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
   background: var(--surface);
-  color: var(--ink);
-  box-shadow: var(--shadow-xs);
+  font-size: 0.8rem;
+}
+
+.text-input-mono {
+  font-family: var(--font-mono);
 }
 
 .swatch-grid {
@@ -625,35 +602,6 @@ a {
   font-family: var(--font-mono);
   font-size: 0.64rem;
   color: var(--ink-muted);
-}
-
-.custom-color-row {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-  padding: 0.55rem 0.7rem;
-  background: var(--surface-subtle);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-}
-
-.custom-color-row input[type="color"] {
-  width: 38px;
-  height: 32px;
-  border: 1px solid var(--border-strong);
-  border-radius: 5px;
-  background: none;
-  padding: 2px;
-  cursor: pointer;
-}
-
-.text-input {
-  padding: 0.38rem 0.6rem;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-strong);
-  background: var(--surface);
-  font-size: 0.82rem;
 }
 
 /* ── Smart 1-Swap Tip Banner ───────────────────────────────────────────── */

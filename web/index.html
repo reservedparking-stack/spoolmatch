@@ -62,9 +62,9 @@
         </div>
 
         <div class="rack-quick-actions">
-          <button type="button" id="preset-u1-starter" class="btn btn-sm btn-soft" title="Load the 4 official 500g SnapSpeed PLA spools included in the Snapmaker U1 box">U1 Starter Box</button>
-          <button type="button" id="preset-u1-multimat" class="btn btn-sm btn-soft" title="Load PLA + PETG HF + TPU 95A HF across the 4 independent SnapSwap toolheads">Multi-Material</button>
-          <button type="button" id="preset-vibrant" class="btn btn-sm btn-soft">Vibrant Flexi</button>
+          <button type="button" id="preset-u1-starter" class="btn btn-sm btn-soft" title="Black, Pearl White, Red, Yellow">U1 Starter Box</button>
+          <button type="button" id="preset-vibrant" class="btn btn-sm btn-soft" title="Sky Blue, Magenta, Bright Yellow, Black">Vibrant</button>
+          <button type="button" id="preset-earth" class="btn btn-sm btn-soft" title="Pearl White, Green, Brown, Orange">Earth &amp; Nature</button>
           <button type="button" id="add-slot-btn" class="btn btn-sm" hidden>+ Add Slot</button>
           <button type="button" id="remove-slot-btn" class="btn btn-sm" hidden>− Slot</button>
           <button type="button" id="copy-orca-map-btn" class="btn btn-sm btn-accent">
@@ -77,36 +77,21 @@
       <div class="rack-body">
         <div id="rack-slots-container"></div>
 
-        <!-- Swatch Selector Drawer for currently selected slot -->
-        <div class="swatch-drawer" aria-label="Filament Swatch Picker">
+        <!-- Color Swatch Picker for currently selected slot -->
+        <div class="swatch-drawer" aria-label="Spool Color Picker">
           <div class="swatch-drawer-bar">
             <div class="swatch-editing-label">
-              Assigning <strong id="editing-slot-label">T1 (Left 1)</strong> · click any official Snapmaker swatch or custom hex
+              Color for <strong id="editing-slot-label">T1 (Left 1)</strong> · pick a swatch or custom color
             </div>
-            <div class="material-tabs" role="tablist" aria-label="Filament Material">
-              <button type="button" class="material-tab is-active" data-mat-tab="snapspeed" role="tab" aria-selected="true">SnapSpeed PLA RFID (20)</button>
-              <button type="button" class="material-tab" data-mat-tab="tpu95a" role="tab" aria-selected="false">TPU 95A HF (9)</button>
-              <button type="button" class="material-tab" data-mat-tab="petghf" role="tab" aria-selected="false">PETG HF (12)</button>
-              <button type="button" class="material-tab" data-mat-tab="custom" role="tab" aria-selected="false">Custom Hex</button>
+            <div class="custom-color-inline">
+              <label for="custom-color-picker" class="printer-select-label">Custom</label>
+              <input type="color" id="custom-color-picker" value="#080A0D" aria-label="Pick custom color">
+              <input type="text" id="custom-hex-input" class="text-input text-input-mono" value="#080A0D" maxlength="7" size="8" aria-label="Custom hex color code">
+              <button type="button" id="apply-custom-swatch-btn" class="btn btn-sm btn-primary">Apply</button>
             </div>
           </div>
 
           <div id="swatch-grid" class="swatch-grid"></div>
-
-          <div id="custom-swatch-panel" class="custom-color-row" hidden>
-            <label for="custom-color-picker" class="sr-only">Pick color</label>
-            <input type="color" id="custom-color-picker" value="#E72F1D">
-            <input type="text" id="custom-hex-input" class="text-input" value="#E72F1D" maxlength="7" size="9" aria-label="Hex color code">
-            <input type="text" id="custom-name-input" class="text-input" placeholder="Spool label (optional)" size="18" aria-label="Spool label">
-            <select id="custom-mat-select" class="select-control" aria-label="Material type">
-              <option value="PLA">PLA</option>
-              <option value="PETG">PETG</option>
-              <option value="TPU 95A">TPU 95A</option>
-              <option value="PVA">PVA Support</option>
-              <option value="ABS/ASA">ABS / ASA</option>
-            </select>
-            <button type="button" id="apply-custom-swatch-btn" class="btn btn-sm btn-primary">Apply to Slot</button>
-          </div>
         </div>
       </div>
     </section>
