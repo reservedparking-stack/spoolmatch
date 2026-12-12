@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T08:04:59Z",
+  "generatedAt": "2026-12-12T06:46:05Z",
   "sources": [
     {
       "name": "Printables",
@@ -46,8 +46,8 @@
   "stats": {
     "totalModels": 126,
     "polledRaw": 129,
-    "cacheHits": 108,
-    "imagesDownloaded": 21,
+    "cacheHits": 129,
+    "imagesDownloaded": 0,
     "skippedSingleColor": 6,
     "imageErrors": 0,
     "adapterErrors": 0
@@ -64,7 +64,7 @@
       "creatorUrl": "https://www.printables.com/@OndrejStritesky",
       "attribution": "Ondrej Striteský on Printables",
       "likes": 2225,
-      "downloads": 11464,
+      "downloads": 11468,
       "popularityScore": 813.0,
       "colorCount": 5,
       "colors": [
@@ -109,8 +109,8 @@
       "creator": "C3D",
       "creatorUrl": "https://www.printables.com/@Shamanec_493218",
       "attribution": "C3D on Printables",
-      "likes": 1730,
-      "downloads": 4450,
+      "likes": 1731,
+      "downloads": 4453,
       "popularityScore": 771.7,
       "colorCount": 3,
       "colors": [
@@ -146,7 +146,7 @@
       "creatorUrl": "https://www.printables.com/@DonMatis",
       "attribution": "Don Matis on Printables",
       "likes": 1429,
-      "downloads": 5993,
+      "downloads": 5995,
       "popularityScore": 770.2,
       "colorCount": 4,
       "colors": [
@@ -187,7 +187,7 @@
       "creatorUrl": "https://www.printables.com/@PRIYANKJHA_604859",
       "attribution": "PRIYANK JHA on Printables",
       "likes": 1053,
-      "downloads": 6126,
+      "downloads": 6127,
       "popularityScore": 757.6,
       "colorCount": 3,
       "colors": [
@@ -223,7 +223,7 @@
       "creatorUrl": "https://www.printables.com/@StephenLaveda_686551",
       "attribution": "Steve from HueForge on Printables",
       "likes": 819,
-      "downloads": 7331,
+      "downloads": 7332,
       "popularityScore": 756.3,
       "colorCount": 4,
       "colors": [
@@ -263,9 +263,9 @@
       "creator": "Kitus3D",
       "creatorUrl": "https://www.printables.com/@Marcos_1562493",
       "attribution": "Kitus3D on Printables",
-      "likes": 1198,
-      "downloads": 3725,
-      "popularityScore": 747.0,
+      "likes": 1199,
+      "downloads": 3742,
+      "popularityScore": 747.2,
       "colorCount": 5,
       "colors": [
         {
@@ -310,7 +310,7 @@
       "creatorUrl": "https://www.printables.com/@iczfirz",
       "attribution": "iczfirz on Printables",
       "likes": 1043,
-      "downloads": 3419,
+      "downloads": 3420,
       "popularityScore": 737.4,
       "colorCount": 6,
       "colors": [
@@ -362,8 +362,8 @@
       "creatorUrl": "https://www.printables.com/@XavierFaraudo",
       "attribution": "Xavier Faraudo on Printables",
       "likes": 745,
-      "downloads": 5168,
-      "popularityScore": 737.0,
+      "downloads": 5171,
+      "popularityScore": 737.1,
       "colorCount": 6,
       "colors": [
         {
@@ -413,7 +413,7 @@
       "creatorUrl": "https://www.printables.com/@BamingoDesign",
       "attribution": "Bamingo Design on Printables",
       "likes": 1027,
-      "downloads": 2651,
+      "downloads": 2654,
       "popularityScore": 729.9,
       "colorCount": 4,
       "colors": [
@@ -454,8 +454,8 @@
       "creatorUrl": "https://www.printables.com/@WiggleWorks_4212202",
       "attribution": "WiggleWorks on Printables",
       "likes": 553,
-      "downloads": 4594,
-      "popularityScore": 721.2,
+      "downloads": 4602,
+      "popularityScore": 721.3,
       "colorCount": 4,
       "colors": [
         {
@@ -495,7 +495,7 @@
       "creatorUrl": "https://www.printables.com/@Bendermk6",
       "attribution": "Bendermk6 on Printables",
       "likes": 563,
-      "downloads": 4150,
+      "downloads": 4152,
       "popularityScore": 717.2,
       "colorCount": 6,
       "colors": [
@@ -583,7 +583,7 @@
       "creatorUrl": "https://www.printables.com/@VisualReversal",
       "attribution": "VisualReversal on Printables",
       "likes": 785,
-      "downloads": 1955,
+      "downloads": 1957,
       "popularityScore": 707.4,
       "colorCount": 5,
       "colors": [
@@ -630,8 +630,8 @@
       "creatorUrl": "https://www.printables.com/@Deltree3D",
       "attribution": "Deltree3D on Printables",
       "likes": 321,
-      "downloads": 4561,
-      "popularityScore": 705.2,
+      "downloads": 4562,
+      "popularityScore": 705.3,
       "colorCount": 5,
       "colors": [
         {
@@ -676,7 +676,7 @@
       "creatorUrl": "https://www.printables.com/@IanSmalley_916555",
       "attribution": "Ian Smalley on Printables",
       "likes": 694,
-      "downloads": 2300,
+      "downloads": 2301,
       "popularityScore": 705.0,
       "colorCount": 4,
       "colors": [
@@ -716,9 +716,9 @@
       "creator": "3DPrintDogs",
       "creatorUrl": "https://www.printables.com/@3DPrintDogs",
       "attribution": "3DPrintDogs on Printables",
-      "likes": 576,
-      "downloads": 2972,
-      "popularityScore": 704.5,
+      "likes": 577,
+      "downloads": 2973,
+      "popularityScore": 704.6,
       "colorCount": 6,
       "colors": [
         {
@@ -768,8 +768,8 @@
       "creatorUrl": "https://www.printables.com/@Extrutim",
       "attribution": "Extrutim on Printables",
       "likes": 362,
-      "downloads": 3964,
-      "popularityScore": 700.8,
+      "downloads": 3970,
+      "popularityScore": 700.9,
       "colorCount": 6,
       "colors": [
         {
@@ -819,9 +819,9 @@
       "creator": "EndK7",
       "creatorUrl": "https://www.printables.com/@EndK7",
       "attribution": "EndK7 on Printables",
-      "likes": 521,
-      "downloads": 2645,
-      "popularityScore": 695.8,
+      "likes": 522,
+      "downloads": 2649,
+      "popularityScore": 696.0,
       "colorCount": 6,
       "colors": [
         {
@@ -918,7 +918,7 @@
       "creatorUrl": "https://www.printables.com/@Rainer_6508",
       "attribution": "Rainer on Printables",
       "likes": 463,
-      "downloads": 2548,
+      "downloads": 2549,
       "popularityScore": 689.4,
       "colorCount": 6,
       "colors": [
@@ -970,7 +970,7 @@
       "creatorUrl": "https://www.printables.com/@Deltree3D",
       "attribution": "Deltree3D on Printables",
       "likes": 344,
-      "downloads": 2436,
+      "downloads": 2437,
       "popularityScore": 675.9,
       "colorCount": 5,
       "colors": [
@@ -1016,7 +1016,7 @@
       "creatorUrl": "https://www.printables.com/@iczfirz",
       "attribution": "iczfirz on Printables",
       "likes": 308,
-      "downloads": 1679,
+      "downloads": 1680,
       "popularityScore": 656.3,
       "colorCount": 6,
       "colors": [
@@ -1115,7 +1115,7 @@
       "creatorUrl": "https://www.printables.com/@EndK7",
       "attribution": "EndK7 on Printables",
       "likes": 244,
-      "downloads": 1772,
+      "downloads": 1774,
       "popularityScore": 649.4,
       "colorCount": 6,
       "colors": [
@@ -1243,7 +1243,7 @@
       "creatorUrl": "https://www.printables.com/@PetrSlachta_296224",
       "attribution": "Petr Šlachta on Printables",
       "likes": 235,
-      "downloads": 504,
+      "downloads": 505,
       "popularityScore": 607.2,
       "colorCount": 4,
       "colors": [
@@ -1284,8 +1284,8 @@
       "creatorUrl": "https://www.printables.com/@BotanyChic",
       "attribution": "Botany Chic on Printables",
       "likes": 182,
-      "downloads": 800,
-      "popularityScore": 606.3,
+      "downloads": 802,
+      "popularityScore": 606.4,
       "colorCount": 5,
       "colors": [
         {
@@ -1371,8 +1371,8 @@
       "creatorUrl": "https://www.printables.com/@SkySkypc_416958",
       "attribution": "Sky Skypc on Printables",
       "likes": 132,
-      "downloads": 901,
-      "popularityScore": 597.3,
+      "downloads": 902,
+      "popularityScore": 597.4,
       "colorCount": 4,
       "colors": [
         {
@@ -1448,8 +1448,8 @@
       "creatorUrl": "https://www.printables.com/@luckyboi_380639",
       "attribution": "lucky boi on Printables",
       "likes": 79,
-      "downloads": 998,
-      "popularityScore": 586.1,
+      "downloads": 1001,
+      "popularityScore": 586.3,
       "colorCount": 6,
       "colors": [
         {
@@ -1545,7 +1545,7 @@
       "creatorUrl": "https://www.printables.com/@DukeDoks",
       "attribution": "Duke Doks on Printables",
       "likes": 142,
-      "downloads": 407,
+      "downloads": 408,
       "popularityScore": 573.6,
       "colorCount": 4,
       "colors": [
@@ -1678,8 +1678,8 @@
       "creatorUrl": "https://www.printables.com/@FlexiMania",
       "attribution": "FlexiMania on Printables",
       "likes": 95,
-      "downloads": 608,
-      "popularityScore": 568.2,
+      "downloads": 609,
+      "popularityScore": 568.3,
       "colorCount": 6,
       "colors": [
         {
@@ -1729,8 +1729,8 @@
       "creatorUrl": "https://www.printables.com/@Arekseon_380668",
       "attribution": "Arekseon on Printables",
       "likes": 61,
-      "downloads": 731,
-      "popularityScore": 562.5,
+      "downloads": 732,
+      "popularityScore": 562.6,
       "colorCount": 4,
       "colors": [
         {
@@ -2034,8 +2034,8 @@
       "creatorUrl": "https://www.printables.com/@luckyboi_380639",
       "attribution": "lucky boi on Printables",
       "likes": 62,
-      "downloads": 576,
-      "popularityScore": 550.8,
+      "downloads": 578,
+      "popularityScore": 551.0,
       "colorCount": 6,
       "colors": [
         {
@@ -2121,8 +2121,8 @@
       "creatorUrl": "https://www.printables.com/@chylld",
       "attribution": "chylld on Printables",
       "likes": 75,
-      "downloads": 491,
-      "popularityScore": 550.2,
+      "downloads": 492,
+      "popularityScore": 550.3,
       "colorCount": 5,
       "colors": [
         {
@@ -2219,8 +2219,8 @@
       "creatorUrl": "https://www.printables.com/@Deltree3D",
       "attribution": "Deltree3D on Printables",
       "likes": 61,
-      "downloads": 493,
-      "popularityScore": 542.9,
+      "downloads": 494,
+      "popularityScore": 543.0,
       "colorCount": 6,
       "colors": [
         {
@@ -2270,8 +2270,8 @@
       "creatorUrl": "https://www.printables.com/@WiggleWorks_4212202",
       "attribution": "WiggleWorks on Printables",
       "likes": 53,
-      "downloads": 528,
-      "popularityScore": 541.7,
+      "downloads": 529,
+      "popularityScore": 541.8,
       "colorCount": 4,
       "colors": [
         {
@@ -2311,8 +2311,8 @@
       "creatorUrl": "https://www.printables.com/@luckyboi_380639",
       "attribution": "lucky boi on Printables",
       "likes": 57,
-      "downloads": 482,
-      "popularityScore": 539.5,
+      "downloads": 483,
+      "popularityScore": 539.6,
       "colorCount": 5,
       "colors": [
         {
@@ -2444,8 +2444,8 @@
       "creatorUrl": "https://www.printables.com/@Oak_89017",
       "attribution": "Oak on Printables",
       "likes": 64,
-      "downloads": 397,
-      "popularityScore": 535.2,
+      "downloads": 398,
+      "popularityScore": 535.3,
       "colorCount": 3,
       "colors": [
         {
@@ -2859,8 +2859,8 @@
       "creatorUrl": "https://www.printables.com/@SFS_1811933",
       "attribution": "SFS on Printables",
       "likes": 23,
-      "downloads": 469,
-      "popularityScore": 515.0,
+      "downloads": 471,
+      "popularityScore": 515.3,
       "colorCount": 5,
       "colors": [
         {
@@ -3506,8 +3506,8 @@
       "creatorUrl": "https://www.printables.com/@mach3d_741750",
       "attribution": "mach3d on Printables",
       "likes": 22,
-      "downloads": 240,
-      "popularityScore": 475.8,
+      "downloads": 241,
+      "popularityScore": 476.0,
       "colorCount": 2,
       "colors": [
         {
@@ -4178,8 +4178,8 @@
       "creatorUrl": "https://www.printables.com/@Dzip1_283447",
       "attribution": "Dzip1 on Printables",
       "likes": 26,
-      "downloads": 84,
-      "popularityScore": 440.7,
+      "downloads": 85,
+      "popularityScore": 441.0,
       "colorCount": 4,
       "colors": [
         {
@@ -4413,8 +4413,8 @@
       "creatorUrl": "https://www.printables.com/@EndK7",
       "attribution": "EndK7 on Printables",
       "likes": 20,
-      "downloads": 83,
-      "popularityScore": 427.3,
+      "downloads": 85,
+      "popularityScore": 428.1,
       "colorCount": 6,
       "colors": [
         {
@@ -4511,8 +4511,8 @@
       "creatorUrl": "https://www.printables.com/@donaspeed_306554",
       "attribution": "donaspeed on Printables",
       "likes": 21,
-      "downloads": 55,
-      "popularityScore": 418.1,
+      "downloads": 56,
+      "popularityScore": 418.6,
       "colorCount": 5,
       "colors": [
         {
@@ -4654,8 +4654,8 @@
       "creatorUrl": "https://www.printables.com/@zzzy",
       "attribution": "zzzy on Printables",
       "likes": 13,
-      "downloads": 51,
-      "popularityScore": 391.1,
+      "downloads": 52,
+      "popularityScore": 391.7,
       "colorCount": 5,
       "colors": [
         {
@@ -4792,8 +4792,8 @@
       "creatorUrl": "https://www.printables.com/@Marekp_1316151",
       "attribution": "MP3D-ART on Printables",
       "likes": 10,
-      "downloads": 58,
-      "popularityScore": 384.0,
+      "downloads": 59,
+      "popularityScore": 384.6,
       "colorCount": 5,
       "colors": [
         {
