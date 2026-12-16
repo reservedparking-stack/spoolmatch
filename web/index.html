@@ -21,7 +21,7 @@
         </div>
         <div>
           <h1 class="brand-title">SpoolMatch</h1>
-          <p class="brand-sub">Daily multicolor 3D catalog · fewest spool swaps first</p>
+          <p class="brand-sub">Popular multicolor 3D catalog · Color Matters vs. Any Colors · fewest swaps first</p>
         </div>
       </div>
 
@@ -99,20 +99,32 @@
     <!-- Smart 1-Swap Tip -->
     <section id="smart-swap-banner" class="tip-banner" aria-live="polite" hidden></section>
 
-    <!-- Category Navigation & Swap/Tolerance Filters (No manual search-launcher bar) -->
+    <!-- Category Navigation & Color Mode / Swap Filters (No manual search-launcher bar) -->
     <section class="browse-bar" aria-label="Browse Multicolor Categories">
       <nav id="category-tabs" class="category-tabs" aria-label="Model Categories"></nav>
 
       <div class="filter-toolbar">
+        <div class="filter-group" role="group" aria-label="Color requirement filter">
+          <button type="button" class="pill-btn pill-mode is-active" data-color-mode="all" title="Show all verified multicolor models">
+            All Multicolor <span class="pill-count" id="mode-count-all">0</span>
+          </button>
+          <button type="button" class="pill-btn pill-mode pill-mode-specific" data-color-mode="specific" title="Exact filament hues matter (characters, art, logos, seasonal)">
+            Color Matters <span class="pill-count" id="mode-count-specific">0</span>
+          </button>
+          <button type="button" class="pill-btn pill-mode pill-mode-any" data-color-mode="any" title="Genuinely multicolor, but works with any contrasting loaded spools">
+            Any Colors <span class="pill-count" id="mode-count-any">0</span>
+          </button>
+        </div>
+
         <div class="filter-group" role="group" aria-label="Spool swap filter">
-          <button type="button" class="pill-btn is-active" data-swap-filter="all">All Models</button>
+          <button type="button" class="pill-btn is-active" data-swap-filter="all">All Swaps</button>
           <button type="button" class="pill-btn" data-swap-filter="0">0 Swaps · Print Now</button>
           <button type="button" class="pill-btn" data-swap-filter="1">≤ 1 Swap</button>
           <button type="button" class="pill-btn" data-swap-filter="2">≤ 2 Swaps</button>
         </div>
 
         <div class="filter-group">
-          <label for="tolerance-select" class="printer-select-label">CIEDE2000 Match</label>
+          <label for="tolerance-select" class="printer-select-label">CIEDE2000</label>
           <select id="tolerance-select" class="select-control">
             <option value="15">Strict (ΔE ≤ 15)</option>
             <option value="22" selected>Balanced (ΔE ≤ 22)</option>

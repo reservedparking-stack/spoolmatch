@@ -85,6 +85,23 @@ class ColorExtractionTests(unittest.TestCase):
         self.assertTrue(res.is_multicolor)
         self.assertGreaterEqual(len(res.colors), 3)
 
+    def test_single_hue_plastic_shading_and_neutral_stone_are_rejected(self) -> None:
+        # 1) Single-hue glossy orange filament with dark shadow + bright highlight on white studio sweep
+        img_orange = Image.new("RGB", (180, 180), (246, 246, 246))
+        draw_o = ImageDraw.Draw(img_orange)
+        draw_o.rectangle((40, 40, 88, 140), fill=(182, 86, 20))   # Deep shadow orange
+        draw_o.rectangle((89, 40, 140, 140), fill=(242, 134, 48)) # Lit orange
+        res_o = extract_colors_from_image(img_orange, seed=41)
+        self.assertFalse(res_o.is_multicolor, f"Expected single-hue orange rejection, got {res_o.colors}")
+
+        # 2) Single-color grey stone print (mid grey + shadow dark grey) on green cutting mat
+        img_grey = Image.new("RGB", (180, 180), (50, 128, 92))
+        draw_g = ImageDraw.Draw(img_grey)
+        draw_g.rectangle((40, 40, 90, 140), fill=(95, 96, 98))
+        draw_g.rectangle((91, 40, 140, 140), fill=(158, 160, 162))
+        res_g = extract_colors_from_image(img_grey, seed=43)
+        self.assertFalse(res_g.is_multicolor, f"Expected monochrome stone shading rejection, got {res_g.colors}")
+
 
 if __name__ == "__main__":
     unittest.main()

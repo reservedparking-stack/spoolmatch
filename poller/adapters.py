@@ -30,11 +30,11 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
         "name": "Flexi & Articulated",
         "queries": [
             "multicolor flexi",
-            "flexi dragon",
-            "articulated dragon",
             "flexi ams",
+            "articulated multicolor",
+            "articulated mmu",
             "multicolor fidget",
-            "articulated toy",
+            "multicolor animal",
         ],
     },
     {
@@ -44,9 +44,9 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor desk organizer",
             "multicolor coaster",
             "multicolor gridfinity",
-            "multicolor phone stand",
             "multicolor box",
-            "multicolor pen holder",
+            "two color organizer",
+            "multicolor tray",
         ],
     },
     {
@@ -54,9 +54,9 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
         "name": "Gaming & Pop Culture",
         "queries": [
             "multicolor pokemon",
+            "ams pokemon",
             "multicolor mario",
-            "pokemon",
-            "super mario",
+            "multicolor zelda",
             "multicolor star wars",
             "multicolor gaming",
         ],
@@ -90,11 +90,11 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
         "name": "Tabletop & Minis",
         "queries": [
             "multicolor dice",
-            "catan",
-            "dice tower",
             "multicolor chess",
-            "board game organizer",
-            "tabletop miniature",
+            "multicolor catan",
+            "multicolor miniature",
+            "multicolor board game",
+            "mmu tabletop",
         ],
     },
     {
@@ -106,7 +106,7 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor badge",
             "multicolor bookmark",
             "multicolor tag",
-            "multicolor charm",
+            "ams keychain",
         ],
     },
     {
@@ -116,9 +116,9 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multi material tpu",
             "mmu multicolor",
             "multicolor ams",
-            "multi color print",
+            "filament swap",
             "color change",
-            "ams multicolor",
+            "dual color",
         ],
     },
 )
@@ -171,6 +171,11 @@ class RawModel:
     downloads: int
     published_at: str = ""
     materials: Tuple[str, ...] = field(default_factory=lambda: ("PLA",))
+    makes: int = 0
+    mmu: bool = False
+    summary: str = ""
+    tags: Tuple[str, ...] = field(default_factory=tuple)
+    file_names: Tuple[str, ...] = field(default_factory=tuple)
 
     @property
     def popularity_score(self) -> float:
@@ -323,8 +328,11 @@ class PrintablesAdapter(BaseAdapter):
           id
           name
           slug
+          summary
+          mmu
           likesCount
           downloadCount
+          makesCount
           datePublished
           user {
             handle
@@ -332,6 +340,12 @@ class PrintablesAdapter(BaseAdapter):
           }
           image {
             filePath
+          }
+          tags {
+            name
+          }
+          stls {
+            name
           }
         }
       }
@@ -401,6 +415,18 @@ class PrintablesAdapter(BaseAdapter):
                         if str(img_path).startswith(("http://", "https://"))
                         else f"{self.MEDIA_BASE}{str(img_path).lstrip('/')}"
                     )
+                    raw_tags = item.get("tags") if isinstance(item.get("tags"), list) else []
+                    tags = tuple(
+                        str(t.get("name") or "").strip()
+                        for t in raw_tags
+                        if isinstance(t, dict) and t.get("name")
+                    )
+                    raw_stls = item.get("stls") if isinstance(item.get("stls"), list) else []
+                    file_names = tuple(
+                        str(f.get("name") or "").strip()
+                        for f in raw_stls
+                        if isinstance(f, dict) and f.get("name")
+                    )
                     results.append(
                         RawModel(
                             id=model_id,
@@ -415,6 +441,11 @@ class PrintablesAdapter(BaseAdapter):
                             downloads=int(item.get("downloadCount") or 0),
                             published_at=str(item.get("datePublished") or ""),
                             materials=tuple(infer_materials(title, category_name)),
+                            makes=int(item.get("makesCount") or 0),
+                            mmu=bool(item.get("mmu")),
+                            summary=str(item.get("summary") or "").strip(),
+                            tags=tags,
+                            file_names=file_names,
                         )
                     )
                 if last_page_len < page_size:

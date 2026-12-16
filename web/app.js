@@ -382,6 +382,105 @@
     };
   }
 
+  /* ── Distinct Loaded Slot Detection & "Any Colors" Flexible Matching ──── */
+  function selectDistinctLoadedSlots(rackSlots, minDeltaE = 16.0) {
+    const n = rackSlots.length;
+    if (n === 0) return [];
+    const labs = rackSlots.map((s) => s.lab || hexToLab(s.hex));
+    const chosen = [0];
+    for (let i = 1; i < n; i++) {
+      let tooClose = false;
+      for (const cIdx of chosen) {
+        if (ciede2000(labs[i], labs[cIdx]) < minDeltaE) {
+          tooClose = true;
+          break;
+        }
+      }
+      if (!tooClose) chosen.push(i);
+    }
+    return chosen;
+  }
+
+  function inferFlexibleColorCount(modelColors, title) {
+    const t = String(title || "");
+    if (/\b(dual[\s\-]?colou?r|two[\s\-]?colou?r|2[\s\-]?colou?r|bi[\s\-]?colou?r|1\s+colou?r\s+change|chess|checkers)\b/i.test(t)) {
+      return 2;
+    }
+    if (/\b(tri[\s\-]?colou?r|three[\s\-]?colou?r|3[\s\-]?colou?r)\b/i.test(t)) {
+      return Math.min(3, Math.max(2, modelColors.length));
+    }
+    // Collage photos of color-flexible prints often show 5+ colorways; cap flexible spool need at 4
+    return Math.max(2, Math.min(4, modelColors.length));
+  }
+
+  function matchAnyColorsToRack(modelColors, rackSlots, title = "") {
+    const needed = inferFlexibleColorCount(modelColors, title);
+    const effectiveColors = modelColors.slice(0, needed);
+    const m = effectiveColors.length;
+    const distinctIndices = selectDistinctLoadedSlots(rackSlots, 16.0);
+    const available = distinctIndices.length;
+    const matchedCount = Math.min(m, available);
+    const swapsNeeded = Math.max(0, m - matchedCount);
+
+    // Pair each model color channel with the closest unused contrasting loaded slot
+    const remaining = distinctIndices.slice();
+    const assignments = effectiveColors.map((mc) => {
+      if (remaining.length === 0) {
+        return {
+          modelColor: mc,
+          slotIndex: -1,
+          matched: false,
+          flexible: true,
+          deltaE: 99.0
+        };
+      }
+      const mLab = mc.lab || hexToLab(mc.hex);
+      let bestPos = 0;
+      let bestDe = Infinity;
+      for (let k = 0; k < remaining.length; k++) {
+        const sIdx = remaining[k];
+        const sLab = rackSlots[sIdx].lab || hexToLab(rackSlots[sIdx].hex);
+        const de = ciede2000(mLab, sLab);
+        if (de < bestDe) {
+          bestDe = de;
+          bestPos = k;
+        }
+      }
+      const chosenSlot = remaining.splice(bestPos, 1)[0];
+      return {
+        modelColor: mc,
+        slotIndex: chosenSlot,
+        matched: true,
+        flexible: true,
+        deltaE: bestDe
+      };
+    });
+
+    return {
+      swapsNeeded,
+      matchedCount,
+      totalColors: m,
+      distinctLoaded: available,
+      exceedsCapacity: m > rackSlots.length,
+      avgDeltaE: 0,
+      totalDeltaE: 0,
+      assignments,
+      colorMode: "any",
+      isFlexible: true
+    };
+  }
+
+  function matchModelToRack(model, enrichedSlots, tolerance) {
+    if (model && model.colorMode === "any") {
+      return matchAnyColorsToRack(model.colors, enrichedSlots, model.title);
+    }
+    return {
+      ...matchColorsToRack(model.colors, enrichedSlots, tolerance),
+      colorMode: "specific",
+      isFlexible: false
+    };
+  }
+
   /* ── App State & Persistence ───────────────────────────────────────────── */
   const STORAGE_KEY = "spoolmatch_state_v1";
   const PAGE_SIZE = 36;
@@ -391,6 +490,7 @@
     slots: QUICK_RACKS["u1-starter"].map((s) => ({ ...s })),
     selectedSlot: 0,
     activeCategory: "All",
+    colorModeFilter: "all",
     swapFilter: "all",
     tolerance: 22,
     visibleCount: PAGE_SIZE,
@@ -526,9 +626,12 @@
 
   function buildModelOrcaMap(title, match) {
     const prof = getProfile();
+    const modeNote = match.isFlexible
+      ? `Mode: Any Colors (color-flexible — assign any ${match.totalColors} contrasting loaded spools)`
+      : `Mode: Color Matters | Avg ΔE2000: ${match.avgDeltaE < 90 ? match.avgDeltaE.toFixed(1) : "n/a"}`;
     const lines = [
       `=== ${prof.slicerName} Map: ${title} ===`,
-      `Printer: ${prof.name} | Swaps Needed: ${match.swapsNeeded} | Avg ΔE2000: ${match.avgDeltaE < 90 ? match.avgDeltaE.toFixed(1) : "n/a"}`
+      `Printer: ${prof.name} | Swaps Needed: ${match.swapsNeeded} | ${modeNote}`
     ];
     const usedSlots = new Set(match.assignments.filter((a) => a.matched).map((a) => a.slotIndex));
     let swapCursor = 0;
@@ -538,9 +641,15 @@
       const pctText = mc.pct ? ` (${mc.pct}%)` : "";
       if (a.matched) {
         const slot = state.slots[a.slotIndex];
-        lines.push(
-          `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> ${prof.slotLabel(a.slotIndex)} (${prof.slotPosition(a.slotIndex)}: ${slot.name}, ΔE ${a.deltaE.toFixed(1)})`
-        );
+        if (match.isFlexible) {
+          lines.push(
+            `Channel ${idx + 1} (any contrasting${pctText}): -> ${prof.slotLabel(a.slotIndex)} (${prof.slotPosition(a.slotIndex)}: ${slot.name} ${slot.hex})`
+          );
+        } else {
+          lines.push(
+            `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> ${prof.slotLabel(a.slotIndex)} (${prof.slotPosition(a.slotIndex)}: ${slot.name}, ΔE ${a.deltaE.toFixed(1)})`
+          );
+        }
       } else {
         // Recommend an unused slot if available
         let targetSlot = -1;
@@ -552,11 +661,16 @@
             break;
           }
         }
-        const nearSw = nearestOfficialSwatch(mc.hex, COLOR_SWATCHES).swatch;
-        const targetLabel = targetSlot >= 0 ? `Load into ${prof.slotLabel(targetSlot)} (${prof.slotPosition(targetSlot)})` : "Exceeds toolhead count (pause/swap)";
-        lines.push(
-          `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> SWAP (${targetLabel}; closest color: ${nearSw.name} ${nearSw.hex})`
-        );
+        if (match.isFlexible) {
+          const targetLabel = targetSlot >= 0 ? `Load contrasting spool into ${prof.slotLabel(targetSlot)} (${prof.slotPosition(targetSlot)})` : "Exceeds toolhead count (pause/swap)";
+          lines.push(`Channel ${idx + 1} (extra contrasting color): -> SWAP (${targetLabel})`);
+        } else {
+          const nearSw = nearestOfficialSwatch(mc.hex, COLOR_SWATCHES).swatch;
+          const targetLabel = targetSlot >= 0 ? `Load into ${prof.slotLabel(targetSlot)} (${prof.slotPosition(targetSlot)})` : "Exceeds toolhead count (pause/swap)";
+          lines.push(
+            `Color ${idx + 1}: ${mc.name || mc.hex} ${mc.hex}${pctText} -> SWAP (${targetLabel}; closest color: ${nearSw.name} ${nearSw.hex})`
+          );
+        }
       }
     });
     return lines.join("\n");
@@ -566,10 +680,10 @@
   function evaluateCatalog(rackSlots = state.slots, tolerance = state.tolerance) {
     const enriched = enrichSlots(rackSlots);
     return state.models.map((model) => {
-      const match = matchColorsToRack(model.colors, enriched, tolerance);
+      const match = matchModelToRack(model, enriched, tolerance);
       const popNorm = Math.min(1, Number(model.popularityScore || 0) / 1000);
-      const colorQuality = Math.max(0, 1 - match.avgDeltaE / 40);
-      const rankScore = popNorm * 0.62 + colorQuality * 0.38;
+      const colorQuality = match.isFlexible ? 0.5 : Math.max(0, 1 - match.avgDeltaE / 40);
+      const rankScore = match.isFlexible ? popNorm : popNorm * 0.62 + colorQuality * 0.38;
       return { model, match, rankScore };
     });
   }
@@ -582,6 +696,10 @@
       if (a.match.exceedsCapacity !== b.match.exceedsCapacity) {
         return a.match.exceedsCapacity ? 1 : -1;
       }
+      // Among 0-swap models in "All Multicolor", showcase exact Color Matters matches ahead of Any Colors
+      if (a.match.swapsNeeded === 0 && a.match.isFlexible !== b.match.isFlexible) {
+        return a.match.isFlexible ? 1 : -1;
+      }
       if (Math.abs(b.rankScore - a.rankScore) > 1e-6) {
         return b.rankScore - a.rankScore;
       }
@@ -590,10 +708,12 @@
   }
 
   function computeSmartOneSwapTip(currentRanked) {
-    const scoped =
+    // Only evaluate Color Matters (specific-hue) prints — swapping hues unlocks exact-color models
+    const scoped = (
       state.activeCategory === "All"
         ? currentRanked
-        : currentRanked.filter((e) => e.model.category === state.activeCategory);
+        : currentRanked.filter((e) => e.model.category === state.activeCategory)
+    ).filter((e) => e.model.colorMode !== "any");
 
     if (scoped.length === 0) return null;
 
@@ -665,10 +785,16 @@
   }
 
   /* ── Swap-Minimizing Print Queue Optimizer ─────────────────────────────── */
-  function transitionRackForModel(rackHexes, modelColors, threshold, futureColorHexes) {
+  function transitionRackForModel(rackHexes, model, threshold, futureColorHexes) {
     const slotsObj = rackHexes.map((hex) => ({ hex, lab: hexToLab(hex) }));
-    const match = matchColorsToRack(modelColors, slotsObj, threshold);
+    const match = matchModelToRack(model, slotsObj, threshold);
     const nextRack = rackHexes.slice();
+
+    // Any-Color models with enough contrasting loaded spools require 0 swaps and keep the rack intact
+    if (match.isFlexible && match.swapsNeeded === 0) {
+      return { swaps: 0, nextRack, swapActions: [], match };
+    }
+
     const matchedSlots = new Set(match.assignments.filter((a) => a.matched).map((a) => a.slotIndex));
     const swapActions = [];
 
@@ -678,7 +804,7 @@
       if (!matchedSlots.has(i)) candidateVictimSlots.push(i);
     }
 
-    // Score each unused slot by how many future queued models need it (replace least-needed slots first!)
+    // Score each unused slot by how many future color-specific queued models need it (replace least-needed slots first!)
     candidateVictimSlots.sort((iA, iB) => {
       const labA = hexToLab(nextRack[iA]);
       const labB = hexToLab(nextRack[iB]);
@@ -694,21 +820,32 @@
 
     missing.forEach((miss, idx) => {
       const victimSlot = candidateVictimSlots[idx];
+      let targetHex = miss.modelColor.hex;
+      let targetName = miss.modelColor.name || nearestOfficialSwatch(miss.modelColor.hex).swatch.name;
+      if (match.isFlexible) {
+        // Pick a contrasting color swatch not already in nextRack
+        const curLabs = nextRack.map((h) => hexToLab(h));
+        const alt = COLOR_SWATCHES.find((sw) => curLabs.every((l) => ciede2000(hexToLab(sw.hex), l) >= 18.0));
+        if (alt) {
+          targetHex = alt.hex;
+          targetName = `${alt.name} (any contrasting)`;
+        }
+      }
       if (victimSlot !== undefined) {
         const oldHex = nextRack[victimSlot];
-        nextRack[victimSlot] = miss.modelColor.hex;
+        nextRack[victimSlot] = targetHex;
         swapActions.push({
           slotIndex: victimSlot,
           fromHex: oldHex,
-          toHex: miss.modelColor.hex,
-          toName: miss.modelColor.name || nearestOfficialSwatch(miss.modelColor.hex).swatch.name
+          toHex: targetHex,
+          toName: targetName
         });
       } else {
         swapActions.push({
           slotIndex: -1,
           fromHex: null,
-          toHex: miss.modelColor.hex,
-          toName: miss.modelColor.name || miss.modelColor.hex
+          toHex: targetHex,
+          toName: targetName
         });
       }
     });
@@ -723,9 +860,11 @@
     for (let i = 0; i < modelsInOrder.length; i++) {
       const futureColors = [];
       for (let j = i + 1; j < modelsInOrder.length; j++) {
-        modelsInOrder[j].colors.forEach((c) => futureColors.push(c.hex));
+        if (modelsInOrder[j].colorMode !== "any") {
+          modelsInOrder[j].colors.forEach((c) => futureColors.push(c.hex));
+        }
       }
-      const res = transitionRackForModel(rack, modelsInOrder[i].colors, threshold, futureColors);
+      const res = transitionRackForModel(rack, modelsInOrder[i], threshold, futureColors);
       totalSwaps += res.swaps;
       steps.push({
         model: modelsInOrder[i],
@@ -768,9 +907,11 @@
           if (used[i]) continue;
           const futureColors = [];
           for (let j = 0; j < queuedModels.length; j++) {
-            if (!used[j] && j !== i) queuedModels[j].colors.forEach((c) => futureColors.push(c.hex));
+            if (!used[j] && j !== i && queuedModels[j].colorMode !== "any") {
+              queuedModels[j].colors.forEach((c) => futureColors.push(c.hex));
+            }
           }
-          const t = transitionRackForModel(currentRack, queuedModels[i].colors, state.tolerance, futureColors);
+          const t = transitionRackForModel(currentRack, queuedModels[i], state.tolerance, futureColors);
           rem.push({ idx: i, t });
         }
         rem.sort((a, b) => a.t.swaps - b.t.swaps);
@@ -804,9 +945,11 @@
       for (let i = 0; i < remaining.length; i++) {
         const futureColors = [];
         for (let j = 0; j < remaining.length; j++) {
-          if (j !== i) remaining[j].colors.forEach((c) => futureColors.push(c.hex));
+          if (j !== i && remaining[j].colorMode !== "any") {
+            remaining[j].colors.forEach((c) => futureColors.push(c.hex));
+          }
         }
-        const t = transitionRackForModel(rack, remaining[i].colors, state.tolerance, futureColors);
+        const t = transitionRackForModel(rack, remaining[i], state.tolerance, futureColors);
         if (!bestTrans || t.swaps < bestTrans.swaps) {
           bestTrans = t;
           bestIdx = i;
@@ -948,8 +1091,8 @@
           </span>
         </div>
         <div class="tip-copy">
-          Unlocks <strong>+${tip.netGain} zero-swap print${tip.netGain === 1 ? "" : "s"}</strong>
-          (${tip.newZeroCount} total ready)${examples ? ` — incl. ${examples}` : ""}
+          Unlocks <strong>+${tip.netGain} Color Matters zero-swap print${tip.netGain === 1 ? "" : "s"}</strong>
+          (${tip.newZeroCount} exact ready)${examples ? ` — incl. ${examples}` : ""}
         </div>
       </div>
       <button type="button" id="apply-smart-swap-btn" class="btn btn-sm btn-accent">Apply 1-Swap</button>
@@ -964,14 +1107,35 @@
     });
   }
 
+  function renderModeCounts(ranked) {
+    const inCat =
+      state.activeCategory === "All"
+        ? ranked
+        : ranked.filter((e) => e.model.category === state.activeCategory);
+    const specificCount = inCat.filter((e) => e.model.colorMode !== "any").length;
+    const anyCount = inCat.filter((e) => e.model.colorMode === "any").length;
+    const elAll = document.getElementById("mode-count-all");
+    const elSpec = document.getElementById("mode-count-specific");
+    const elAny = document.getElementById("mode-count-any");
+    if (elAll) elAll.textContent = String(inCat.length);
+    if (elSpec) elSpec.textContent = String(specificCount);
+    if (elAny) elAny.textContent = String(anyCount);
+  }
+
   function renderCategoryTabs(ranked) {
     const nav = document.getElementById("category-tabs");
     const categories = (state.catalog && state.catalog.categories) || [];
     const tabs = ["All", ...categories];
+    const modeScoped =
+      state.colorModeFilter === "all"
+        ? ranked
+        : ranked.filter((e) =>
+            state.colorModeFilter === "any" ? e.model.colorMode === "any" : e.model.colorMode !== "any"
+          );
 
     nav.innerHTML = tabs
       .map((cat) => {
-        const subset = cat === "All" ? ranked : ranked.filter((e) => e.model.category === cat);
+        const subset = cat === "All" ? modeScoped : modeScoped.filter((e) => e.model.category === cat);
         const zeroReady = subset.filter((e) => e.match.swapsNeeded === 0).length;
         const active = state.activeCategory === cat;
         return `
@@ -996,23 +1160,36 @@
         ? ranked
         : ranked.filter((e) => e.model.category === state.activeCategory);
 
+    if (state.colorModeFilter === "specific") {
+      filtered = filtered.filter((e) => e.model.colorMode !== "any");
+    } else if (state.colorModeFilter === "any") {
+      filtered = filtered.filter((e) => e.model.colorMode === "any");
+    }
+
     if (state.swapFilter !== "all") {
       const maxSwaps = Number(state.swapFilter);
       filtered = filtered.filter((e) => e.match.swapsNeeded <= maxSwaps);
     }
 
     const sorted = sortRankedModels(filtered);
-    const zeroCount = sorted.filter((e) => e.match.swapsNeeded === 0).length;
-    document.getElementById("catalog-summary").textContent =
-      `${sorted.length} models · ${zeroCount} ready (0 swaps)`;
+    const exactZero = sorted.filter((e) => e.match.swapsNeeded === 0 && !e.match.isFlexible).length;
+    const anyZero = sorted.filter((e) => e.match.swapsNeeded === 0 && e.match.isFlexible).length;
+    const totalZero = exactZero + anyZero;
+    if (state.colorModeFilter === "all") {
+      document.getElementById("catalog-summary").textContent =
+        `${sorted.length} models · ${totalZero} ready (${exactZero} exact · ${anyZero} any colors)`;
+    } else {
+      document.getElementById("catalog-summary").textContent =
+        `${sorted.length} models · ${totalZero} ready (0 swaps)`;
+    }
 
     if (sorted.length === 0) {
       pager.hidden = true;
       pager.innerHTML = "";
       grid.innerHTML = `
         <div class="empty-state" style="grid-column: 1 / -1;">
-          <strong>No models match this swap filter right now.</strong>
-          <p class="brand-sub" style="margin-top:0.35rem;">Try switching to "All Models", relaxing CIEDE2000 tolerance, or applying the Smart 1-Swap Tip above.</p>
+          <strong>No models match this filter right now.</strong>
+          <p class="brand-sub" style="margin-top:0.35rem;">Try switching to "All Multicolor" or "All Swaps", relaxing CIEDE2000 tolerance, or applying the Smart 1-Swap Tip above.</p>
         </div>
       `;
       return;
@@ -1022,16 +1199,46 @@
 
     grid.innerHTML = visibleSlice
       .map(({ model, match }) => {
-        const badgeClass =
-          match.swapsNeeded === 0 ? "is-zero" : match.swapsNeeded === 1 ? "is-one" : "is-many";
-        const badgeText =
-          match.swapsNeeded === 0
-            ? "0 Swaps · Print Now"
-            : `${match.swapsNeeded} Swap${match.swapsNeeded === 1 ? "" : "s"}`;
+        let badgeClass = "is-many";
+        let badgeText = `${match.swapsNeeded} Swaps`;
+
+        if (match.isFlexible) {
+          if (match.swapsNeeded === 0) {
+            badgeClass = "is-flexible";
+            badgeText = `Any ${match.totalColors} Colors · 0 Swaps`;
+          } else {
+            badgeClass = match.swapsNeeded === 1 ? "is-one" : "is-many";
+            badgeText = `Need +${match.swapsNeeded} Contrasting`;
+          }
+        } else if (match.swapsNeeded === 0) {
+          badgeClass = "is-zero";
+          badgeText = "Exact Match · 0 Swaps";
+        } else if (match.swapsNeeded === 1) {
+          badgeClass = "is-one";
+          badgeText = "1 Swap";
+        }
 
         const colorPills = match.assignments
           .map((a) => {
             const mc = a.modelColor;
+            if (match.isFlexible) {
+              if (a.matched) {
+                const slot = state.slots[a.slotIndex];
+                return `
+                  <span class="match-pill is-flexible" title="Color-flexible: prints with your loaded ${escapeHtml(prof.slotLabel(a.slotIndex))} (${escapeHtml(slot.name)} ${escapeHtml(slot.hex)})">
+                    <span class="match-dot" style="background:${escapeHtml(slot.hex)}"></span>
+                    <span>${escapeHtml(prof.slotLabel(a.slotIndex))}</span>
+                    <span>${escapeHtml(slot.name)}</span>
+                  </span>
+                `;
+              }
+              return `
+                <span class="match-pill is-swap" title="Needs another distinct contrasting spool loaded">
+                  <span class="match-dot" style="background:${escapeHtml(mc.hex)}"></span>
+                  <span>+1 COLOR</span>
+                </span>
+              `;
+            }
             if (a.matched) {
               return `
                 <span class="match-pill is-matched" title="Matched to ${escapeHtml(prof.slotLabel(a.slotIndex))} (ΔE2000 ${a.deltaE.toFixed(1)})">
@@ -1050,6 +1257,14 @@
           })
           .join("");
 
+        const modeBadgeHtml = match.isFlexible
+          ? '<span class="mode-badge is-any" title="Genuinely multicolor, but any contrasting loaded spools work">Any Colors</span>'
+          : '<span class="mode-badge is-specific" title="Specific filament hues define this design">Color Matters</span>';
+
+        const kickerRightText = match.isFlexible
+          ? `Uses any ${match.totalColors} contrasting spools`
+          : `${match.matchedCount}/${match.totalColors} match · avg ΔE ${match.avgDeltaE < 90 ? match.avgDeltaE.toFixed(1) : "—"}`;
+
         const isQueued = queueSet.has(model.id);
         const overflowHtml = match.exceedsCapacity
           ? `<div class="overflow-warning">${model.colors.length} colors detected · exceeds ${state.slots.length} ${escapeHtml(prof.name)} slots</div>`
@@ -1066,15 +1281,18 @@
             </a>
             <div class="card-body">
               <div class="card-kicker">
-                <span class="card-cat-tag">${escapeHtml(model.category)}</span>
-                <span class="card-de-tag">${match.matchedCount}/${match.totalColors} match · avg ΔE ${match.avgDeltaE < 90 ? match.avgDeltaE.toFixed(1) : "—"}</span>
+                <span class="card-kicker-left">
+                  <span class="card-cat-tag">${escapeHtml(model.category)}</span>
+                  ${modeBadgeHtml}
+                </span>
+                <span class="card-de-tag">${kickerRightText}</span>
               </div>
               <h2 class="card-title">
                 <a href="${escapeHtml(model.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(model.title)}</a>
               </h2>
               <div class="card-creator">
                 <a href="${escapeHtml(model.creatorUrl || model.url)}" target="_blank" rel="noopener noreferrer">by ${escapeHtml(model.creator)}</a>
-                <span class="card-metrics" title="Likes, downloads, and popularity score">
+                <span class="card-metrics" title="Likes and downloads">
                   <span>♥ ${formatCompactNum(model.likes)}</span>
                   <span>⬇ ${formatCompactNum(model.downloads)}</span>
                 </span>
@@ -1125,6 +1343,7 @@
   function renderAll() {
     renderRack();
     const ranked = evaluateCatalog();
+    renderModeCounts(ranked);
     renderCategoryTabs(ranked);
     renderSmartTip(computeSmartOneSwapTip(ranked));
     renderCatalogGrid(ranked);
@@ -1154,7 +1373,9 @@
       .map((step, idx) => {
         const swapText =
           step.swaps === 0
-            ? "0 swaps — print immediately with current loaded spools"
+            ? step.model.colorMode === "any"
+              ? "0 swaps (Any Colors) — uses your currently loaded contrasting spools"
+              : "0 swaps — print immediately with current loaded spools"
             : step.swapActions
                 .map((act) =>
                   act.slotIndex >= 0
@@ -1169,6 +1390,7 @@
               <div class="filter-group">
                 <span class="queue-step-num">#${idx + 1}</span>
                 <a href="${escapeHtml(step.model.url)}" target="_blank" rel="noopener noreferrer"><strong>${escapeHtml(step.model.title)}</strong></a>
+                <span class="mode-badge ${step.model.colorMode === "any" ? "is-any" : "is-specific"}">${step.model.colorMode === "any" ? "Any Colors" : "Color Matters"}</span>
                 <span class="brand-sub">(${escapeHtml(step.model.category)})</span>
               </div>
               <button type="button" class="btn btn-sm" data-remove-queue="${escapeHtml(step.model.id)}">Remove</button>
@@ -2072,6 +2294,18 @@
       renderAll();
     });
 
+    // Color Mode filter pills (All Multicolor / Color Matters / Any Colors)
+    document.querySelectorAll("[data-color-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.colorModeFilter = btn.dataset.colorMode;
+        state.visibleCount = PAGE_SIZE;
+        document.querySelectorAll("[data-color-mode]").forEach((b) => {
+          b.classList.toggle("is-active", b === btn);
+        });
+        renderAll();
+      });
+    });
+
     // Swap filter pills
     document.querySelectorAll("[data-swap-filter]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2098,7 +2332,7 @@
       if (copyBtn) {
         const model = state.models.find((m) => m.id === copyBtn.dataset.copyModel);
         if (!model) return;
-        const match = matchColorsToRack(model.colors, enrichSlots(state.slots), state.tolerance);
+        const match = matchModelToRack(model, enrichSlots(state.slots), state.tolerance);
         copyText(buildModelOrcaMap(model.title, match), `Copied ${getProfile().slicerName} map!`);
         return;
       }
@@ -2265,8 +2499,10 @@
 
       const activeSources = (data.sources || []).filter((s) => s.active).map((s) => s.name).join(", ");
       const updated = data.generatedAt ? new Date(data.generatedAt).toUTCString() : "today";
+      const specCount = state.models.filter((m) => m.colorMode !== "any").length;
+      const anyCount = state.models.length - specCount;
       document.getElementById("footer-meta").textContent =
-        `SpoolMatch · ${state.models.length} multicolor models indexed (${activeSources || "Printables"}) · Last polled ${updated}`;
+        `SpoolMatch · ${state.models.length} popular multicolor models (${specCount} Color Matters · ${anyCount} Any Colors · ${activeSources || "Printables"}) · Last polled ${updated}`;
     } catch (err) {
       document.getElementById("model-grid").innerHTML = `
         <div class="empty-state" style="grid-column: 1 / -1;">

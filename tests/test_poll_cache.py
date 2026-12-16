@@ -73,13 +73,14 @@ class IncrementalCacheTests(unittest.TestCase):
                 id="printables:101",
                 source="Printables",
                 category="Flexi & Articulated",
-                title="Single Color Green Frog",
+                title="AMS Green Frog (Monocolor Photo)",
                 url="https://www.printables.com/model/101-single",
                 thumbnail_url="https://media.printables.com/single-101.png",
                 creator="MakerTwo",
                 creator_url="https://www.printables.com/@MakerTwo",
                 likes=90,
                 downloads=400,
+                mmu=True,
             ),
         ]
 
@@ -99,6 +100,8 @@ class IncrementalCacheTests(unittest.TestCase):
             self.assertEqual(cat1["stats"]["totalModels"], 1)
             self.assertEqual(cat1["stats"]["skippedSingleColor"], 1)
             self.assertEqual(cat1["models"][0]["id"], "printables:100")
+            self.assertEqual(cat1["models"][0]["colorMode"], "specific")
+            self.assertTrue(cat1["models"][0]["verifiedMulticolor"])
             self.assertEqual(cat1["models"][0]["likes"], 120)
 
             # Run 2: same thumbnails, updated likes/downloads -> ZERO new image fetches!
@@ -135,6 +138,7 @@ class IncrementalCacheTests(unittest.TestCase):
             # Verify persisted JSON matches returned structure
             disk = json.loads(out_path.read_text(encoding="utf-8"))
             self.assertEqual(disk["models"][0]["id"], "printables:100")
+            self.assertEqual(disk["schemaVersion"], 2)
 
     def test_round_robin_balances_categories_under_image_budget(self) -> None:
         multi_png = _png_bytes(multicolor=True)
@@ -148,11 +152,11 @@ class IncrementalCacheTests(unittest.TestCase):
             {"id": "gaming-pop-culture", "name": "Gaming & Pop Culture", "queries": ["gaming"]},
         ]
         models = [
-            RawModel("p:1", "Printables", "Flexi & Articulated", "Flexi A", "https://ex/1", "https://ex/1.png", "A", "https://ex/a", 500, 2000),
-            RawModel("p:2", "Printables", "Flexi & Articulated", "Flexi B", "https://ex/2", "https://ex/2.png", "A", "https://ex/a", 400, 1500),
-            RawModel("p:3", "Printables", "Flexi & Articulated", "Flexi C", "https://ex/3", "https://ex/3.png", "A", "https://ex/a", 300, 1000),
-            RawModel("p:4", "Printables", "Gaming & Pop Culture", "Game A", "https://ex/4", "https://ex/4.png", "B", "https://ex/b", 600, 2500),
-            RawModel("p:5", "Printables", "Gaming & Pop Culture", "Game B", "https://ex/5", "https://ex/5.png", "B", "https://ex/b", 200, 900),
+            RawModel("p:1", "Printables", "Flexi & Articulated", "Multicolor Flexi Dragon A", "https://ex/1", "https://ex/1.png", "A", "https://ex/a", 500, 2000, mmu=True),
+            RawModel("p:2", "Printables", "Flexi & Articulated", "Multicolor Flexi Dragon B", "https://ex/2", "https://ex/2.png", "A", "https://ex/a", 400, 1500, mmu=True),
+            RawModel("p:3", "Printables", "Flexi & Articulated", "Multicolor Flexi Dragon C", "https://ex/3", "https://ex/3.png", "A", "https://ex/a", 300, 1000, mmu=True),
+            RawModel("p:4", "Printables", "Gaming & Pop Culture", "Multicolor Pokeball A", "https://ex/4", "https://ex/4.png", "B", "https://ex/b", 600, 2500, mmu=True),
+            RawModel("p:5", "Printables", "Gaming & Pop Culture", "Multicolor Mario Block B", "https://ex/5", "https://ex/5.png", "B", "https://ex/b", 200, 900, mmu=True),
         ]
 
         with tempfile.TemporaryDirectory() as tmp:
@@ -171,6 +175,66 @@ class IncrementalCacheTests(unittest.TestCase):
             self.assertEqual(cat["categoryCounts"]["Gaming & Pop Culture"], 1)
             picked_ids = {m["id"] for m in cat["models"]}
             self.assertEqual(picked_ids, {"p:1", "p:4"})
+            # p:1 is an articulated dragon ('any') and p:4 is a Pokeball ('specific')
+            self.assertEqual(cat["colorModeCounts"], {"specific": 1, "any": 1})
+
+    def test_popularity_and_multicolor_gates_reject_before_image_fetch(self) -> None:
+        downloaded_urls: List[str] = []
+        multi_png = _png_bytes(multicolor=True)
+
+        def fake_open(req: urllib.request.Request, timeout: float) -> Tuple[int, bytes, Dict[str, str]]:
+            downloaded_urls.append(req.full_url)
+            return 200, multi_png, {"Content-Type": "image/png"}
+
+        http = PoliteHttpClient(delay_seconds=0.0, opener=fake_open)
+        cats = [{"id": "home-planters", "name": "Home & Planters", "queries": ["multicolor planter"]}]
+        models = [
+            # Rejected: low likes & downloads
+            RawModel("p:low", "Printables", "Home & Planters", "Multicolor Hex Planter", "https://ex/low", "https://ex/low.png", "A", "https://ex/a", 8, 30, mmu=True),
+            # Rejected: popular, but no multicolor proof (likely monocolor)
+            RawModel("p:mono", "Printables", "Home & Planters", "Simple Geometric Planter", "https://ex/mono", "https://ex/mono.png", "A", "https://ex/a", 900, 5000, mmu=False),
+            # Rejected: printer utility even if tagged MMU
+            RawModel("p:util", "Printables", "Home & Planters", "Bambu AMS Poop Chute", "https://ex/util", "https://ex/util.png", "A", "https://ex/a", 1200, 8000, mmu=True),
+            # Accepted: popular + verified multicolor ("any" color mode)
+            RawModel("p:good", "Printables", "Home & Planters", "Dual Color Spiral Planter (AMS)", "https://ex/good", "https://ex/good.png", "B", "https://ex/b", 310, 1400, mmu=True),
+        ]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_path = Path(tmp) / "catalog.json"
+            cache_path = Path(tmp) / "cache.json"
+            # Seed a legacy v1 unverified model in catalog.json to verify it is purged
+            out_path.write_text(
+                json.dumps(
+                    {
+                        "schemaVersion": 1,
+                        "models": [
+                            {
+                                "id": "p:stale",
+                                "category": "Home & Planters",
+                                "title": "Old Unpopular Monocolor Print",
+                                "thumbnailUrl": "https://ex/stale.png",
+                                "likes": 3,
+                                "downloads": 12,
+                                "colors": [{"hex": "#E72F1D"}, {"hex": "#0066D9"}],
+                            }
+                        ],
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            cat = run_poll(
+                output_path=out_path,
+                cache_path=cache_path,
+                adapters=[_FakeAdapter(http, models)],
+                http_client=http,
+                categories=cats,
+            )
+            self.assertEqual(downloaded_urls, ["https://ex/good.png"])
+            self.assertEqual([m["id"] for m in cat["models"]], ["p:good"])
+            self.assertEqual(cat["models"][0]["colorMode"], "any")
+            self.assertEqual(cat["stats"]["skippedLowPopularity"], 1)
+            self.assertEqual(cat["stats"]["skippedNotMulticolorMeta"], 2)
 
     def test_cursor_pagination_advances_and_wraps_across_runs(self) -> None:
         multi_png = _png_bytes(multicolor=True)
@@ -192,13 +256,14 @@ class IncrementalCacheTests(unittest.TestCase):
                         f"p:{page}_{i}",
                         "Printables",
                         category_name,
-                        f"Model p{page}-{i}",
+                        f"HueForge Art p{page}-{i}",
                         f"https://ex/{page}-{i}",
                         f"https://ex/{page}-{i}.png",
                         "Maker",
                         "https://ex/m",
                         100 + page,
                         500,
+                        mmu=True,
                     )
                     for i in range(limit_per_query)
                 ]

@@ -357,21 +357,39 @@ def _merge_shading_clusters(
     return working
 
 
+def _erode_mask_once(mask: List[bool], width: int, height: int) -> List[bool]:
+    """Erode foreground mask by 1px to strip anti-aliased backdrop fringes."""
+    out = [False] * (width * height)
+    for y in range(1, height - 1):
+        row = y * width
+        for x in range(1, width - 1):
+            idx = row + x
+            if (
+                mask[idx]
+                and mask[idx - 1]
+                and mask[idx + 1]
+                and mask[idx - width]
+                and mask[idx + width]
+            ):
+                out[idx] = True
+    return out
+
+
 def extract_colors_from_image(
     image: Image.Image,
     *,
     max_dim: int = 160,
     k: int = 7,
-    merge_de: float = 14.5,
-    min_share_pct: float = 3.5,
-    max_colors: int = 6,
+    merge_de: float = 16.0,
+    min_share_pct: float = 5.0,
+    max_colors: int = 5,
     seed: Optional[int] = None,
 ) -> ExtractionResult:
     """Extract distinct filament colors from a PIL Image preview photo.
 
-    Isolates foreground via CIELAB border flood-fill, clusters foreground pixels
-    using CIELAB k-means++, merges shading duplicates via CIEDE2000, and flags
-    single-color prints (`is_multicolor=False`).
+    Isolates foreground via CIELAB border flood-fill (+ 1px fringe erosion),
+    clusters foreground pixels using CIELAB k-means++, merges shading duplicates
+    via CIEDE2000, and rejects monocolor/shaded single-filament prints.
     """
     if image.mode == "RGB" and max(image.size) > max_dim * 2:
         image.draft("RGB", (max_dim * 2, max_dim * 2))
@@ -403,6 +421,12 @@ def extract_colors_from_image(
         lab_grid.append(lab)
 
     fg_mask, used_fallback = _isolate_foreground_mask(lab_grid, alpha_grid, w, h)
+    # Strip 1px silhouette fringe where backdrop bleeds into foreground edges
+    if not used_fallback and w > 8 and h > 8:
+        eroded = _erode_mask_once(fg_mask, w, h)
+        if sum(1 for v in eroded if v) >= max(32, int(w * h * 0.06)):
+            fg_mask = eroded
+
     fg_pixels = [lab_grid[i] for i, is_fg in enumerate(fg_mask) if is_fg]
     fg_ratio = len(fg_pixels) / float(max(1, w * h))
 
@@ -428,7 +452,7 @@ def extract_colors_from_image(
     if total_fg == 0:
         return ExtractionResult([], False, fg_ratio, used_fallback, "no_clusters")
 
-    # Drop tiny noise specks
+    # Drop tiny noise specks / shadow crevices
     significant = [
         (lab, cnt)
         for lab, cnt in merged
@@ -440,10 +464,10 @@ def extract_colors_from_image(
         single_list = _build_extracted_colors(significant or merged[:1])
         return ExtractionResult(single_list, False, fg_ratio, used_fallback, "single_color")
 
-    # Check if top color overwhelmingly dominates (> 92%)
+    # Check if top color overwhelmingly dominates (> 90%)
     sig_total = sum(cnt for _, cnt in significant)
     top_share = significant[0][1] * 100.0 / sig_total
-    if top_share > 92.0:
+    if top_share > 90.0:
         return ExtractionResult(
             _build_extracted_colors(significant),
             False,
@@ -460,7 +484,7 @@ def extract_colors_from_image(
             if de > max_pair_de:
                 max_pair_de = de
 
-    if max_pair_de < 15.0:
+    if max_pair_de < 18.0:
         return ExtractionResult(
             _build_extracted_colors(significant),
             False,
@@ -469,18 +493,35 @@ def extract_colors_from_image(
             "low_color_contrast",
         )
 
-    # Reject monochrome neutral shading (e.g. a single grey or white/silver filament
-    # split only into shadow + highlight). Preserve genuine Black + White prints (ΔL* >= 42).
-    all_low_chroma = all(_lab_chroma(lab) < 9.0 for lab, _ in significant)
+    # Reject monochrome neutral shading (e.g. a single grey/silver/bone/stone filament
+    # split only into shadow + highlight). Preserve genuine Black + White prints (ΔL* >= 46).
+    all_low_chroma = all(_lab_chroma(lab) < 11.0 for lab, _ in significant)
     if all_low_chroma:
         lightnesses = [lab[0] for lab, _ in significant]
-        if (max(lightnesses) - min(lightnesses)) < 42.0:
+        if (max(lightnesses) - min(lightnesses)) < 46.0:
             return ExtractionResult(
                 _build_extracted_colors(significant),
                 False,
                 fg_ratio,
                 used_fallback,
                 "monochrome_shading",
+            )
+
+    # Reject single-hue plastic lighting gradients (e.g. bright + dark faces of 1 spool)
+    if all(_lab_chroma(lab) >= 14.0 for lab, _ in significant):
+        hues = [_lab_hue_deg(lab) for lab, _ in significant]
+        max_hue_span = max(
+            _hue_diff_deg(hues[i], hues[j])
+            for i in range(len(hues))
+            for j in range(i + 1, len(hues))
+        )
+        if max_hue_span < 18.0 and max_pair_de < 25.0:
+            return ExtractionResult(
+                _build_extracted_colors(significant),
+                False,
+                fg_ratio,
+                used_fallback,
+                "single_hue_shading",
             )
 
     colors = _build_extracted_colors(significant)

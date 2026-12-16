@@ -24,12 +24,19 @@ from .adapters import (
     RawModel,
     build_adapters,
 )
+from .classify import (
+    classify_color_mode,
+    has_multicolor_metadata,
+    is_excluded_utility,
+    is_popular_model,
+)
 from .color_extract import extract_colors_from_bytes
 
 LOGGER = logging.getLogger("spoolmatch.poller")
 
 DEFAULT_OUTPUT = Path("web/data/catalog.json")
 DEFAULT_CACHE = Path("poller/cache.json")
+EXTRACTOR_VERSION = 2
 
 
 def _utc_now_iso() -> str:
@@ -43,6 +50,7 @@ def load_cache(cache_path: Path, existing_catalog_path: Optional[Path] = None) -
     if existing_catalog_path and existing_catalog_path.exists():
         try:
             existing = json.loads(existing_catalog_path.read_text(encoding="utf-8"))
+            schema_ver = int(existing.get("schemaVersion") or 1)
             for model in existing.get("models", []):
                 mid = model.get("id")
                 if mid and model.get("thumbnailUrl") and model.get("colors"):
@@ -50,6 +58,7 @@ def load_cache(cache_path: Path, existing_catalog_path: Optional[Path] = None) -
                         "thumbnailUrl": model["thumbnailUrl"],
                         "isMulticolor": True,
                         "colors": model["colors"],
+                        "extractorVersion": EXTRACTOR_VERSION if schema_ver >= 2 else 1,
                         "cachedModel": model,
                     }
         except Exception as exc:
@@ -93,7 +102,8 @@ def save_cache(
 ) -> None:
     """Persist compact incremental cache (1 JSON line per entry) and pagination cursors."""
     header = {
-        "version": 2,
+        "version": 3,
+        "extractorVersion": EXTRACTOR_VERSION,
         "updatedAt": _utc_now_iso(),
         "cursors": dict(sorted((cursors or {}).items())),
     }
@@ -108,6 +118,7 @@ def save_cache(
             "colors": entry.get("colors", []),
             "skipReason": entry.get("skipReason"),
             "extractedAt": entry.get("extractedAt", ""),
+            "extractorVersion": int(entry.get("extractorVersion") or 1),
         }
         entry_lines.append(
             f"    {json.dumps(mid, ensure_ascii=False)}: "
@@ -126,10 +137,13 @@ def save_cache(
 
 
 def _model_to_record(raw: RawModel, colors: List[Dict[str, object]]) -> Dict[str, object]:
+    color_mode = classify_color_mode(raw.title, raw.category, raw.summary, raw.tags)
     return {
         "id": raw.id,
         "source": raw.source,
         "category": raw.category,
+        "colorMode": color_mode,
+        "verifiedMulticolor": True,
         "title": raw.title,
         "url": raw.url,
         "thumbnailUrl": raw.thumbnail_url,
@@ -138,10 +152,10 @@ def _model_to_record(raw: RawModel, colors: List[Dict[str, object]]) -> Dict[str
         "attribution": f"{raw.creator} on {raw.source}",
         "likes": raw.likes,
         "downloads": raw.downloads,
+        "makes": raw.makes,
         "popularityScore": raw.popularity_score,
         "colorCount": len(colors),
         "colors": colors,
-        "materials": list(raw.materials),
         "publishedAt": raw.published_at,
     }
 
@@ -180,7 +194,6 @@ def _format_catalog_json(catalog: Dict[str, object]) -> str:
     """Format catalog.json cleanly with 1 compact JSON line per model for fast loads & small diffs."""
     header = {k: v for k, v in catalog.items() if k != "models"}
     header_json = json.dumps(header, indent=2, ensure_ascii=False)
-    # Strip closing brace so we can append compact per-line "models" array
     base = header_json[:-1].rstrip()
     models = catalog.get("models") or []
     if not models:
@@ -201,29 +214,55 @@ def run_poll(
     delay_seconds: float = 1.5,
     limit_per_query: int = 28,
     pages_per_query: int = 1,
-    max_cursor_pages: int = 6,
-    max_per_category: int = 250,
+    max_cursor_pages: int = 4,
+    max_per_category: int = 180,
     max_new_images: int = 180,
+    min_likes: int = 50,
+    min_downloads: int = 150,
+    require_multicolor_meta: bool = True,
+    reset_cursors: bool = False,
     categories: Sequence[Dict[str, object]] = CATEGORIES,
 ) -> Dict[str, object]:
-    """Run one incremental poll pass across configured adapters and write catalog.json."""
+    """Run one incremental poll pass collecting only popular, verified multicolor models."""
     http = http_client or PoliteHttpClient(delay_seconds=delay_seconds)
     adapter_list = list(adapters) if adapters is not None else build_adapters(http)
     active_adapters = [a for a in adapter_list if a.is_configured()]
 
     cache = load_cache(cache_path, existing_catalog_path=output_path)
-    cursors = load_cursors(cache_path)
+    cursors = {} if reset_cursors else load_cursors(cache_path)
     now_iso = _utc_now_iso()
 
     models_by_id: Dict[str, Dict[str, object]] = {}
-    # Seed with previously valid models so transient API hiccups never wipe the catalog
+    # Seed ONLY previously verified, popular, non-utility multicolor models
     for mid, entry in cache.items():
         cached_model = entry.get("cachedModel")
-        if isinstance(cached_model, dict) and cached_model.get("colors"):
-            models_by_id[mid] = dict(cached_model)
+        if not isinstance(cached_model, dict) or not cached_model.get("colors"):
+            continue
+        if len(cached_model.get("colors", [])) < 2:
+            continue
+        if require_multicolor_meta and not cached_model.get("verifiedMulticolor"):
+            continue
+        title = str(cached_model.get("title") or "")
+        if is_excluded_utility(title):
+            continue
+        if not is_popular_model(
+            int(cached_model.get("likes") or 0),
+            int(cached_model.get("downloads") or 0),
+            int(cached_model.get("makes") or 0),
+            min_likes=min_likes,
+            min_downloads=min_downloads,
+        ):
+            continue
+        seeded = dict(cached_model)
+        seeded["colorMode"] = classify_color_mode(
+            title, str(seeded.get("category") or "")
+        )
+        models_by_id[mid] = seeded
 
     stats = {
         "polledRaw": 0,
+        "skippedLowPopularity": 0,
+        "skippedNotMulticolorMeta": 0,
         "cacheHits": 0,
         "imagesDownloaded": 0,
         "skippedSingleColor": 0,
@@ -268,23 +307,41 @@ def run_poll(
                 )
                 continue
 
-            # Advance each query's page cursor (wrap to 0 if fewer than a full page came back)
-            last_counts = getattr(adapter, "last_query_counts", None)
-            for q in queries:
-                ckey = f"{adapter.source_name}:{cat_name}:{q}"
-                cur_page = page_offsets[q]
-                returned_len = last_counts.get(q, limit_per_query) if isinstance(last_counts, dict) else limit_per_query
-                if returned_len < limit_per_query:
-                    cursors[ckey] = 0
-                else:
-                    cursors[ckey] = (cur_page + max(1, int(pages_per_query))) % cursor_cycle
-
+            # Track whether this category batch still had popular models on the fetched page
+            popular_in_batch = 0
             for raw in raw_models:
                 stats["polledRaw"] += 1
-                cached = cache.get(raw.id)
 
-                # Incremental cache hit: same thumbnail URL -> skip photo download!
-                if cached and cached.get("thumbnailUrl") == raw.thumbnail_url:
+                # Gate 1: Strict popularity threshold ("collect only popular")
+                if not is_popular_model(
+                    raw.likes,
+                    raw.downloads,
+                    raw.makes,
+                    min_likes=min_likes,
+                    min_downloads=min_downloads,
+                ):
+                    stats["skippedLowPopularity"] += 1
+                    continue
+                popular_in_batch += 1
+
+                # Gate 2: Structured multicolor metadata verification (rejects monocolor & printer utilities)
+                if require_multicolor_meta and not has_multicolor_metadata(
+                    raw.title,
+                    raw.summary,
+                    raw.tags,
+                    raw.file_names,
+                    mmu=raw.mmu,
+                ):
+                    stats["skippedNotMulticolorMeta"] += 1
+                    continue
+
+                cached = cache.get(raw.id)
+                # Incremental cache hit: same thumbnail URL & current extractor version -> skip photo download!
+                if (
+                    cached
+                    and cached.get("thumbnailUrl") == raw.thumbnail_url
+                    and int(cached.get("extractorVersion") or 1) == EXTRACTOR_VERSION
+                ):
                     stats["cacheHits"] += 1
                     if not cached.get("isMulticolor"):
                         stats["skippedSingleColor"] += 1
@@ -301,22 +358,46 @@ def run_poll(
                             models_by_id[raw.id]["downloads"] = max(
                                 int(models_by_id[raw.id].get("downloads", 0)), raw.downloads
                             )
+                            models_by_id[raw.id]["makes"] = max(
+                                int(models_by_id[raw.id].get("makes", 0)), raw.makes
+                            )
                             models_by_id[raw.id]["popularityScore"] = max(
                                 float(models_by_id[raw.id].get("popularityScore", 0.0)),
                                 raw.popularity_score,
                             )
+                            models_by_id[raw.id]["verifiedMulticolor"] = True
+                            models_by_id[raw.id]["colorMode"] = rec["colorMode"]
                         continue
 
                 uncached_by_cat.setdefault(cat_name, []).append(raw)
 
-    # Phase 2: Interleave uncached models round-robin across all categories (highest popularity first)
+            # Advance each query's page cursor; wrap back to 0 when page is short OR popularity fell off
+            last_counts = getattr(adapter, "last_query_counts", None)
+            for q in queries:
+                ckey = f"{adapter.source_name}:{cat_name}:{q}"
+                cur_page = page_offsets[q]
+                returned_len = (
+                    last_counts.get(q, limit_per_query)
+                    if isinstance(last_counts, dict)
+                    else limit_per_query
+                )
+                if returned_len < limit_per_query or popular_in_batch == 0:
+                    cursors[ckey] = 0
+                else:
+                    cursors[ckey] = (cur_page + max(1, int(pages_per_query))) % cursor_cycle
+
+    # Phase 2: Interleave uncached popular verified models round-robin across all categories
     to_extract = _interleave_round_robin(uncached_by_cat, polled_cat_names)
 
     for raw in to_extract:
         if stats["imagesDownloaded"] >= max_new_images:
             break
-        # Skip if already resolved earlier in this same run under another category
-        if raw.id in cache and cache[raw.id].get("thumbnailUrl") == raw.thumbnail_url:
+        existing_cache = cache.get(raw.id)
+        if (
+            existing_cache
+            and existing_cache.get("thumbnailUrl") == raw.thumbnail_url
+            and int(existing_cache.get("extractorVersion") or 1) == EXTRACTOR_VERSION
+        ):
             continue
 
         try:
@@ -336,6 +417,7 @@ def run_poll(
                 "colors": [],
                 "skipReason": extraction.skip_reason or "single_color",
                 "extractedAt": now_iso,
+                "extractorVersion": EXTRACTOR_VERSION,
             }
             models_by_id.pop(raw.id, None)
             continue
@@ -349,9 +431,10 @@ def run_poll(
             "colors": color_dicts,
             "skipReason": None,
             "extractedAt": now_iso,
+            "extractorVersion": EXTRACTOR_VERSION,
         }
 
-    # Cap per category while keeping the most popular models in each category
+    # Cap per category while keeping the most popular verified multicolor models
     by_cat: Dict[str, List[Dict[str, object]]] = {name: [] for name in CATEGORY_NAMES}
     for model in models_by_id.values():
         cname = str(model.get("category") or "")
@@ -382,9 +465,19 @@ def run_poll(
         reverse=True,
     )
 
+    color_mode_counts = {
+        "specific": sum(1 for m in final_models if m.get("colorMode") == "specific"),
+        "any": sum(1 for m in final_models if m.get("colorMode") != "specific"),
+    }
+
     catalog = {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "generatedAt": now_iso,
+        "filters": {
+            "minLikes": min_likes,
+            "minDownloads": min_downloads,
+            "verifiedMulticolorOnly": require_multicolor_meta,
+        },
         "sources": [
             {
                 "name": a.source_name,
@@ -395,6 +488,7 @@ def run_poll(
         ],
         "categories": list(CATEGORY_NAMES),
         "categoryCounts": category_counts,
+        "colorModeCounts": color_mode_counts,
         "stats": {
             "totalModels": len(final_models),
             **stats,
@@ -412,15 +506,18 @@ def run_poll(
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="SpoolMatch continuous multicolor 3D model poller")
+    parser = argparse.ArgumentParser(description="SpoolMatch popular multicolor 3D model poller")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="Output catalog JSON path")
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE, help="Incremental cache JSON path")
     parser.add_argument("--delay", type=float, default=1.5, help="Polite request pacing in seconds")
     parser.add_argument("--limit-per-query", type=int, default=28, help="Results per API query")
     parser.add_argument("--pages-per-query", type=int, default=1, help="Result pages per API query per run")
-    parser.add_argument("--max-cursor-pages", type=int, default=6, help="Pagination depth before cycling back to page 0")
-    parser.add_argument("--max-per-category", type=int, default=250, help="Max retained models per category")
+    parser.add_argument("--max-cursor-pages", type=int, default=4, help="Pagination depth before cycling back to page 0")
+    parser.add_argument("--max-per-category", type=int, default=180, help="Max retained models per category")
     parser.add_argument("--max-new-images", type=int, default=180, help="Max new thumbnails to download per run")
+    parser.add_argument("--min-likes", type=int, default=50, help="Minimum likes required for popularity gate")
+    parser.add_argument("--min-downloads", type=int, default=150, help="Minimum downloads required for popularity gate")
+    parser.add_argument("--reset-cursors", action="store_true", help="Start all query cursors from page 0")
     parser.add_argument("--verbose", action="store_true", help="Enable verbose logging")
     args = parser.parse_args(argv)
 
@@ -439,11 +536,15 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         max_cursor_pages=args.max_cursor_pages,
         max_per_category=args.max_per_category,
         max_new_images=args.max_new_images,
+        min_likes=args.min_likes,
+        min_downloads=args.min_downloads,
+        reset_cursors=args.reset_cursors,
     )
     LOGGER.info(
-        "Polled catalog ready: %d multicolor models across %d categories (stats=%s)",
+        "Polled catalog ready: %d popular multicolor models (specific=%d, any=%d, stats=%s)",
         catalog["stats"]["totalModels"],
-        len(catalog["categories"]),
+        catalog["colorModeCounts"]["specific"],
+        catalog["colorModeCounts"]["any"],
         catalog["stats"],
     )
     return 0
