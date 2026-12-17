@@ -3,6 +3,7 @@
 import unittest
 
 from poller.classify import (
+    classify_category,
     classify_color_mode,
     has_multicolor_metadata,
     is_excluded_utility,
@@ -131,6 +132,28 @@ class ClassifyTests(unittest.TestCase):
                 classify_color_mode(title, cat, summary, tags),
                 "any",
                 f"Expected 'any' (Any Colors) for: {title!r}",
+            )
+
+    def test_source_category_exclusions_and_auto_routing(self) -> None:
+        self.assertTrue(is_excluded_utility("Cool Bracket", source_category="Bambu Lab Parts & Upgrades"))
+        self.assertTrue(is_excluded_utility("Tolerance Plate", source_category="Test Models"))
+        self.assertFalse(has_multicolor_metadata("Prusa Part", mmu=True, source_category="Prusa Parts & Upgrades"))
+
+        routing_cases = [
+            ("Starry Night HueForge", "Multi-Material", "", (), "2D Plates & Logos", "HueForge & Art"),
+            ("Articulated Axolotl Remix", "Multi-Material", "", (), "Animals", "Flexi & Articulated"),
+            ("Batwing over Gotham City", "Multi-Material", "", (), "Vehicles", "Gaming & Pop Culture"),
+            ("Travel Chess Set Dual Color", "Multi-Material", "", (), "Board Games", "Tabletop & Minis"),
+            ("8-Bit Fridge Magnet", "Multi-Material", "", (), "Office", "Keychains & Quick"),
+            ("Travel Soap Dish Dual Color", "Multi-Material", "", (), "Bathroom", "Home & Planters"),
+            ("Phone Stand (No AMS Needed)", "Multi-Material", "", (), "Office", "Functional & Desk"),
+            ("TPU Soft-Grip Pliers", "Multi-Material", "", (), "Tools", "Multi-Material"),
+        ]
+        for title, default_cat, summary, tags, src_cat, expected in routing_cases:
+            self.assertEqual(
+                classify_category(title, default_cat, summary, tags, src_cat),
+                expected,
+                f"Expected {expected!r} for {title!r} ({src_cat!r})",
             )
 
 

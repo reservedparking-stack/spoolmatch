@@ -730,7 +730,12 @@
     });
 
     // Only test against models with <= 1 swap currently (since replacing 1 spool can only turn 1-swap into 0-swap, or break a 0-swap)
-    const relevantModels = scoped.filter((e) => e.match.swapsNeeded <= 1).map((e) => e.model);
+    // Cap at top 350 most popular candidates so rack interactions stay instant even with 3,000+ models
+    const relevantModels = scoped
+      .filter((e) => e.match.swapsNeeded <= 1)
+      .sort((a, b) => (b.model.popularityScore || 0) - (a.model.popularityScore || 0))
+      .slice(0, 350)
+      .map((e) => e.model);
     if (relevantModels.length === 0) return null;
 
     let bestTip = null;

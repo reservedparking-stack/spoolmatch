@@ -50,11 +50,12 @@ jobs:
             --delay 1.5 \
             --limit-per-query 28 \
             --pages-per-query 1 \
-            --max-cursor-pages 4 \
-            --max-per-category 180 \
+            --max-cursor-pages 25 \
+            --max-per-category 400 \
             --max-new-images 120 \
             --min-likes 50 \
-            --min-downloads 150
+            --min-downloads 150 \
+            --refresh-metrics-hours 24
 
       - name: Commit updated catalog if changed
         run: |

@@ -291,6 +291,93 @@ class IncrementalCacheTests(unittest.TestCase):
             # All 6 unique models from pages 0, 1, 2 should be accumulated in catalog.json
             self.assertEqual(cat["stats"]["totalModels"], 6)
 
+    def test_auto_route_per_query_cursors_and_v1_cache_pruning(self) -> None:
+        multi_png = _png_bytes(multicolor=True)
+
+        class _MultiQueryAdapter(BaseAdapter):
+            source_name = "Printables"
+            requires_secret = False
+
+            def search_category(
+                self, category_name, queries, limit_per_query=2, pages_per_query=1, page_offsets=None
+            ):
+                self.last_query_counts = {q: limit_per_query for q in queries}
+                return [
+                    # Hot query 'multicolor' returns popular models for Tabletop & Functional
+                    RawModel(
+                        "p:chess", "Printables", category_name, "Multicolor Travel Chess Set",
+                        "https://ex/chess", "https://ex/chess.png", "M", "https://ex/m",
+                        400, 1500, mmu=True, source_category="Board Games", source_query="multicolor",
+                    ),
+                    RawModel(
+                        "p:stand", "Printables", category_name, "Dual Color Phone Stand (No AMS)",
+                        "https://ex/stand", "https://ex/stand.png", "M", "https://ex/m",
+                        350, 1200, mmu=True, source_category="Office", source_query="multicolor",
+                    ),
+                    # Printer-part source category should be rejected before thumbnail fetch
+                    RawModel(
+                        "p:printerpart", "Printables", category_name, "Multicolor Toolhead Bracket",
+                        "https://ex/part", "https://ex/part.png", "M", "https://ex/m",
+                        900, 4000, mmu=True, source_category="Bambu Lab Parts & Upgrades", source_query="multicolor",
+                    ),
+                    # Exhausted query 'rare_query' has only low-popularity results -> its cursor should wrap to 0
+                    RawModel(
+                        "p:low", "Printables", category_name, "Multicolor Rare Thing",
+                        "https://ex/low", "https://ex/low.png", "M", "https://ex/m",
+                        5, 12, mmu=True, source_category="Gadgets", source_query="rare_query",
+                    ),
+                ]
+
+        http = PoliteHttpClient(delay_seconds=0.0, opener=lambda r, t: (200, multi_png, {}))
+        cats = [
+            {"id": "multi-material", "name": "Multi-Material", "autoRoute": True, "queries": ["multicolor", "rare_query"]}
+        ]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_path = Path(tmp) / "catalog.json"
+            cache_path = Path(tmp) / "cache.json"
+            # Seed a legacy v1 cache entry that should be pruned on save_cache()
+            cache_path.write_text(
+                json.dumps(
+                    {
+                        "version": 3,
+                        "cursors": {"Printables:Multi-Material:rare_query": 3},
+                        "entries": {
+                            "p:legacy_v1": {
+                                "thumbnailUrl": "https://ex/old.png",
+                                "isMulticolor": True,
+                                "colors": [{"hex": "#000000"}, {"hex": "#FFFFFF"}],
+                                "extractorVersion": 1,
+                            }
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            cat = run_poll(
+                output_path=out_path,
+                cache_path=cache_path,
+                adapters=[_MultiQueryAdapter(http)],
+                http_client=http,
+                categories=cats,
+                limit_per_query=2,
+                max_cursor_pages=10,
+                max_new_images=10,
+            )
+
+            by_id = {m["id"]: m for m in cat["models"]}
+            self.assertEqual(set(by_id.keys()), {"p:chess", "p:stand"})
+            self.assertEqual(by_id["p:chess"]["category"], "Tabletop & Minis")
+            self.assertEqual(by_id["p:stand"]["category"], "Functional & Desk")
+
+            saved_cache = json.loads(cache_path.read_text(encoding="utf-8"))
+            # Legacy v1 entry pruned to keep cache.json lean
+            self.assertNotIn("p:legacy_v1", saved_cache["entries"])
+            # Hot query advanced to page 1; exhausted query wrapped cleanly back to 0!
+            self.assertEqual(saved_cache["cursors"]["Printables:Multi-Material:multicolor"], 1)
+            self.assertEqual(saved_cache["cursors"]["Printables:Multi-Material:rare_query"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

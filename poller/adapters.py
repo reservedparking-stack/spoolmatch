@@ -34,7 +34,6 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "articulated multicolor",
             "articulated mmu",
             "multicolor fidget",
-            "multicolor animal",
         ],
     },
     {
@@ -45,7 +44,6 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor coaster",
             "multicolor gridfinity",
             "multicolor box",
-            "two color organizer",
             "multicolor tray",
         ],
     },
@@ -55,10 +53,9 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
         "queries": [
             "multicolor pokemon",
             "ams pokemon",
+            "pokemon mmu",
             "multicolor mario",
-            "multicolor zelda",
             "multicolor star wars",
-            "multicolor gaming",
         ],
     },
     {
@@ -69,7 +66,6 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "hueforge bookmark",
             "multicolor wall art",
             "multicolor lightbox",
-            "multicolor sign",
             "hueforge portrait",
         ],
     },
@@ -81,7 +77,6 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor vase",
             "multicolor lamp",
             "multicolor ornament",
-            "multicolor decor",
             "multicolor clock",
         ],
     },
@@ -92,9 +87,8 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor dice",
             "multicolor chess",
             "multicolor catan",
-            "multicolor miniature",
+            "catan mmu",
             "multicolor board game",
-            "mmu tabletop",
         ],
     },
     {
@@ -105,20 +99,26 @@ CATEGORIES: Tuple[Dict[str, object], ...] = (
             "multicolor magnet",
             "multicolor badge",
             "multicolor bookmark",
-            "multicolor tag",
             "ams keychain",
         ],
     },
     {
         "id": "multi-material",
         "name": "Multi-Material",
+        "autoRoute": True,
         "queries": [
-            "multi material tpu",
-            "mmu multicolor",
-            "multicolor ams",
+            "multicolor",
+            "multi-color",
+            "ams",
+            "mmu",
+            "mmu3",
+            "no ams",
+            "dual color",
+            "two color",
             "filament swap",
             "color change",
-            "dual color",
+            "color swap",
+            "multi material tpu",
         ],
     },
 )
@@ -176,6 +176,8 @@ class RawModel:
     summary: str = ""
     tags: Tuple[str, ...] = field(default_factory=tuple)
     file_names: Tuple[str, ...] = field(default_factory=tuple)
+    source_category: str = ""
+    source_query: str = ""
 
     @property
     def popularity_score(self) -> float:
@@ -338,6 +340,10 @@ class PrintablesAdapter(BaseAdapter):
             handle
             publicUsername
           }
+          category {
+            id
+            name
+          }
           image {
             filePath
           }
@@ -409,6 +415,8 @@ class PrintablesAdapter(BaseAdapter):
                     user = item.get("user") if isinstance(item.get("user"), dict) else {}
                     handle = str(user.get("handle") or "maker").strip()
                     creator = str(user.get("publicUsername") or handle).strip()
+                    cat_obj = item.get("category") if isinstance(item.get("category"), dict) else {}
+                    source_category = str(cat_obj.get("name") or "").strip()
                     url = f"https://www.printables.com/model/{raw_id}-{slug}" if slug else f"https://www.printables.com/model/{raw_id}"
                     thumb = (
                         img_path
@@ -446,6 +454,8 @@ class PrintablesAdapter(BaseAdapter):
                             summary=str(item.get("summary") or "").strip(),
                             tags=tags,
                             file_names=file_names,
+                            source_category=source_category,
+                            source_query=q,
                         )
                     )
                 if last_page_len < page_size:
